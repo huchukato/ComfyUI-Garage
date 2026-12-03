@@ -79,7 +79,7 @@ TEXT_ENCODERS=(
 CONTROLNET_MODELS=(
 )
 
-# Large models downloaded via hf/huggingface-cli (format: subdir|name|url|min_size_bytes)
+# Large models downloaded via hf/huggingface-cli (format: subdir|name|url|min_size_bytes, min_size = progress display only)
 # = the MiniMax H3 set + the Qwen Image 2.1 set (both stacks of the test image)
 LARGE_MODELS=(
     # ── Qwen Image 2.1 (storyboard Stage1) ──
@@ -400,12 +400,8 @@ function download_large_models() {
         local dest="$base_dir/$subdir/$name"
 
         if [ -f "$dest" ] || [ -L "$dest" ]; then
-            local size
-            size=$(stat -L -c%s "$dest" 2>/dev/null || stat -L -f%z "$dest" 2>/dev/null || echo 0)
-            if [ "$size" -ge "$min_size" ]; then
-                echo "✅ $name already present ($size bytes >= $min_size), skipping"
-                continue
-            fi
+            echo "✅ $name already present, skipping"
+            continue
         fi
 
         echo "📥 Downloading $name ..."

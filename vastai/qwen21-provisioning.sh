@@ -66,7 +66,7 @@ TEXT_ENCODERS=(
 CONTROLNET_MODELS=(
 )
 
-# Qwen Image Edit 2.1 models via hf/huggingface-cli (format: subdir|name|url|min_size_bytes)
+# Qwen Image Edit 2.1 models via hf/huggingface-cli (format: subdir|name|url|min_size_bytes, min_size = progress display only)
 QWEN21_MODELS=(
     # ── Qwen Image 2.1 official Comfy-Org int8_convrot — stock name the workflows expect ──
     "diffusion_models|qwen_image_2.1_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors|7200000000"
@@ -341,12 +341,8 @@ function download_qwen21_models() {
         local dest="$base_dir/$subdir/$name"
 
         if [ -f "$dest" ] || [ -L "$dest" ]; then
-            local size
-            size=$(stat -L -c%s "$dest" 2>/dev/null || stat -L -f%z "$dest" 2>/dev/null || echo 0)
-            if [ "$size" -ge "$min_size" ]; then
-                echo "✅ $name already present ($size bytes >= $min_size), skipping"
-                continue
-            fi
+            echo "✅ $name already present, skipping"
+            continue
         fi
 
         echo "📥 Downloading $name ..."

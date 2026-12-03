@@ -73,7 +73,7 @@ TEXT_ENCODERS=(
 CONTROLNET_MODELS=(
 )
 
-# LTX 2.5 large models downloaded via hf/huggingface-cli (format: subdir|name|url|min_size_bytes)
+# LTX 2.5 large models downloaded via hf/huggingface-cli (format: subdir|name|url|min_size_bytes, min_size = progress display only)
 LTX_MODELS=(
     "diffusion_models|ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors|https://huggingface.co/huchukato/garage/resolve/main/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors|21000000000"
     "text_encoders|gemma4-12b-uncensored-heretic-ltx2.5-comfy-int8-convrot.safetensors|https://huggingface.co/DeepNeuralNerd/Gemma-4-12B-it-uncensored-heretic-DeepNeuralNerd-LTX_2.5_ComfyUI/resolve/main/Gemma-4-12B-it-uncensored-heretic%20-%20DeepNeuralNerd%20-LTX%202.5-ComfyUI-int8convrot.safetensors|13000000000"
@@ -325,12 +325,8 @@ function download_ltx_models() {
         local dest="$base_dir/$subdir/$name"
 
         if [ -f "$dest" ] || [ -L "$dest" ]; then
-            local size
-            size=$(stat -L -c%s "$dest" 2>/dev/null || stat -L -f%z "$dest" 2>/dev/null || echo 0)
-            if [ "$size" -ge "$min_size" ]; then
-                echo "✅ $name already present ($size bytes >= $min_size), skipping"
-                continue
-            fi
+            echo "✅ $name already present, skipping"
+            continue
         fi
 
         echo "📥 Downloading $name ..."
