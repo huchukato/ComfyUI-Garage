@@ -1,22 +1,22 @@
 {
   "id": "4aad9542-35c2-4f73-b7b6-ac4e77c1f7b2",
   "revision": 0,
-  "last_node_id": 34,
-  "last_link_id": 63,
+  "last_node_id": 37,
+  "last_link_id": 65,
   "nodes": [
     {
       "id": 23,
       "type": "b350fbfc-0ff8-4af1-8d09-09f50d84fcaa",
       "pos": [
         690,
-        380
+        387.39453125
       ],
       "size": [
         421.32343749999995,
         554.1749609375001
       ],
       "flags": {},
-      "order": 4,
+      "order": 6,
       "mode": 0,
       "inputs": [
         {
@@ -76,6 +76,14 @@
           "links": [
             60
           ]
+        },
+        {
+          "label": "PROMPT",
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            65
+          ]
         }
       ],
       "properties": {
@@ -115,8 +123,8 @@
         "clip_name_1": "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
         "preset_prompt": "MiniMax › H3-Image Edit"
       },
-      "color": "#1f9eb2",
-      "bgcolor": "#233639"
+      "color": "#2f7fc0",
+      "bgcolor": "#26323b"
     },
     {
       "id": 27,
@@ -179,7 +187,7 @@
       "type": "PixaromaSizes",
       "pos": [
         368.79423741087277,
-        392.0653938279845
+        389.3411750779844
       ],
       "size": [
         292,
@@ -338,11 +346,11 @@
         381.325609402851
       ],
       "size": [
-        661.0814843750004,
-        928.1705859375002
+        667.8404687500001,
+        944.1217890625003
       ],
       "flags": {},
-      "order": 5,
+      "order": 7,
       "mode": 0,
       "inputs": [
         {
@@ -389,8 +397,8 @@
       "widgets_values_named": {
         "pixaroma_save_image": ""
       },
-      "color": "#4f2525",
-      "bgcolor": "#2a2a2a"
+      "color": "#2a55cf",
+      "bgcolor": "#252b3e"
     },
     {
       "id": 34,
@@ -439,9 +447,124 @@
       },
       "color": "#14436c",
       "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 35,
+      "type": "PixaromaLabel",
+      "pos": [
+        -38.02027183600874,
+        213.69347516989768
+      ],
+      "size": [
+        749,
+        104
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+        "Node name for S&R": "PixaromaLabel"
+      },
+      "widgets_values": [
+        "{\"text\":\"MiniMax H3 Image\",\"fontSize\":84,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#0e7490\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"MiniMax H3 Image\",\"fontSize\":84,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#0e7490\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 36,
+      "type": "PixaromaLabel",
+      "pos": [
+        729.2555094139935,
+        244.89308454489813
+      ],
+      "size": [
+        132,
+        69
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+        "Node name for S&R": "PixaromaLabel"
+      },
+      "widgets_values": [
+        "{\"text\":\"EDIT\",\"fontSize\":49,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#5a8cff\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"EDIT\",\"fontSize\":49,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#5a8cff\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 37,
+      "type": "PixaromaShowText",
+      "pos": [
+        691.2508141014903,
+        995.6367486073971
+      ],
+      "size": [
+        415.93941761363635,
+        317.2575284090908
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 65
+        }
+      ],
+      "outputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "title": "QWEN PROMPT",
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+        "Node name for S&R": "PixaromaShowText"
+      },
+      "widgets_values": [
+        "A photorealistic close-up portrait of a young woman with natural skin textures and realistic lighting, captured in sharp detail with true-to-life colors. Her face is illuminated by soft, diffused natural light coming from the left, casting gentle shadows that accentuate the subtle pores and fine lines of her skin. She has dark brown eyes looking directly at the camera with a calm, neutral expression, and her lips are a natural pink hue. Her hair is a rich chestnut brown, styled in loose waves that fall naturally around her shoulders. The background is a softly blurred interior space with neutral tones, ensuring the subject remains the focal point. The image exhibits high-resolution clarity with accurate color reproduction, conveying a sense of authenticity and cinematic realism."
+      ],
+      "widgets_values_named": {
+        "text": "A photorealistic close-up portrait of a young woman with natural skin textures and realistic lighting, captured in sharp detail with true-to-life colors. Her face is illuminated by soft, diffused natural light coming from the left, casting gentle shadows that accentuate the subtle pores and fine lines of her skin. She has dark brown eyes looking directly at the camera with a calm, neutral expression, and her lips are a natural pink hue. Her hair is a rich chestnut brown, styled in loose waves that fall naturally around her shoulders. The background is a softly blurred interior space with neutral tones, ensuring the subject remains the focal point. The image exhibits high-resolution clarity with accurate color reproduction, conveying a sense of authenticity and cinematic realism."
+      },
+      "color": "#2f7fc0",
+      "bgcolor": "#26323b"
     }
   ],
   "links": [
+    [
+      60,
+      23,
+      0,
+      33,
+      0,
+      "IMAGE"
+    ],
     [
       58,
       32,
@@ -459,20 +582,20 @@
       "INT"
     ],
     [
-      60,
-      23,
-      0,
-      33,
-      0,
-      "IMAGE"
-    ],
-    [
       62,
       34,
       0,
       23,
       5,
       "IMAGE"
+    ],
+    [
+      65,
+      23,
+      1,
+      37,
+      0,
+      "STRING"
     ]
   ],
   "groups": [],
@@ -483,8 +606,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 34,
-          "lastLinkId": 63,
+          "lastNodeId": 37,
+          "lastLinkId": 65,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -505,7 +628,7 @@
             1790,
             346,
             128,
-            68
+            88
           ]
         },
         "inputs": [
@@ -671,6 +794,19 @@
             "pos": [
               1814,
               370
+            ]
+          },
+          {
+            "id": "05143018-bcfa-4566-9e68-34b59cf3f039",
+            "name": "STRING",
+            "type": "STRING",
+            "linkIds": [
+              64
+            ],
+            "label": "PROMPT",
+            "pos": [
+              1814,
+              390
             ]
           }
         ],
@@ -1037,7 +1173,8 @@
                 "name": "STRING",
                 "type": "STRING",
                 "links": [
-                  28
+                  28,
+                  64
                 ]
               }
             ],
@@ -1610,14 +1747,6 @@
             "type": "MODEL"
           },
           {
-            "id": 52,
-            "origin_id": 24,
-            "origin_slot": 0,
-            "target_id": 31,
-            "target_slot": 6,
-            "type": "STRING"
-          },
-          {
             "id": 55,
             "origin_id": 31,
             "origin_slot": 0,
@@ -1632,22 +1761,6 @@
             "target_id": 7,
             "target_slot": 4,
             "type": "INT"
-          },
-          {
-            "id": 38,
-            "origin_id": -10,
-            "origin_slot": 4,
-            "target_id": 7,
-            "target_slot": 5,
-            "type": "COMBO"
-          },
-          {
-            "id": 39,
-            "origin_id": -10,
-            "origin_slot": 5,
-            "target_id": 7,
-            "target_slot": 6,
-            "type": "COMBO"
           },
           {
             "id": 43,
@@ -1698,6 +1811,38 @@
             "type": "IMAGE"
           },
           {
+            "id": 38,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 7,
+            "target_slot": 5,
+            "type": "COMBO"
+          },
+          {
+            "id": 39,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 7,
+            "target_slot": 6,
+            "type": "COMBO"
+          },
+          {
+            "id": 52,
+            "origin_id": 24,
+            "origin_slot": 0,
+            "target_id": 31,
+            "target_slot": 6,
+            "type": "STRING"
+          },
+          {
+            "id": 64,
+            "origin_id": 18,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
             "id": 1,
             "origin_id": 2,
             "origin_slot": 0,
@@ -1722,6 +1867,14 @@
             "type": "IMAGE"
           },
           {
+            "id": 50,
+            "origin_id": 29,
+            "origin_slot": 0,
+            "target_id": 30,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
             "id": 28,
             "origin_id": 18,
             "origin_slot": 0,
@@ -1744,14 +1897,6 @@
             "target_id": 5,
             "target_slot": 9,
             "type": "INT"
-          },
-          {
-            "id": 50,
-            "origin_id": 29,
-            "origin_slot": 0,
-            "target_id": 30,
-            "target_slot": 0,
-            "type": "MODEL"
           }
         ],
         "extra": {
@@ -1762,20 +1907,23 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.59.6",
-    "ds": {
-      "scale": 0.9090909090909091,
-      "offset": [
-        706.519490586008,
-        -31.99581891989812
-      ]
-    },
+    "frontendVersion": "1.59.15",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
-    "VHS_KeepIntermediate": true
+    "VHS_KeepIntermediate": true,
+    "ds": {
+      "scale": 0.7513148009015777,
+      "offset": [
+        989.1730804297597,
+        98.44005217385232
+      ]
+    }
   },
   "extensions": {
+    "seed_widgets": {
+      "23": 1
+    },
     "models": []
   },
   "version": 0.4,
