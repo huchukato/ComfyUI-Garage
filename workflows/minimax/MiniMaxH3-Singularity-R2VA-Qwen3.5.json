@@ -2,7 +2,7 @@
   "id": "b25965af-2005-4e6d-b188-e9c5ea0224c8",
   "revision": 0,
   "last_node_id": 283,
-  "last_link_id": 620,
+  "last_link_id": 622,
   "nodes": [
     {
       "id": 92,
@@ -13,7 +13,7 @@
       ],
       "size": [
         536.7606293660929,
-        833.5608624646458
+        1037.3311013906625
       ],
       "flags": {},
       "order": 22,
@@ -333,7 +333,7 @@
         "ver": "a63a793842dfd59013d0df0e749ffd4441678307",
         "Node name for S&R": "PixaromaRunTimer",
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 188933.5
+        "runTimerLastMs": 120542.90000003576
       },
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
@@ -441,7 +441,7 @@
         2,
         "2xLexicaRRDBNet",
         2,
-        "2x",
+        "2K",
         2
       ],
       "widgets_values_named": {
@@ -450,7 +450,7 @@
         "multiplier": 2,
         "model_1": "2xLexicaRRDBNet",
         "batch_size": 2,
-        "resize_to": "2x",
+        "resize_to": "2K",
         "batch_size_1": 2
       },
       "color": "#223",
@@ -574,11 +574,11 @@
           "link": null
         },
         {
-          "label": "turbo_lora",
-          "name": "lora_name_1",
-          "type": "COMBO",
+          "label": "strength_lora",
+          "name": "strength_model",
+          "type": "FLOAT",
           "widget": {
-            "name": "lora_name_1"
+            "name": "strength_model"
           },
           "link": null
         }
@@ -644,9 +644,9 @@
       "widgets_values": [
         "[SBJ1] apre il vestito di [SBJ2] e le afferra entrambi i seni. [KISS]",
         1344,
-        "",
+        "__bre",
         5,
-        "PRISM_DMAD_PDMD_int8.safetensors",
+        "Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_int8_convrot.safetensors",
         8,
         "euler",
         "beta",
@@ -659,14 +659,14 @@
         false,
         1,
         "h3-realism-people-t2v-i2v-r2v.safetensors",
-        "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors"
+        1
       ],
       "widgets_values_named": {
         "width": "[SBJ1] apre il vestito di [SBJ2] e le afferra entrambi i seni. [KISS]",
         "height": 1344,
-        "prompt": "",
+        "prompt": "__bre",
         "value_1": 5,
-        "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
+        "unet_name": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_int8_convrot.safetensors",
         "steps": 8,
         "sampler_name": "euler",
         "scheduler": "beta",
@@ -679,7 +679,7 @@
         "passthrough": false,
         "selection.tau": 1,
         "lora_name": "h3-realism-people-t2v-i2v-r2v.safetensors",
-        "lora_name_1": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors"
+        "strength_model": 1
       },
       "color": "#2a363b",
       "bgcolor": "#3f5159"
@@ -762,8 +762,8 @@
       },
       "widgets_values": [
         "MiniMax H3",
-        "3:4",
-        "Native — 864×1184",
+        "9:16",
+        "Native — 768×1344",
         32,
         false,
         "lanczos",
@@ -773,8 +773,8 @@
       ],
       "widgets_values_named": {
         "model": "MiniMax H3",
-        "aspect_ratio": "3:4",
-        "resolution": "Native — 864×1184",
+        "aspect_ratio": "9:16",
+        "resolution": "Native — 768×1344",
         "divisible_by": 32,
         "upscale": false,
         "upscale_method": "lanczos",
@@ -933,12 +933,12 @@
         "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
       "widgets_values": [
-        "Qwen21_2026-10-17_002%.jpg",
+        "FD_2026-10-07_022.jpg",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "Qwen21_2026-10-17_002%.jpg",
+        "image": "FD_2026-10-07_022.jpg",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -1013,6 +1013,7 @@
         0,
         0,
         0,
+        false,
         null,
         ""
       ],
@@ -1023,6 +1024,7 @@
         "skip_first_frames": 0,
         "custom_width": 0,
         "custom_height": 0,
+        "max_frames_after_skip": false,
         "choose video to upload": null,
         "pixaroma_video_source": ""
       },
@@ -1136,10 +1138,10 @@
         "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
       "widgets_values": [
-        "subject_definitions:\n<Subject 1> is a young woman with long wavy lavender hair, bright blue eyes, and a confident, playful expression. She wears a white sleeveless halter top with a high collar and a large teal gem at the neck, a black corset-style midriff panel with teal diamond accents, a short white skirt with gold buckles, and white heeled boots with purple soles. A teal jacket with fluffy purple fur trim is draped over her shoulders.\n<Picture 1> is a character sheet displaying front, side, and back views alongside close-ups of her face and full-body pose against a clean white background.\n<Environment>: A dimly lit, moody bedroom with soft ambient lighting, blurred background furniture, and a warm, intimate atmosphere.\n<Prop or VFX>: None.\n\nsummary:\nreference generation — a continuous, sensual scene featuring the lavender-haired woman in a vintage-lens aesthetic with soft bokeh and gentle camera movement.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved — lavender hair, blue eyes, white halter top, black corset panel, teal jacket with purple fur trim, white heeled boots, playful and confident expression.\n\ndetailed_description:\nThe target video uses a vintage anime-style aesthetic with soft glow, wide-open lens, swirly bokeh, low contrast, and gentle lens flare.\n[Shot 1] At 00:00.000, the camera executes a smooth [TRACKING_LEFT] lateral movement, gliding left while keeping the subject centered. The lavender-haired woman stands in a dimly lit bedroom, her teal jacket with fluffy purple fur trim draped over her shoulders. She breathes naturally, her chest rising and falling visibly, and shifts her weight slightly. Her expression is playful and confident; she glances toward the camera with a knowing smirk, then looks away with a soft, inviting smile. Her hands rest lightly at her sides, fingers slightly curled. The soft lighting wraps around her form, emphasizing the curves of her white halter top and black corset panel. The background remains softly blurred, with warm ambient light creating a cozy, intimate mood. The camera’s steady leftward motion maintains a dynamic yet intimate framing throughout the five-second clip.\n\noverall_soundscape:\nSoft ambient room tone with distant muffled music, gentle fabric rustle as she shifts her jacket, subtle breathing, and a faint, sensual hum in the background.\n\nnon_diegetic_music:\n[MUSIC]\nMUSIC: Lo-fi chillwave, soft synth pads, warm bass, subtle vinyl crackle, intimate and sensual mood."
+        "subject_definitions:\n<Subject 1> is a voluptuous anime-style woman with vibrant blue braided hair, glowing pink eyes, and a playful, confident smile. She has prominent tattoos on her arms and neck, wears a black choker, layered necklaces with a gold pendant, and brown leather harness straps over bare skin. Her nails are long and painted purple-pink.\n<Picture 1> is a high-detail anime portrait with soft studio lighting, glossy skin texture, and a clean white background.\n<Environment>: Intimate, softly lit bedroom with warm ambient glow and blurred background details.\n<Prop or VFX>: None.\n\nsummary:\nreference generation — a continuous, sensual scene featuring the blue-haired woman in a dimly lit bedroom, moving with fluid, alluring motion.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved — vibrant blue braided hair, pink eyes, tattoos, choker, gold pendant, leather harness straps, purple-pink nails, voluptuous figure, confident expression.\n\ndetailed_description:\nThe target video uses a smooth anime-style aesthetic with soft lighting and fluid motion.\n[Shot 1] At 00:00.000, the blue-haired woman enters the frame from the right, her long braids swaying gently. She glides toward the camera with a sultry, confident smile, her pink eyes locking onto the viewer. Her hands move expressively near her face and chest, fingers brushing her ear and collarbone with deliberate grace. The leather harness straps shift subtly with her movements, the gold pendant catching the warm light. Her tattoos ripple softly as she turns her head, revealing the intricate designs on her neck and arms. The camera slowly pushes in, maintaining an intimate close-up that emphasizes her glossy skin, full lips, and the playful glint in her eyes. The background remains softly blurred, keeping all focus on her fluid, alluring presence.\n\noverall_soundscape:\nSoft ambient bedroom hum with distant muffled music. Gentle breathing and subtle fabric rustle as she moves. A low, warm voice (female, sultry, confident) speaks in a whispery tone, matching her playful expression.\n\nnon_diegetic_music:\nN/A"
       ],
       "widgets_values_named": {
-        "text": "subject_definitions:\n<Subject 1> is a young woman with long wavy lavender hair, bright blue eyes, and a confident, playful expression. She wears a white sleeveless halter top with a high collar and a large teal gem at the neck, a black corset-style midriff panel with teal diamond accents, a short white skirt with gold buckles, and white heeled boots with purple soles. A teal jacket with fluffy purple fur trim is draped over her shoulders.\n<Picture 1> is a character sheet displaying front, side, and back views alongside close-ups of her face and full-body pose against a clean white background.\n<Environment>: A dimly lit, moody bedroom with soft ambient lighting, blurred background furniture, and a warm, intimate atmosphere.\n<Prop or VFX>: None.\n\nsummary:\nreference generation — a continuous, sensual scene featuring the lavender-haired woman in a vintage-lens aesthetic with soft bokeh and gentle camera movement.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved — lavender hair, blue eyes, white halter top, black corset panel, teal jacket with purple fur trim, white heeled boots, playful and confident expression.\n\ndetailed_description:\nThe target video uses a vintage anime-style aesthetic with soft glow, wide-open lens, swirly bokeh, low contrast, and gentle lens flare.\n[Shot 1] At 00:00.000, the camera executes a smooth [TRACKING_LEFT] lateral movement, gliding left while keeping the subject centered. The lavender-haired woman stands in a dimly lit bedroom, her teal jacket with fluffy purple fur trim draped over her shoulders. She breathes naturally, her chest rising and falling visibly, and shifts her weight slightly. Her expression is playful and confident; she glances toward the camera with a knowing smirk, then looks away with a soft, inviting smile. Her hands rest lightly at her sides, fingers slightly curled. The soft lighting wraps around her form, emphasizing the curves of her white halter top and black corset panel. The background remains softly blurred, with warm ambient light creating a cozy, intimate mood. The camera’s steady leftward motion maintains a dynamic yet intimate framing throughout the five-second clip.\n\noverall_soundscape:\nSoft ambient room tone with distant muffled music, gentle fabric rustle as she shifts her jacket, subtle breathing, and a faint, sensual hum in the background.\n\nnon_diegetic_music:\n[MUSIC]\nMUSIC: Lo-fi chillwave, soft synth pads, warm bass, subtle vinyl crackle, intimate and sensual mood."
+        "text": "subject_definitions:\n<Subject 1> is a voluptuous anime-style woman with vibrant blue braided hair, glowing pink eyes, and a playful, confident smile. She has prominent tattoos on her arms and neck, wears a black choker, layered necklaces with a gold pendant, and brown leather harness straps over bare skin. Her nails are long and painted purple-pink.\n<Picture 1> is a high-detail anime portrait with soft studio lighting, glossy skin texture, and a clean white background.\n<Environment>: Intimate, softly lit bedroom with warm ambient glow and blurred background details.\n<Prop or VFX>: None.\n\nsummary:\nreference generation — a continuous, sensual scene featuring the blue-haired woman in a dimly lit bedroom, moving with fluid, alluring motion.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved — vibrant blue braided hair, pink eyes, tattoos, choker, gold pendant, leather harness straps, purple-pink nails, voluptuous figure, confident expression.\n\ndetailed_description:\nThe target video uses a smooth anime-style aesthetic with soft lighting and fluid motion.\n[Shot 1] At 00:00.000, the blue-haired woman enters the frame from the right, her long braids swaying gently. She glides toward the camera with a sultry, confident smile, her pink eyes locking onto the viewer. Her hands move expressively near her face and chest, fingers brushing her ear and collarbone with deliberate grace. The leather harness straps shift subtly with her movements, the gold pendant catching the warm light. Her tattoos ripple softly as she turns her head, revealing the intricate designs on her neck and arms. The camera slowly pushes in, maintaining an intimate close-up that emphasizes her glossy skin, full lips, and the playful glint in her eyes. The background remains softly blurred, keeping all focus on her fluid, alluring presence.\n\noverall_soundscape:\nSoft ambient bedroom hum with distant muffled music. Gentle breathing and subtle fabric rustle as she moves. A low, warm voice (female, sultry, confident) speaks in a whispery tone, matching her playful expression.\n\nnon_diegetic_music:\nN/A"
       },
       "color": "#1f9eb2",
       "bgcolor": "#233639"
@@ -1557,38 +1559,6 @@
       "VAE"
     ],
     [
-      474,
-      220,
-      0,
-      105,
-      0,
-      "INT"
-    ],
-    [
-      475,
-      220,
-      1,
-      105,
-      1,
-      "INT"
-    ],
-    [
-      194,
-      105,
-      0,
-      92,
-      0,
-      "VIDEO"
-    ],
-    [
-      562,
-      261,
-      4,
-      92,
-      1,
-      "STRING"
-    ],
-    [
       561,
       261,
       4,
@@ -1603,6 +1573,22 @@
       254,
       0,
       "IMAGE"
+    ],
+    [
+      474,
+      220,
+      0,
+      105,
+      0,
+      "INT"
+    ],
+    [
+      475,
+      220,
+      1,
+      105,
+      1,
+      "INT"
     ],
     [
       559,
@@ -1643,6 +1629,22 @@
       105,
       7,
       "MODEL"
+    ],
+    [
+      194,
+      105,
+      0,
+      92,
+      0,
+      "VIDEO"
+    ],
+    [
+      562,
+      261,
+      4,
+      92,
+      1,
+      "STRING"
     ]
   ],
   "groups": [
@@ -1739,7 +1741,7 @@
         "state": {
           "lastGroupId": 34,
           "lastNodeId": 283,
-          "lastLinkId": 620,
+          "lastLinkId": 622,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2040,13 +2042,13 @@
             ]
           },
           {
-            "id": "5f24b93a-cd81-4699-a9be-aacc04bc774c",
-            "name": "lora_name_1",
-            "type": "COMBO",
+            "id": "603bdcf7-8ed6-422e-a8b0-a9d4e754b525",
+            "name": "strength_model",
+            "type": "FLOAT",
             "linkIds": [
-              620
+              622
             ],
-            "label": "turbo_lora",
+            "label": "strength_lora",
             "pos": [
               -2453.435546875,
               5184
@@ -2158,7 +2160,7 @@
             "flags": {
               "collapsed": false
             },
-            "order": 7,
+            "order": 6,
             "mode": 0,
             "inputs": [
               {
@@ -2203,7 +2205,7 @@
               140
             ],
             "flags": {},
-            "order": 8,
+            "order": 7,
             "mode": 0,
             "inputs": [
               {
@@ -2272,7 +2274,7 @@
               174
             ],
             "flags": {},
-            "order": 11,
+            "order": 10,
             "mode": 0,
             "inputs": [
               {
@@ -2331,7 +2333,7 @@
               70
             ],
             "flags": {},
-            "order": 13,
+            "order": 12,
             "mode": 0,
             "inputs": [
               {
@@ -2379,7 +2381,7 @@
               60
             ],
             "flags": {},
-            "order": 9,
+            "order": 8,
             "mode": 0,
             "inputs": [
               {
@@ -2442,11 +2444,11 @@
               "Node name for S&R": "RandomNoise"
             },
             "widgets_values": [
-              37920143948615,
+              662541240765331,
               "randomize"
             ],
             "widgets_values_named": {
-              "noise_seed": 37920143948615,
+              "noise_seed": 662541240765331,
               "control_after_generate": "randomize"
             }
           },
@@ -2462,7 +2464,7 @@
               90
             ],
             "flags": {},
-            "order": 5,
+            "order": 4,
             "mode": 0,
             "inputs": [
               {
@@ -2518,7 +2520,7 @@
               61.260156249999454
             ],
             "flags": {},
-            "order": 14,
+            "order": 13,
             "mode": 0,
             "inputs": [
               {
@@ -2565,7 +2567,7 @@
               130
             ],
             "flags": {},
-            "order": 6,
+            "order": 5,
             "mode": 0,
             "inputs": [
               {
@@ -2631,8 +2633,8 @@
               82
             ],
             "flags": {},
-            "order": 15,
-            "mode": 4,
+            "order": 14,
+            "mode": 0,
             "inputs": [
               {
                 "localized_name": "modello",
@@ -2697,7 +2699,7 @@
             "flags": {
               "collapsed": false
             },
-            "order": 12,
+            "order": 11,
             "mode": 0,
             "inputs": [
               {
@@ -2901,7 +2903,7 @@
               504
             ],
             "flags": {},
-            "order": 17,
+            "order": 15,
             "mode": 0,
             "inputs": [
               {
@@ -3095,75 +3097,18 @@
             }
           },
           {
-            "id": 213,
-            "type": "LoraLoaderModelOnly",
-            "pos": [
-              -1167.9874336357952,
-              4363.003503330946
-            ],
-            "size": [
-              330.6487829390876,
-              106.57732339190989
-            ],
-            "flags": {},
-            "order": 16,
-            "mode": 4,
-            "inputs": [
-              {
-                "localized_name": "model",
-                "name": "model",
-                "type": "MODEL",
-                "link": 581
-              },
-              {
-                "localized_name": "lora_name",
-                "name": "lora_name",
-                "type": "COMBO",
-                "widget": {
-                  "name": "lora_name"
-                },
-                "link": 620
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "MODELLO",
-                "name": "MODEL",
-                "type": "MODEL",
-                "links": [
-                  618
-                ]
-              }
-            ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.34.2",
-              "Node name for S&R": "LoraLoaderModelOnly"
-            },
-            "widgets_values": [
-              "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
-              1
-            ],
-            "widgets_values_named": {
-              "lora_name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
-              "strength_model": 1
-            },
-            "color": "#223",
-            "bgcolor": "#335"
-          },
-          {
             "id": 255,
             "type": "BlockSparseAttention",
             "pos": [
-              -387.7488557904526,
-              4225.472480885021
+              -797.1138474756908,
+              4215.244902640779
             ],
             "size": [
               278.4,
               250
             ],
             "flags": {},
-            "order": 18,
+            "order": 16,
             "mode": 0,
             "inputs": [
               {
@@ -3236,7 +3181,7 @@
             "flags": {
               "collapsed": false
             },
-            "order": 10,
+            "order": 9,
             "mode": 0,
             "inputs": [
               {
@@ -3273,22 +3218,22 @@
             "id": 262,
             "type": "ModelAttentionBackend",
             "pos": [
-              -777.3854952765786,
-              4430.252995567847
+              -1182.1716443243067,
+              4426.1380226093015
             ],
             "size": [
               326.9693359375,
               58
             ],
             "flags": {},
-            "order": 4,
+            "order": 17,
             "mode": 0,
             "inputs": [
               {
                 "localized_name": "model",
                 "name": "model",
                 "type": "MODEL",
-                "link": 618
+                "link": 621
               }
             ],
             "outputs": [
@@ -3327,7 +3272,7 @@
               106.57732339190989
             ],
             "flags": {},
-            "order": 19,
+            "order": 18,
             "mode": 4,
             "inputs": [
               {
@@ -3344,6 +3289,15 @@
                   "name": "lora_name"
                 },
                 "link": 608
+              },
+              {
+                "localized_name": "strength_model",
+                "name": "strength_model",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_model"
+                },
+                "link": 622
               }
             ],
             "outputs": [
@@ -3352,7 +3306,7 @@
                 "name": "MODEL",
                 "type": "MODEL",
                 "links": [
-                  581
+                  621
                 ]
               }
             ],
@@ -3384,7 +3338,7 @@
               412
             ],
             "flags": {},
-            "order": 20,
+            "order": 19,
             "mode": 0,
             "inputs": [
               {
@@ -3495,7 +3449,7 @@
               "",
               8192,
               false,
-              514928747,
+              3356217977,
               "randomize",
               false,
               false,
@@ -3509,7 +3463,7 @@
               "prompt": "",
               "max_tokens": 8192,
               "keep_model_loaded": false,
-              "seed": 514928747,
+              "seed": 3356217977,
               "control_after_generate": "randomize",
               "keep_last_prompt": false,
               "passthrough": false,
@@ -3570,23 +3524,11 @@
             "flags": {}
           },
           {
-            "id": 21,
-            "title": "TURBO LORA",
-            "bounding": [
-              -1191.185232924666,
-              4280.357727200934,
-              372.9209596048004,
-              216.78178062247116
-            ],
-            "color": "#8AA",
-            "flags": {}
-          },
-          {
             "id": 25,
             "title": "BLOCKSPARSE ATTN",
             "bounding": [
-              -410.090038571911,
-              4147.074323887613,
+              -819.4550302571495,
+              4136.846745643372,
               329.11316764962044,
               352.2657506863061
             ],
@@ -3597,8 +3539,8 @@
             "id": 27,
             "title": "KITCHEN ATTENTION",
             "bounding": [
-              -791.5484614567498,
-              4356.884600215981,
+              -1196.334610504478,
+              4352.769627257435,
               346.9693359375,
               138
             ],
@@ -3840,14 +3782,6 @@
             "type": "MODEL"
           },
           {
-            "id": 581,
-            "origin_id": 269,
-            "origin_slot": 0,
-            "target_id": 213,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
             "id": 596,
             "origin_id": -10,
             "origin_slot": 2,
@@ -3944,12 +3878,60 @@
             "type": "COMBO"
           },
           {
+            "id": 617,
+            "origin_id": 255,
+            "origin_slot": 0,
+            "target_id": 170,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 607,
+            "origin_id": -10,
+            "origin_slot": 14,
+            "target_id": 276,
+            "target_slot": 8,
+            "type": "BOOLEAN"
+          },
+          {
+            "id": 605,
+            "origin_id": -10,
+            "origin_slot": 12,
+            "target_id": 276,
+            "target_slot": 9,
+            "type": "COMBO"
+          },
+          {
+            "id": 621,
+            "origin_id": 269,
+            "origin_slot": 0,
+            "target_id": 262,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 622,
+            "origin_id": -10,
+            "origin_slot": 22,
+            "target_id": 269,
+            "target_slot": 2,
+            "type": "FLOAT"
+          },
+          {
             "id": 205,
             "origin_id": 111,
             "origin_slot": 0,
             "target_id": 107,
             "target_slot": 0,
             "type": "FLOAT"
+          },
+          {
+            "id": 619,
+            "origin_id": 262,
+            "origin_slot": 0,
+            "target_id": 255,
+            "target_slot": 0,
+            "type": "MODEL"
           },
           {
             "id": 594,
@@ -4046,54 +4028,6 @@
             "target_id": 224,
             "target_slot": 18,
             "type": "INT"
-          },
-          {
-            "id": 607,
-            "origin_id": -10,
-            "origin_slot": 14,
-            "target_id": 276,
-            "target_slot": 8,
-            "type": "BOOLEAN"
-          },
-          {
-            "id": 605,
-            "origin_id": -10,
-            "origin_slot": 12,
-            "target_id": 276,
-            "target_slot": 9,
-            "type": "COMBO"
-          },
-          {
-            "id": 617,
-            "origin_id": 255,
-            "origin_slot": 0,
-            "target_id": 170,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 618,
-            "origin_id": 213,
-            "origin_slot": 0,
-            "target_id": 262,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 619,
-            "origin_id": 262,
-            "origin_slot": 0,
-            "target_id": 255,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 620,
-            "origin_id": -10,
-            "origin_slot": 22,
-            "target_id": 213,
-            "target_slot": 1,
-            "type": "COMBO"
           }
         ],
         "extra": {
@@ -4106,7 +4040,7 @@
         "state": {
           "lastGroupId": 34,
           "lastNodeId": 283,
-          "lastLinkId": 620,
+          "lastLinkId": 622,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4668,33 +4602,22 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.57.6",
+    "frontendVersion": "1.59.15",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6411896079376327,
+      "scale": 0.641189607937633,
       "offset": [
-        3191.3492434744826,
-        -4138.956034913084
+        3608.172685702018,
+        -4128.1454013649445
       ]
     }
   },
   "extensions": {
-    "models": [
-      {
-        "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
-        "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
-        "directory": "diffusion_models"
-      },
-      {
-        "name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
-        "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
-        "directory": "loras"
-      }
-    ],
-    "seed_widgets": {}
+    "seed_widgets": {},
+    "models": []
   },
   "version": 0.4,
   "seed_widgets": {}
