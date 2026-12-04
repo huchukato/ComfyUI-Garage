@@ -91,7 +91,6 @@ LTX_MODELS=(
 # Qwen Image 2.1 models
 QWEN21_MODELS=(
     # ── Qwen Image 2.1 official Comfy-Org int8_convrot — stock name the workflows expect ──
-    "diffusion_models|qwen_image_2.1_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_int8_convrot.safetensors|7200000000"
     "diffusion_models|qwen_image_2.1_turbo_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors|7300000000"
     "diffusion_models|qwen-image-2.1-step90000-INT8-ConvRot-comfy.safetensors|https://huggingface.co/huchukato/garage/resolve/main/diffusion_models/qwen-image-2.1-step90000-INT8-ConvRot-comfy.safetensors|7000000000"
     # ── Heretic (uncensored) Qwen3-VL-8B encoder, int8 convrot — saved under the stock name the workflow expects ──

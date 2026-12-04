@@ -1,4 +1,4 @@
-# [MiniMax H3] NSFW T2VA/I2VA/FL2VA/R2VA Workflows 🎬 Auto Prompt | Native Audio | TensorRT Upscale | RIFE Interpolation
+# [MiniMax H3] NSFW T2VA/I2VA/FL2VA/R2VA + Director NG Workflows 🎬 Auto Prompt | Native Audio | TensorRT Upscale | RIFE Interpolation
 
 ![MiniMax H3 Qwen3VL](https://raw.githubusercontent.com/huchukato/ComfyUI-QwenVL-Mod/main/img/bannerminimax.png)
 
@@ -27,11 +27,28 @@ Deploy the endpoint → attach a ≥160 GB network volume → paste the endpoint
 
 ---
 
+## ⬆️ 2026/12/04 UPDATE ⬆️
+
+### 🎬 Director NG — A Full Studio Inside One Node
+
+The next generation of the Director ships: **`MiniMaxH3-Director-NG-R2VA-Qwen3.5.json`** — timeline-driven multi-shot videos with native audio, built on the new **H3 Studio nodes** ([huchukato/ComfyUI-MiniMaxH3-Director-Enhanced](https://github.com/huchukato/ComfyUI-MiniMaxH3-Director-Enhanced)) — now **in the ComfyUI Manager registry**: install from Manager (search `MiniMaxH3-Director`) or `git clone` + restart:
+
+- **Content cards** (Context Image / Audio / Text): each picture, sound or note gets a name — write `@Hero` or `@Logo` in a shot and H3 keeps it recognizable. **Logos and text come out right**: verified on a real brand logo, reproduced instead of invented. Per-card retention sliders (Identity / Outfit / Pose / Background)
+- **Two ways to write**: put a plain idea in the Prompt field and hit **Make H3 prompt** — the AI splits it into shots and writes every shot text — or write each shot yourself on the timeline
+- **Speech modes**: Dialogue / Narrator (voice-over) / Singing / No speech — plus Ambience and Music fields for the native soundscape
+- **Storyboard node** (optional): draws the shot panels with Qwen Image 2.1 first, so you check compositions before spending render time — skippable, the Director works without it
+- **Render parts** auto-split long videos with "continue picture and sound" transitions + overlap control; Turbo mode for fast drafts
+- **ComfyUI only** — the Studio is a full GUI inside the nodes, it is not (and cannot be) a ForgeHub recipe; the app drives the T2VA/I2VA/FL2VA/R2VA endpoints instead
+- **⚠️ Bypass does NOT hide a card**: context cards travel inside the pipe — a bypassed card still counts as an active reference. Unwire or delete the node to exclude it
+- Also ships: **9 official example workflows** (text to video, characters & voice, music video, shots from pictures, storyboard, control video, inpaint, custom sampling) — auto-downloaded at pod boot in `workflows/Director NG`
+
+---
+
 ## ⬆️ 2026/10/23 UPDATE ⬆️
 
 ### 🎬 MiniMax H3 Director — Two New Workflows
 
-The pack adds the **Director pair** — timeline-driven multi-scene videos with audio, powered by the new **MiniMaxH3-Director** custom node — [huchukato/ComfyUI-MiniMaxH3-Director-Enhanced](https://github.com/huchukato/ComfyUI-MiniMaxH3-Director-Enhanced). Not yet in the Manager registry — install via git and restart ComfyUI:
+The pack adds the **Director pair** — timeline-driven multi-scene videos with audio, powered by the new **MiniMaxH3-Director** custom node — [huchukato/ComfyUI-MiniMaxH3-Director-Enhanced](https://github.com/huchukato/ComfyUI-MiniMaxH3-Director-Enhanced). In the ComfyUI Manager registry — install from Manager (search `MiniMaxH3-Director`) or via git and restart ComfyUI:
 
 ```bash
 cd ComfyUI/custom_nodes
