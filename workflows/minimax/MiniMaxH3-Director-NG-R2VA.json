@@ -1,0 +1,3238 @@
+{
+  "id": "edd0380f-4862-41a1-b13e-53897e7e532d",
+  "revision": 0,
+  "last_node_id": 439,
+  "last_link_id": 933,
+  "nodes": [
+    {
+      "id": 6,
+      "type": "NGContextConnector",
+      "pos": [
+        1270,
+        0
+      ],
+      "size": [
+        660,
+        413
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 27
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 29
+        },
+        {
+          "name": "audio_vae",
+          "type": "VAE",
+          "link": 30
+        },
+        {
+          "name": "model_fl2va",
+          "shape": 7,
+          "type": "MODEL",
+          "link": 25
+        },
+        {
+          "name": "model_ref2va",
+          "shape": 7,
+          "type": "MODEL",
+          "link": 26
+        },
+        {
+          "name": "ai_provider",
+          "shape": 7,
+          "type": "NG_AI_PROVIDER",
+          "link": 20
+        },
+        {
+          "label": "context text 1",
+          "name": "context_text.text_0",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "label": "context image 1",
+          "name": "context_image.image_0",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": 6
+        },
+        {
+          "label": "context image 2",
+          "name": "context_image.image_1",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": 932
+        },
+        {
+          "label": "context image 3",
+          "name": "context_image.image_2",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": 933
+        },
+        {
+          "label": "context image 4",
+          "name": "context_image.image_3",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "label": "context video 1",
+          "name": "context_video.video_0",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "label": "context audio 1",
+          "name": "context_audio.audio_0",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "name": "preview_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 31
+        },
+        {
+          "name": "model_patch",
+          "shape": 7,
+          "type": "MODEL_PATCH",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "H3 context",
+          "type": "NG_DIRECTOR_INPUT",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGContextConnector"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "ng_product": ""
+      },
+      "color": "#162b45",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 7,
+      "type": "NGContextImage",
+      "pos": [
+        500,
+        0
+      ],
+      "size": [
+        660,
+        780
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "ai_provider",
+          "shape": 7,
+          "type": "NG_AI_PROVIDER",
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "name": "context",
+          "type": "NG_CONTEXT",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "ng_preview_settings": {
+          "volume": 1,
+          "fade_in": 0,
+          "fade_out": 0
+        },
+        "Node name for S&R": "NGContextImage",
+        "ng_analysis": {
+          "fingerprint": "[\"Qwen21_2026-11-06_001__1.jpg\",\"A metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations.\",\"[\\\"character\\\"]\"]",
+          "model": "HF: Qwen3.5-9B-Defiant-Fable-Heretic"
+        }
+      },
+      "widgets_values": [
+        "Qwen21_2026-11-06_001__1.jpg",
+        "Forge",
+        "A metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations.",
+        "character",
+        "reference",
+        "high",
+        "ctx_luna",
+        "#a774f2",
+        "[\"character\"]",
+        "[\"reference\"]",
+        "",
+        "",
+        "image",
+        ""
+      ],
+      "widgets_values_named": {
+        "image": "Qwen21_2026-11-06_001__1.jpg",
+        "name": "Forge",
+        "description": "A metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations.",
+        "content": "character",
+        "usage": "reference",
+        "preserve": "high",
+        "context_id": "ctx_luna",
+        "color": "#a774f2",
+        "content_roles": "[\"character\"]",
+        "usage_roles": "[\"reference\"]",
+        "context_options": "",
+        "subject_ids": "",
+        "upload": "image",
+        "h3c_card": ""
+      },
+      "color": "#192842",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 9,
+      "type": "NGH3Director",
+      "pos": [
+        1960,
+        0
+      ],
+      "size": [
+        1400,
+        1077
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "context",
+          "type": "NG_DIRECTOR_INPUT",
+          "link": 8
+        },
+        {
+          "name": "prepend_text",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "result",
+          "type": "NG_DIRECTOR_RESULT",
+          "links": [
+            9
+          ]
+        },
+        {
+          "name": "chunks",
+          "shape": 6,
+          "type": "NG_CHUNK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "ng_context_names": {
+          "ctx_luna": "Forge",
+          "ctx_2027eccc0eed40bcdfa9f7813cf5b887": "Logo",
+          "ctx_6a3a1a7dfdc2132d476ba2b6cc112c21": "Forge 3"
+        },
+        "Node name for S&R": "NGH3Director",
+        "models": [
+          {
+            "name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+            "directory": "loras"
+          },
+          {
+            "name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+            "directory": "loras"
+          }
+        ]
+      },
+      "widgets_values": [
+        "@Forge, the violet android mascot, awakens in a dark tech forge, conjures a glowing data orb between his hands, light circuits race across the floor, cinematic reveal of the FORGEHUB logo.",
+        "{\"format\":\"h3-director-shots\",\"schema_version\":1,\"shots\":[{\"id\":\"b50f685c-8d18-4e2b-af15-c47fd4e74871\",\"start\":0,\"end\":8,\"text\":\"0–4s: A low-angle wide shot of @Forge standing motionless in the center of a dimly lit tech forge. The metallic humanoid robot, with glowing purple eyes and a floating neural network halo above its head, slowly raises its arms from its sides. The camera holds a static shot. 4–8s: A low-angle wide shot of @Forge standing motionless in the center of a dimly lit tech forge. The metallic humanoid robot, with glowing purple eyes and a floating neural network halo above its head, slowly raises its arms from its sides. Light circuits begin to race across the floor around its feet as the ambient darkness begins to shift. The camera pushes in with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"d570d51a-c3de-4a51-b3f3-3d54824aeac6\",\"start\":8,\"end\":14,\"text\":\"0–3s: A medium close-up of @Forge’s hands as they come together in front of its chest. Violet energy swirls between its palms, coalescing into a glowing data orb that pulses with rhythmic light. The camera arcs upward with medium amplitude at moderate speed. 3–6s: A medium close-up of @Forge’s hands as they come together in front of its chest. Violet energy swirls between its palms, coalescing into a glowing data orb that pulses with rhythmic light. The robot’s expression shifts from neutral to focused intensity, its purple eyes narrowing slightly. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"5a8e1b51-1d66-4827-9f87-2dabbd029380\",\"start\":14,\"end\":17,\"text\":\"0–1.8s: A wide cinematic shot from behind @Forge as it hovers the glowing data orb above its head. The orb expands, emitting a brilliant violet light that illuminates the forge’s intricate machinery and racing floor circuits. The camera pulls back with large amplitude at fast speed. 1.8–4.2s: A wide cinematic shot from behind @Forge as it hovers the glowing data orb above its head. The orb expands, emitting a brilliant violet light that illuminates the forge’s intricate machinery and racing floor circuits. The FORGEHUB logo materializes in the center of the orb, glowing with sharp, geometric precision. The camera tilts up to frame the logo as it ignites. 4.2–6s: A wide cinematic shot from behind @Forge as it hovers the glowing data orb above its head. The orb expands, emitting a brilliant violet light that illuminates the forge’s intricate machinery and racing floor circuits. The FORGEHUB logo materializes in the center of the orb, glowing with sharp, geometric precision before the light flares into a final reveal. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null}],\"audio\":[],\"audio_lanes\":[],\"look\":\"3D CG, a dark metallic forge bathed in violet and deep blue light with sparks and glowing circuitry scattered across the floor.\",\"part_prompts\":[{\"index\":0,\"key\":\"5f8282269ba1\",\"text\":\"subject_definitions:\\n<Subject 1> is a metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations, shown in <Picture 1>.\\n\\nsummary: [reference generation] This part depicts the awakening of the violet android mascot Forge within a dark, circuit-lit tech forge, as it raises its arms and conjures a glowing data orb between its palms. <Picture 1> provides the visual reference for Forge’s metallic form, glowing eyes, and floating neural halo, while <Subject 1> is the animated embodiment of that design in motion.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, a dark metallic forge bathed in violet and deep blue light with sparks and glowing circuitry scattered across the floor. [Shot 1] 0–4s: A low-angle wide shot of <Subject 1> standing centered in the frame, its segmented metallic armor reflecting the ambient glow. Forge’s glowing purple eyes flicker to life, and its floating neural network halo above the head pulses softly. The robot slowly lifts both arms from its sides, fingers curling slightly as if drawing power from the air. The camera holds a static shot, allowing the viewer to absorb the stillness before motion begins. 4–8s: The same low-angle wide shot continues, but now light circuits begin to race across the floor around Forge’s feet, their motion synchronized with a low hum. The ambient darkness shifts subtly, as if the forge is waking. The camera pushes in with small amplitude at slow speed, tightening the frame on the robot’s rising posture and the pulsing halo above its head. [Shot 2] At 00:08.000, the camera cuts to a new shot. 8–11s: A medium close-up of <Subject 1>’s hands as they come together in front of its chest. Violet energy swirls between its palms, coalescing into a glowing data orb that pulses with rhythmic light. The camera arcs upward with medium amplitude at moderate speed, following the orb’s ascent and revealing more of Forge’s upper torso and chest emblem marked ‘H’.\\n\\noverall_soundscape: The forge hums with a low, resonant thrum, punctuated by the crackle of distant sparks and the soft whir of cooling metal. A faint electrical buzz rises as the circuits on the floor activate, syncing with the rhythm of the glowing orb.\\n\\nnon_diegetic_music: N/A\",\"by\":\"ai\"},{\"index\":1,\"key\":\"3dc60828a3d2\",\"text\":\"subject_definitions:\\n<Subject 1> is a metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment shows @Forge, the violet android mascot, conjuring a glowing data orb in a dark tech forge and culminating in a cinematic reveal of the FORGEHUB logo. <Picture 1> provides the metallic humanoid robot’s appearance—glowing purple eyes, chest ‘H’ emblem, and floating neural halo—while <Subject 1> anchors the action as the robot manipulates the orb and the logo ignites.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, a dark metallic forge bathed in violet and deep blue light with sparks and glowing circuitry scattered across the floor. [Shot 1] 0–1.8s: A medium close-up of <Subject 1>’s hands as they come together in front of its chest. Violet energy swirls between its palms, coalescing into a glowing data orb that pulses with rhythmic light. The robot’s expression shifts from neutral to focused intensity, its purple eyes narrowing slightly. The camera holds a static shot. 1.8–4.8s: The orb pulses faster, its light casting sharp reflections on the robot’s segmented armor. Its neural halo flickers in sync with the orb’s rhythm. The camera remains static, keeping the hands and orb centered in the frame. [Shot 2] At 00:04.792, the camera cuts to a new shot. 0–1.8s: A wide cinematic shot from behind <Subject 1> as it hovers the glowing data orb above its head. The orb expands, emitting a brilliant violet light that illuminates the forge’s intricate machinery and racing floor circuits. The camera pulls back with large amplitude at fast speed. 1.8–4.2s: The FORGEHUB logo materializes in the center of the orb, glowing with sharp, geometric precision. The camera tilts up to frame the logo as it ignites. 4.2–6s: The logo flares into a final reveal, its light washing over the forge’s dark surfaces. The camera holds a static shot.\\n\\noverall_soundscape: Low metallic hums from the forge’s machinery blend with the crackle of electrical arcs and the soft whir of cooling vents.\\n\\nnon_diegetic_music: N/A\",\"by\":\"ai\"}]}",
+        20,
+        0,
+        1344,
+        768,
+        "ref2va",
+        "video_audio",
+        "22",
+        "deep sub-bass hum of a machine forge, electric crackle of an energy orb, soft servo whirs, distant metallic resonance",
+        "",
+        "None",
+        931366294,
+        "fixed",
+        8,
+        "euler",
+        "beta",
+        12,
+        3,
+        false,
+        "none",
+        "none",
+        "crop",
+        "max",
+        "",
+        true,
+        true,
+        1,
+        0,
+        1,
+        "{\"qwen_encoder\":\"qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors\"}",
+        "video",
+        false,
+        ""
+      ],
+      "widgets_values_named": {
+        "idea": "@Forge, the violet android mascot, awakens in a dark tech forge, conjures a glowing data orb between his hands, light circuits race across the floor, cinematic reveal of the FORGEHUB logo.",
+        "shots": "{\"format\":\"h3-director-shots\",\"schema_version\":1,\"shots\":[{\"id\":\"b50f685c-8d18-4e2b-af15-c47fd4e74871\",\"start\":0,\"end\":8,\"text\":\"0–4s: A low-angle wide shot of @Forge standing motionless in the center of a dimly lit tech forge. The metallic humanoid robot, with glowing purple eyes and a floating neural network halo above its head, slowly raises its arms from its sides. The camera holds a static shot. 4–8s: A low-angle wide shot of @Forge standing motionless in the center of a dimly lit tech forge. The metallic humanoid robot, with glowing purple eyes and a floating neural network halo above its head, slowly raises its arms from its sides. Light circuits begin to race across the floor around its feet as the ambient darkness begins to shift. The camera pushes in with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"d570d51a-c3de-4a51-b3f3-3d54824aeac6\",\"start\":8,\"end\":14,\"text\":\"0–3s: A medium close-up of @Forge’s hands as they come together in front of its chest. Violet energy swirls between its palms, coalescing into a glowing data orb that pulses with rhythmic light. The camera arcs upward with medium amplitude at moderate speed. 3–6s: A medium close-up of @Forge’s hands as they come together in front of its chest. Violet energy swirls between its palms, coalescing into a glowing data orb that pulses with rhythmic light. The robot’s expression shifts from neutral to focused intensity, its purple eyes narrowing slightly. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"5a8e1b51-1d66-4827-9f87-2dabbd029380\",\"start\":14,\"end\":17,\"text\":\"0–1.8s: A wide cinematic shot from behind @Forge as it hovers the glowing data orb above its head. The orb expands, emitting a brilliant violet light that illuminates the forge’s intricate machinery and racing floor circuits. The camera pulls back with large amplitude at fast speed. 1.8–4.2s: A wide cinematic shot from behind @Forge as it hovers the glowing data orb above its head. The orb expands, emitting a brilliant violet light that illuminates the forge’s intricate machinery and racing floor circuits. The FORGEHUB logo materializes in the center of the orb, glowing with sharp, geometric precision. The camera tilts up to frame the logo as it ignites. 4.2–6s: A wide cinematic shot from behind @Forge as it hovers the glowing data orb above its head. The orb expands, emitting a brilliant violet light that illuminates the forge’s intricate machinery and racing floor circuits. The FORGEHUB logo materializes in the center of the orb, glowing with sharp, geometric precision before the light flares into a final reveal. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null}],\"audio\":[],\"audio_lanes\":[],\"look\":\"3D CG, a dark metallic forge bathed in violet and deep blue light with sparks and glowing circuitry scattered across the floor.\",\"part_prompts\":[{\"index\":0,\"key\":\"5f8282269ba1\",\"text\":\"subject_definitions:\\n<Subject 1> is a metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations, shown in <Picture 1>.\\n\\nsummary: [reference generation] This part depicts the awakening of the violet android mascot Forge within a dark, circuit-lit tech forge, as it raises its arms and conjures a glowing data orb between its palms. <Picture 1> provides the visual reference for Forge’s metallic form, glowing eyes, and floating neural halo, while <Subject 1> is the animated embodiment of that design in motion.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, a dark metallic forge bathed in violet and deep blue light with sparks and glowing circuitry scattered across the floor. [Shot 1] 0–4s: A low-angle wide shot of <Subject 1> standing centered in the frame, its segmented metallic armor reflecting the ambient glow. Forge’s glowing purple eyes flicker to life, and its floating neural network halo above the head pulses softly. The robot slowly lifts both arms from its sides, fingers curling slightly as if drawing power from the air. The camera holds a static shot, allowing the viewer to absorb the stillness before motion begins. 4–8s: The same low-angle wide shot continues, but now light circuits begin to race across the floor around Forge’s feet, their motion synchronized with a low hum. The ambient darkness shifts subtly, as if the forge is waking. The camera pushes in with small amplitude at slow speed, tightening the frame on the robot’s rising posture and the pulsing halo above its head. [Shot 2] At 00:08.000, the camera cuts to a new shot. 8–11s: A medium close-up of <Subject 1>’s hands as they come together in front of its chest. Violet energy swirls between its palms, coalescing into a glowing data orb that pulses with rhythmic light. The camera arcs upward with medium amplitude at moderate speed, following the orb’s ascent and revealing more of Forge’s upper torso and chest emblem marked ‘H’.\\n\\noverall_soundscape: The forge hums with a low, resonant thrum, punctuated by the crackle of distant sparks and the soft whir of cooling metal. A faint electrical buzz rises as the circuits on the floor activate, syncing with the rhythm of the glowing orb.\\n\\nnon_diegetic_music: N/A\",\"by\":\"ai\"},{\"index\":1,\"key\":\"3dc60828a3d2\",\"text\":\"subject_definitions:\\n<Subject 1> is a metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment shows @Forge, the violet android mascot, conjuring a glowing data orb in a dark tech forge and culminating in a cinematic reveal of the FORGEHUB logo. <Picture 1> provides the metallic humanoid robot’s appearance—glowing purple eyes, chest ‘H’ emblem, and floating neural halo—while <Subject 1> anchors the action as the robot manipulates the orb and the logo ignites.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, a dark metallic forge bathed in violet and deep blue light with sparks and glowing circuitry scattered across the floor. [Shot 1] 0–1.8s: A medium close-up of <Subject 1>’s hands as they come together in front of its chest. Violet energy swirls between its palms, coalescing into a glowing data orb that pulses with rhythmic light. The robot’s expression shifts from neutral to focused intensity, its purple eyes narrowing slightly. The camera holds a static shot. 1.8–4.8s: The orb pulses faster, its light casting sharp reflections on the robot’s segmented armor. Its neural halo flickers in sync with the orb’s rhythm. The camera remains static, keeping the hands and orb centered in the frame. [Shot 2] At 00:04.792, the camera cuts to a new shot. 0–1.8s: A wide cinematic shot from behind <Subject 1> as it hovers the glowing data orb above its head. The orb expands, emitting a brilliant violet light that illuminates the forge’s intricate machinery and racing floor circuits. The camera pulls back with large amplitude at fast speed. 1.8–4.2s: The FORGEHUB logo materializes in the center of the orb, glowing with sharp, geometric precision. The camera tilts up to frame the logo as it ignites. 4.2–6s: The logo flares into a final reveal, its light washing over the forge’s dark surfaces. The camera holds a static shot.\\n\\noverall_soundscape: Low metallic hums from the forge’s machinery blend with the crackle of electrical arcs and the soft whir of cooling vents.\\n\\nnon_diegetic_music: N/A\",\"by\":\"ai\"}]}",
+        "project_seconds": 20,
+        "chunk_seconds": 0,
+        "width": 1344,
+        "height": 768,
+        "mode": "ref2va",
+        "continuity": "video_audio",
+        "pin_frames": "22",
+        "soundscape": "deep sub-bass hum of a machine forge, electric crackle of an energy orb, soft servo whirs, distant metallic resonance",
+        "music": "",
+        "style": "None",
+        "seed": 931366294,
+        "control_after_generate": "fixed",
+        "steps": 8,
+        "sampler_name": "euler",
+        "scheduler": "beta",
+        "shift_video": 12,
+        "shift_audio": 3,
+        "turbo": false,
+        "turbo_lora_fl2va": "none",
+        "turbo_lora_ref2va": "none",
+        "resize_method": "crop",
+        "ref_image_size": "max",
+        "prompt_override": "",
+        "resume": true,
+        "resume_delete_done": true,
+        "control_strength": 1,
+        "control_start": 0,
+        "control_end": 1,
+        "models": "{\"qwen_encoder\":\"qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors\"}",
+        "output": "video",
+        "spectrum": false,
+        "h3_director": ""
+      },
+      "color": "#172a48",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 10,
+      "type": "NGProjectRender",
+      "pos": [
+        3417.1430757454877,
+        -8.488028758472682
+      ],
+      "size": [
+        480,
+        520
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "sequence",
+          "type": "NG_DIRECTOR_RESULT",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": [
+            927
+          ]
+        },
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            928
+          ]
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "links": [
+            929
+          ]
+        },
+        {
+          "name": "render_warnings",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGProjectRender"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "ng_product": ""
+      },
+      "color": "#162b45",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 12,
+      "type": "NGGuide",
+      "pos": [
+        -285.1769469099485,
+        949.2334502004885
+      ],
+      "size": [
+        701.8225757343755,
+        902.5746999179689
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGGuide"
+      },
+      "widgets_values": [
+        "wf9-advanced",
+        ""
+      ],
+      "widgets_values_named": {
+        "chapter": "wf9-advanced",
+        "h3_guide": ""
+      }
+    },
+    {
+      "id": 19,
+      "type": "NGAIProvider",
+      "pos": [
+        1276.3539652343738,
+        476.2947404296877
+      ],
+      "size": [
+        660,
+        690
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "shape": 7,
+          "type": "CLIP",
+          "link": 28
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AI provider",
+          "type": "NG_AI_PROVIDER",
+          "links": [
+            17,
+            20,
+            930,
+            931
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGAIProvider"
+      },
+      "widgets_values": [
+        "local",
+        "qwenvl",
+        "",
+        "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
+        "",
+        true,
+        false,
+        600,
+        2048,
+        0,
+        0.3,
+        0.9,
+        40,
+        0,
+        0,
+        0,
+        0,
+        false,
+        "",
+        "stable_diffusion",
+        ""
+      ],
+      "widgets_values_named": {
+        "source": "local",
+        "provider": "qwenvl",
+        "base_url": "",
+        "model": "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
+        "api_key_env": "",
+        "vision": true,
+        "audio": false,
+        "timeout_seconds": 600,
+        "max_tokens": 2048,
+        "keep_alive": 0,
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": 40,
+        "min_p": 0,
+        "frequency_penalty": 0,
+        "presence_penalty": 0,
+        "seed": 0,
+        "fixed_seed": false,
+        "local_model": "",
+        "local_type": "stable_diffusion",
+        "ng_product": ""
+      },
+      "color": "#162b45",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 23,
+      "type": "PixaromaLabel",
+      "pos": [
+        -295.4576566740048,
+        -307.68417254430176
+      ],
+      "size": [
+        560,
+        118
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaLabel",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "widgets_values": [
+        "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#1e40af\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#1e40af\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 24,
+      "type": "PixaromaLabel",
+      "pos": [
+        -299.5904691740048,
+        -187.68417254430153
+      ],
+      "size": [
+        227,
+        73
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaLabel",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "widgets_values": [
+        "{\"text\":\"DIRECTOR\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#1e40af\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"DIRECTOR\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#1e40af\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 25,
+      "type": "PixaromaLabel",
+      "pos": [
+        -60.820937924003154,
+        -174.89901629430153
+      ],
+      "size": [
+        336,
+        55
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaLabel",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "widgets_values": [
+        "{\"text\":\"Next Generation\",\"fontSize\":35,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"Next Generation\",\"fontSize\":35,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 26,
+      "type": "PixaromaMonitor",
+      "pos": [
+        484.21246382115635,
+        -292.5036293525622
+      ],
+      "size": [
+        376.00975871618766,
+        176.919038328746
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "c8740b64fd09d93b89273b489791ac6ca42512f2",
+        "Node name for S&R": "PixaromaMonitor",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "monitorState": {
+          "version": 1,
+          "layout": "bars",
+          "scale": 1.27,
+          "device": 0,
+          "show": {
+            "vram": true,
+            "ram": true,
+            "gpu": true,
+            "cpu": true,
+            "comfy": false,
+            "sysram": false,
+            "temp": true,
+            "power": true,
+            "peak": true
+          },
+          "buttons": {
+            "free": true,
+            "unload": false,
+            "reset": true,
+            "settings": true
+          },
+          "interval": 1000,
+          "fastWhileRunning": true,
+          "warn": true,
+          "pauseHidden": true,
+          "showTitle": true
+        }
+      },
+      "color": "#1d1d1d",
+      "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 27,
+      "type": "PixaromaRunTimer",
+      "pos": [
+        890.7433377416489,
+        -223.89500699550763
+      ],
+      "size": [
+        294,
+        98
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "c8740b64fd09d93b89273b489791ac6ca42512f2",
+        "Node name for S&R": "PixaromaRunTimer",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "runTimerLastMs": 142903
+      },
+      "color": "#1d1d1d",
+      "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 28,
+      "type": "31c4e7e7-747b-47e4-9978-2ea202c8bc60",
+      "pos": [
+        -280.6886718750002,
+        11.4125
+      ],
+      "size": [
+        680.4398828124995,
+        313.0348046874998
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "FL2VA",
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "label": "R2VA",
+          "name": "unet_name_1",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name_1"
+          },
+          "link": null
+        },
+        {
+          "label": "vae",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        },
+        {
+          "label": "vae_audio",
+          "name": "vae_name_1",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name_1"
+          },
+          "link": null
+        },
+        {
+          "label": "vae_preview",
+          "name": "vae_name_2",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name_2"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "FLV2VA",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            25
+          ]
+        },
+        {
+          "label": "R2VA",
+          "name": "MODEL_1",
+          "type": "MODEL",
+          "links": [
+            26
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            27,
+            28
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            29
+          ]
+        },
+        {
+          "label": "VAE_AUDIO",
+          "name": "VAE_1",
+          "type": "VAE",
+          "links": [
+            30
+          ]
+        },
+        {
+          "label": "VAE_PREVIEW",
+          "name": "VAE_2",
+          "type": "VAE",
+          "links": [
+            31
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.1",
+        "previewExposures": []
+      },
+      "widgets_values": [
+        "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
+        "Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_int8_convrot.safetensors",
+        "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+        "minimax_h3_video_vae_fp16.safetensors",
+        "minimax_h3_audio_vae_fp32.safetensors",
+        "taeh3.safetensors"
+      ],
+      "widgets_values_named": {
+        "unet_name": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
+        "unet_name_1": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_int8_convrot.safetensors",
+        "clip_name": "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors",
+        "vae_name_1": "minimax_h3_audio_vae_fp32.safetensors",
+        "vae_name_2": "taeh3.safetensors"
+      },
+      "color": "#2a55cf",
+      "bgcolor": "#252b3e"
+    },
+    {
+      "id": 433,
+      "type": "11fbd074-f4a5-4bb2-9bda-d07b917b2411",
+      "pos": [
+        3419.9553765779065,
+        622.9997178353657
+      ],
+      "size": [
+        472.33811862583025,
+        272.6422964818539
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "frames",
+          "type": "IMAGE",
+          "link": 928
+        }
+      ],
+      "outputs": [
+        {
+          "name": "upscaled_images",
+          "type": "IMAGE",
+          "links": [
+            925
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.34.1",
+        "previewExposures": []
+      },
+      "widgets_values": [
+        "rife425_ensemble_False_scale_1_sim",
+        "large",
+        2,
+        "2xLexicaRRDBNet",
+        2,
+        "2x",
+        2
+      ],
+      "widgets_values_named": {
+        "model": "rife425_ensemble_False_scale_1_sim",
+        "resolution_profile": "large",
+        "multiplier": 2,
+        "model_1": "2xLexicaRRDBNet",
+        "batch_size": 2,
+        "resize_to": "2x",
+        "batch_size_1": 2
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 434,
+      "type": "SaveVideo",
+      "pos": [
+        3987.6232205634306,
+        4.659171295517413
+      ],
+      "size": [
+        1027.6672123561648,
+        1896.4176216232886
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 927
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": []
+        }
+      ],
+      "title": "24 FPS",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.30.0",
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "video/MiniMax_H3_Director",
+        "auto",
+        "auto",
+        "auto"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "video/MiniMax_H3_Director",
+        "format": "auto",
+        "format.codec": "auto",
+        "codec": "auto"
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 435,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        5087.587779660545,
+        -8.933360807256982
+      ],
+      "size": [
+        825.5739648670465,
+        334
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 925
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 929
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": []
+        }
+      ],
+      "title": "48 FPS",
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "4d907bee61e92c2e65af3bd6383a4e4d356126d1",
+        "Node name for S&R": "VHS_VideoCombine",
+        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite"
+      },
+      "widgets_values": {
+        "frame_rate": 48,
+        "loop_count": 0,
+        "filename_prefix": "video/MiniMax_H3_Director_48FPS",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 20,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "MiniMax_H3_Director_48FPS_00001-audio.mp4",
+            "subfolder": "video",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 48,
+            "workflow": "MiniMax_H3_Director_48FPS_00001.png",
+            "fullpath": "/workspace/runpod-slim/ComfyUI/output/video/MiniMax_H3_Director_48FPS_00001-audio.mp4",
+            "metadata": {
+              "kind": "video",
+              "width": 2688,
+              "height": 1536,
+              "duration": 10.104166666666666,
+              "fps": 48,
+              "frame_count": 485
+            }
+          }
+        }
+      },
+      "widgets_values_named": {
+        "frame_rate": 48,
+        "loop_count": 0,
+        "filename_prefix": "video/MiniMax_H3_Director_48FPS",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 20,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "MiniMax_H3_Director_48FPS_00001-audio.mp4",
+            "subfolder": "video",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 48,
+            "workflow": "MiniMax_H3_Director_48FPS_00001.png",
+            "fullpath": "/workspace/runpod-slim/ComfyUI/output/video/MiniMax_H3_Director_48FPS_00001-audio.mp4",
+            "metadata": {
+              "kind": "video",
+              "width": 2688,
+              "height": 1536,
+              "duration": 10.104166666666666,
+              "fps": 48,
+              "frame_count": 485
+            }
+          }
+        }
+      },
+      "color": "#50c2d3",
+      "bgcolor": "#2b3c3e"
+    },
+    {
+      "id": 436,
+      "type": "PixaromaGroupSwitch",
+      "pos": [
+        -309.1060660499544,
+        410.76066738293537
+      ],
+      "size": [
+        735.4737617187498,
+        192
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "OPTIONS",
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaGroupSwitch",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "groupSwitchState": {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:56",
+            "ng:57",
+            "ng:58",
+            "ng:8"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 192
+        },
+        "pixAccent": "#059669"
+      },
+      "widgets_values": [
+        {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:56",
+            "ng:57",
+            "ng:58",
+            "ng:8"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 192
+        }
+      ],
+      "widgets_values_named": {
+        "group_switch_ui": {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:56",
+            "ng:57",
+            "ng:58",
+            "ng:8"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 192
+        }
+      },
+      "color": "#1f9e6a",
+      "bgcolor": "#23362f"
+    },
+    {
+      "id": 437,
+      "type": "PixaromaGroupSwitch",
+      "pos": [
+        -311.73658424879943,
+        671.7108662980922
+      ],
+      "size": [
+        740.8445546874998,
+        166.75779296874998
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "REFERENCE",
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaGroupSwitch",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "groupSwitchState": {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:3",
+            "ng:59",
+            "ng:60"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 167
+        },
+        "pixAccent": "#059669"
+      },
+      "widgets_values": [
+        {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:3",
+            "ng:59",
+            "ng:60"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 167
+        }
+      ],
+      "widgets_values_named": {
+        "group_switch_ui": {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:3",
+            "ng:59",
+            "ng:60"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 167
+        }
+      },
+      "color": "#9b8ad5",
+      "bgcolor": "#36333f"
+    },
+    {
+      "id": 438,
+      "type": "NGContextImage",
+      "pos": [
+        501.4618605703705,
+        945.9526560266702
+      ],
+      "size": [
+        660,
+        816
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "ai_provider",
+          "shape": 7,
+          "type": "NG_AI_PROVIDER",
+          "link": 930
+        }
+      ],
+      "outputs": [
+        {
+          "name": "context",
+          "type": "NG_CONTEXT",
+          "links": [
+            932
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "ng_preview_settings": {
+          "volume": 1,
+          "fade_in": 0,
+          "fade_out": 0
+        },
+        "Node name for S&R": "NGContextImage",
+        "ng_analysis": {
+          "fingerprint": "[\"logo-text.png\",\"A glowing purple logo featuring an anvil with a stylized 'H' and molecular structures above it, set against a rounded square background with the text 'FORGEHUB' below.\",\"[\\\"style\\\"]\"]",
+          "model": "HF: Qwen3.5-9B-Defiant-Fable-Heretic"
+        }
+      },
+      "widgets_values": [
+        "logo-text.png",
+        "Logo",
+        "A glowing purple logo featuring an anvil with a stylized 'H' and molecular structures above it, set against a rounded square background with the text 'FORGEHUB' below.",
+        "style",
+        "reference",
+        "high",
+        "ctx_2027eccc0eed40bcdfa9f7813cf5b887",
+        "#81a9ef",
+        "[\"style\"]",
+        "[\"reference\"]",
+        "",
+        "",
+        "image",
+        ""
+      ],
+      "widgets_values_named": {
+        "image": "logo-text.png",
+        "name": "Logo",
+        "description": "A glowing purple logo featuring an anvil with a stylized 'H' and molecular structures above it, set against a rounded square background with the text 'FORGEHUB' below.",
+        "content": "style",
+        "usage": "reference",
+        "preserve": "high",
+        "context_id": "ctx_2027eccc0eed40bcdfa9f7813cf5b887",
+        "color": "#81a9ef",
+        "content_roles": "[\"style\"]",
+        "usage_roles": "[\"reference\"]",
+        "context_options": "",
+        "subject_ids": "",
+        "upload": "image",
+        "h3c_card": ""
+      },
+      "color": "#192842",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 439,
+      "type": "NGContextImage",
+      "pos": [
+        508.9596616629327,
+        1894.1161287677944
+      ],
+      "size": [
+        660,
+        816
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "ai_provider",
+          "shape": 7,
+          "type": "NG_AI_PROVIDER",
+          "link": 931
+        }
+      ],
+      "outputs": [
+        {
+          "name": "context",
+          "type": "NG_CONTEXT",
+          "links": [
+            933
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "ng_preview_settings": {
+          "volume": 1,
+          "fade_in": 0,
+          "fade_out": 0
+        },
+        "Node name for S&R": "NGContextImage",
+        "ng_analysis": {
+          "fingerprint": "[\"Qwen21_2026-11-06_001__1.jpg\",\"A metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations.\",\"[\\\"character\\\"]\"]",
+          "model": "HF: Qwen3.5-9B-Defiant-Fable-Heretic"
+        }
+      },
+      "widgets_values": [
+        "Qwen21_2026-11-06_001__1.jpg",
+        "Forge 3",
+        "A metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations.",
+        "character",
+        "reference",
+        "high",
+        "ctx_6a3a1a7dfdc2132d476ba2b6cc112c21",
+        "#a1bcec",
+        "[\"character\"]",
+        "[\"reference\"]",
+        "",
+        "",
+        "image",
+        ""
+      ],
+      "widgets_values_named": {
+        "image": "Qwen21_2026-11-06_001__1.jpg",
+        "name": "Forge 3",
+        "description": "A metallic humanoid robot with glowing purple eyes, a chest emblem marked 'H', and a floating neural network halo above its head; multiple views show its sleek, segmented armor and expressive facial variations.",
+        "content": "character",
+        "usage": "reference",
+        "preserve": "high",
+        "context_id": "ctx_6a3a1a7dfdc2132d476ba2b6cc112c21",
+        "color": "#a1bcec",
+        "content_roles": "[\"character\"]",
+        "usage_roles": "[\"reference\"]",
+        "context_options": "",
+        "subject_ids": "",
+        "upload": "image",
+        "h3c_card": ""
+      },
+      "color": "#192842",
+      "bgcolor": "#101a2c"
+    }
+  ],
+  "links": [
+    [
+      8,
+      6,
+      0,
+      9,
+      0,
+      "NG_DIRECTOR_INPUT"
+    ],
+    [
+      9,
+      9,
+      0,
+      10,
+      0,
+      "NG_DIRECTOR_RESULT"
+    ],
+    [
+      17,
+      19,
+      0,
+      7,
+      0,
+      "NG_AI_PROVIDER"
+    ],
+    [
+      28,
+      28,
+      2,
+      19,
+      0,
+      "CLIP"
+    ],
+    [
+      925,
+      433,
+      0,
+      435,
+      0,
+      "IMAGE"
+    ],
+    [
+      928,
+      10,
+      1,
+      433,
+      0,
+      "IMAGE"
+    ],
+    [
+      929,
+      10,
+      2,
+      435,
+      1,
+      "AUDIO"
+    ],
+    [
+      927,
+      10,
+      0,
+      434,
+      0,
+      "VIDEO"
+    ],
+    [
+      930,
+      19,
+      0,
+      438,
+      0,
+      "NG_AI_PROVIDER"
+    ],
+    [
+      931,
+      19,
+      0,
+      439,
+      0,
+      "NG_AI_PROVIDER"
+    ],
+    [
+      27,
+      28,
+      2,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      29,
+      28,
+      3,
+      6,
+      1,
+      "VAE"
+    ],
+    [
+      30,
+      28,
+      4,
+      6,
+      2,
+      "VAE"
+    ],
+    [
+      25,
+      28,
+      0,
+      6,
+      3,
+      "MODEL"
+    ],
+    [
+      26,
+      28,
+      1,
+      6,
+      4,
+      "MODEL"
+    ],
+    [
+      20,
+      19,
+      0,
+      6,
+      5,
+      "NG_AI_PROVIDER"
+    ],
+    [
+      6,
+      7,
+      0,
+      6,
+      7,
+      "NG_CONTEXT"
+    ],
+    [
+      932,
+      438,
+      0,
+      6,
+      8,
+      "NG_CONTEXT"
+    ],
+    [
+      933,
+      439,
+      0,
+      6,
+      9,
+      "NG_CONTEXT"
+    ],
+    [
+      31,
+      28,
+      5,
+      6,
+      13,
+      "VAE"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "📖 Guide: read me first",
+      "bounding": [
+        -303.7301695661987,
+        871.2351494192387,
+        730.26046875,
+        1009.1078140625002
+      ],
+      "color": "#5a4a1f",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "REF1",
+      "bounding": [
+        470,
+        -80,
+        715.8038665234376,
+        905.9163582421875
+      ],
+      "color": "#2c3e48",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "🎬 3 · Director: shots, timeline and Run",
+      "bounding": [
+        1250,
+        -80,
+        2126.5590114327747,
+        2488.59733250747
+      ],
+      "color": "#2a2f4a",
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "🧩 1 · Models (load once)",
+      "bounding": [
+        -310,
+        -70,
+        744.7454625703124,
+        418.34027178906285
+      ],
+      "color": "#2c3e48",
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "🖼️ PREVIEW",
+      "bounding": [
+        3407.1430757454877,
+        -78.48802875847262,
+        500,
+        600
+      ],
+      "color": "#88A",
+      "flags": {}
+    },
+    {
+      "id": 56,
+      "title": "⏫️ RIFE & UPSCALE",
+      "bounding": [
+        3409.9553765779065,
+        552.9997178353656,
+        492.00068932895556,
+        357.76664648185397
+      ],
+      "color": "#88A",
+      "flags": {}
+    },
+    {
+      "id": 57,
+      "title": "🎞️ RAW VIDEO",
+      "bounding": [
+        3965.783585374195,
+        -80.25664023429924,
+        1081.6320455578307,
+        2002.906468036087
+      ],
+      "color": "#88A",
+      "flags": {}
+    },
+    {
+      "id": 58,
+      "title": "👾 UPSCALED VIDEO",
+      "bounding": [
+        5077.587779660545,
+        -78.93336080725707,
+        853.0864120141966,
+        2001.063713729638
+      ],
+      "color": "#88A",
+      "flags": {}
+    },
+    {
+      "id": 59,
+      "title": "REF2",
+      "bounding": [
+        471.46186057037045,
+        865.9526560266688,
+        715.8038665234376,
+        905.9163582421875
+      ],
+      "color": "#2c3e48",
+      "flags": {}
+    },
+    {
+      "id": 60,
+      "title": "REF3",
+      "bounding": [
+        478.95966166293255,
+        1814.1161287677955,
+        715.8038665234376,
+        905.9163582421875
+      ],
+      "color": "#2c3e48",
+      "flags": {}
+    }
+  ],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "31c4e7e7-747b-47e4-9978-2ea202c8bc60",
+        "version": 1,
+        "state": {
+          "lastGroupId": 60,
+          "lastNodeId": 439,
+          "lastLinkId": 933,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "MODELS",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -248,
+            336,
+            128,
+            168
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            906.1208333333342,
+            254.5708333333333,
+            129.966796875,
+            168.00000000000003
+          ]
+        },
+        "inputs": [
+          {
+            "id": "de3ac4b4-3a2c-4845-b794-7a91fc1c79ec",
+            "name": "unet_name",
+            "type": "COMBO",
+            "linkIds": [
+              32
+            ],
+            "label": "FL2VA",
+            "pos": [
+              -144,
+              360
+            ]
+          },
+          {
+            "id": "bfdf5183-6daf-41f4-90c4-6719fafa0c83",
+            "name": "unet_name_1",
+            "type": "COMBO",
+            "linkIds": [
+              33
+            ],
+            "label": "R2VA",
+            "pos": [
+              -144,
+              380
+            ]
+          },
+          {
+            "id": "ecc795f7-2caa-48ce-93df-d3d0d8a1c994",
+            "name": "clip_name",
+            "type": "COMBO",
+            "linkIds": [
+              34
+            ],
+            "pos": [
+              -144,
+              400
+            ]
+          },
+          {
+            "id": "827c5a78-47e2-4009-992c-4e8331856286",
+            "name": "vae_name",
+            "type": "COMBO",
+            "linkIds": [
+              35
+            ],
+            "label": "vae",
+            "pos": [
+              -144,
+              420
+            ]
+          },
+          {
+            "id": "0b9109d5-5723-4656-ae78-c961fc15f6d2",
+            "name": "vae_name_1",
+            "type": "COMBO",
+            "linkIds": [
+              36
+            ],
+            "label": "vae_audio",
+            "pos": [
+              -144,
+              440
+            ]
+          },
+          {
+            "id": "a2ace511-6edc-4c82-a03c-925d203566f3",
+            "name": "vae_name_2",
+            "type": "COMBO",
+            "linkIds": [
+              37
+            ],
+            "label": "vae_preview",
+            "pos": [
+              -144,
+              460
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "be63bebb-ccc7-4d22-9fab-1abbfa8fda5b",
+            "name": "MODEL",
+            "type": "MODEL",
+            "linkIds": [
+              41
+            ],
+            "localized_name": "MODELLO",
+            "label": "FLV2VA",
+            "pos": [
+              930.1208333333342,
+              278.5708333333333
+            ]
+          },
+          {
+            "id": "d4b42bd9-df2c-4270-8099-e04416585e84",
+            "name": "MODEL_1",
+            "type": "MODEL",
+            "linkIds": [
+              43
+            ],
+            "localized_name": "MODELLO_1",
+            "label": "R2VA",
+            "pos": [
+              930.1208333333342,
+              298.5708333333333
+            ]
+          },
+          {
+            "id": "5a8dcd7f-9acb-47a9-bd34-4f1c96f5a531",
+            "name": "CLIP",
+            "type": "CLIP",
+            "linkIds": [
+              13
+            ],
+            "localized_name": "CLIP",
+            "pos": [
+              930.1208333333342,
+              318.5708333333333
+            ]
+          },
+          {
+            "id": "075e1d00-113d-400d-973d-f4f1bf2e8c46",
+            "name": "VAE",
+            "type": "VAE",
+            "linkIds": [
+              14
+            ],
+            "localized_name": "VAE",
+            "pos": [
+              930.1208333333342,
+              338.5708333333333
+            ]
+          },
+          {
+            "id": "8b0c1696-f179-4d8d-a288-4c5b9896f86b",
+            "name": "VAE_1",
+            "type": "VAE",
+            "linkIds": [
+              15
+            ],
+            "localized_name": "VAE_1",
+            "label": "VAE_AUDIO",
+            "pos": [
+              930.1208333333342,
+              358.5708333333333
+            ]
+          },
+          {
+            "id": "6b820481-e226-42b5-be36-f728e34e4671",
+            "name": "VAE_2",
+            "type": "VAE",
+            "linkIds": [
+              16
+            ],
+            "localized_name": "VAE_2",
+            "label": "VAE_PREVIEW",
+            "pos": [
+              930.1208333333342,
+              378.5708333333333
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 13,
+            "type": "UNETLoader",
+            "pos": [
+              -60,
+              0
+            ],
+            "size": [
+              490,
+              90
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "unet_name",
+                "name": "unet_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "unet_name"
+                },
+                "link": 32
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODELLO",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  40
+                ]
+              }
+            ],
+            "title": "Model: First / last frame (fl2va)",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
+            "widgets_values": [
+              "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
+              "default"
+            ],
+            "widgets_values_named": {
+              "unet_name": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
+              "weight_dtype": "default"
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 14,
+            "type": "UNETLoader",
+            "pos": [
+              -60,
+              140
+            ],
+            "size": [
+              490,
+              90
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "unet_name",
+                "name": "unet_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "unet_name"
+                },
+                "link": 33
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODELLO",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  42
+                ]
+              }
+            ],
+            "title": "Model: References (ref2va)",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
+            "widgets_values": [
+              "Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_int8_convrot.safetensors",
+              "default"
+            ],
+            "widgets_values_named": {
+              "unet_name": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion_realism_int8_convrot.safetensors",
+              "weight_dtype": "default"
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 15,
+            "type": "CLIPLoader",
+            "pos": [
+              -60,
+              280
+            ],
+            "size": [
+              490,
+              120
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "clip_name",
+                "name": "clip_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name"
+                },
+                "link": 34
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  13
+                ]
+              }
+            ],
+            "title": "Text encoder",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "CLIPLoader",
+              "models": [
+                {
+                  "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                  "directory": "text_encoders"
+                }
+              ]
+            },
+            "widgets_values": [
+              "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+              "minimax",
+              "default"
+            ],
+            "widgets_values_named": {
+              "clip_name": "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+              "type": "minimax",
+              "device": "default"
+            },
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 16,
+            "type": "VAELoader",
+            "pos": [
+              -60,
+              450
+            ],
+            "size": [
+              490,
+              70
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "nome_vae",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": 35
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  14
+                ]
+              }
+            ],
+            "title": "Video VAE",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "minimax_h3_video_vae_fp16.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
+            "widgets_values": [
+              "minimax_h3_video_vae_fp16.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+            },
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 17,
+            "type": "VAELoader",
+            "pos": [
+              -60,
+              570
+            ],
+            "size": [
+              490,
+              70
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "nome_vae",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": 36
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  15
+                ]
+              }
+            ],
+            "title": "Audio VAE",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "minimax_h3_audio_vae_fp32.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
+            "widgets_values": [
+              "minimax_h3_audio_vae_fp32.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+            },
+            "color": "#332922",
+            "bgcolor": "#593930"
+          },
+          {
+            "id": 18,
+            "type": "VAELoader",
+            "pos": [
+              -60,
+              680
+            ],
+            "size": [
+              490,
+              70
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "nome_vae",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": 37
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  16
+                ]
+              }
+            ],
+            "title": "Preview VAE",
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "taeh3.safetensors",
+                  "url": "https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors",
+                  "directory": "vae_approx"
+                }
+              ]
+            },
+            "widgets_values": [
+              "taeh3.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "taeh3.safetensors"
+            },
+            "color": "#323",
+            "bgcolor": "#535"
+          },
+          {
+            "id": 29,
+            "type": "ModelAttentionBackend",
+            "pos": [
+              499.4224827479344,
+              3.650091632231204
+            ],
+            "size": [
+              270.72746212121206,
+              68.69015151515151
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 40
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  38
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
+            "widgets_values": [
+              "comfy kitchen attention"
+            ],
+            "widgets_values_named": {
+              "attention": "comfy kitchen attention"
+            },
+            "color": "#d350ac",
+            "bgcolor": "#3e2b38"
+          },
+          {
+            "id": 30,
+            "type": "BlockSparseAttention",
+            "pos": [
+              502.30884579436747,
+              119.26056590530521
+            ],
+            "size": [
+              270,
+              250
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 38
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  41
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "BlockSparseAttention"
+            },
+            "widgets_values": [
+              "sol-attn",
+              1,
+              0.2,
+              1,
+              "",
+              12288,
+              256,
+              "exact_kv_and_rows",
+              false
+            ],
+            "widgets_values_named": {
+              "selection": "sol-attn",
+              "selection.tau": 1,
+              "start_percent": 0.2,
+              "end_percent": 1,
+              "dense_blocks": "",
+              "min_tokens": 12288,
+              "extra_tokens": 256,
+              "sink_conditioning": "exact_kv_and_rows",
+              "verbose": false
+            },
+            "color": "#d350ac",
+            "bgcolor": "#3e2b38"
+          },
+          {
+            "id": 31,
+            "type": "ModelAttentionBackend",
+            "pos": [
+              502.4703727412643,
+              486.7169363476193
+            ],
+            "size": [
+              269.5382575757576,
+              70.29318181818178
+            ],
+            "flags": {},
+            "order": 8,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 42
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  39
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
+            "widgets_values": [
+              "comfy kitchen attention"
+            ],
+            "widgets_values_named": {
+              "attention": "comfy kitchen attention"
+            },
+            "color": "#d350ac",
+            "bgcolor": "#3e2b38"
+          },
+          {
+            "id": 32,
+            "type": "BlockSparseAttention",
+            "pos": [
+              508.25351609072726,
+              606.6486227419061
+            ],
+            "size": [
+              270,
+              250
+            ],
+            "flags": {},
+            "order": 9,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 39
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  43
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "BlockSparseAttention"
+            },
+            "widgets_values": [
+              "sol-attn",
+              1,
+              0.2,
+              1,
+              "",
+              12288,
+              256,
+              "exact_kv_and_rows",
+              false
+            ],
+            "widgets_values_named": {
+              "selection": "sol-attn",
+              "selection.tau": 1,
+              "start_percent": 0.2,
+              "end_percent": 1,
+              "dense_blocks": "",
+              "min_tokens": 12288,
+              "extra_tokens": 256,
+              "sink_conditioning": "exact_kv_and_rows",
+              "verbose": false
+            },
+            "color": "#d350ac",
+            "bgcolor": "#3e2b38"
+          }
+        ],
+        "groups": [
+          {
+            "id": 6,
+            "title": "FL2VA ATTN",
+            "bounding": [
+              489.4224827479344,
+              -66.3499083677683,
+              294.1583327434025,
+              454.3313076064075
+            ],
+            "color": "#88A",
+            "flags": {}
+          },
+          {
+            "id": 7,
+            "title": "R2VA ATTN",
+            "bounding": [
+              492.47037274126455,
+              416.71693634761925,
+              295.2821963797662,
+              462.1155879094378
+            ],
+            "color": "#88A",
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 13,
+            "origin_id": 15,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "CLIP"
+          },
+          {
+            "id": 14,
+            "origin_id": 16,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 3,
+            "type": "VAE"
+          },
+          {
+            "id": 15,
+            "origin_id": 17,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 4,
+            "type": "VAE"
+          },
+          {
+            "id": 16,
+            "origin_id": 18,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 5,
+            "type": "VAE"
+          },
+          {
+            "id": 32,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 13,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 33,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 14,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 34,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 15,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 35,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 16,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 36,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 17,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 37,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 18,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 40,
+            "origin_id": 13,
+            "origin_slot": 0,
+            "target_id": 29,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 41,
+            "origin_id": 30,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 42,
+            "origin_id": 14,
+            "origin_slot": 0,
+            "target_id": 31,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 43,
+            "origin_id": 32,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "MODEL"
+          },
+          {
+            "id": 38,
+            "origin_id": 29,
+            "origin_slot": 0,
+            "target_id": 30,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 39,
+            "origin_id": 31,
+            "origin_slot": 0,
+            "target_id": 32,
+            "target_slot": 0,
+            "type": "MODEL"
+          }
+        ],
+        "extra": {
+          "pixaromaGroups": []
+        }
+      },
+      {
+        "id": "11fbd074-f4a5-4bb2-9bda-d07b917b2411",
+        "version": 1,
+        "state": {
+          "lastGroupId": 60,
+          "lastNodeId": 439,
+          "lastLinkId": 933,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "RIFE and UPSCALE",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -377.26506584179714,
+            5221.716401543848,
+            145.951171875,
+            208
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            697.382490026955,
+            5284.011556408893,
+            146.4609375,
+            68
+          ]
+        },
+        "inputs": [
+          {
+            "id": "20fd32a7-edca-4124-bf57-23e56c481bdb",
+            "name": "model",
+            "type": "COMBO",
+            "linkIds": [
+              366
+            ],
+            "pos": [
+              -255.31389396679714,
+              5245.716401543848
+            ]
+          },
+          {
+            "id": "30b9ae2f-0e88-4622-9ea1-ba0d16a86c2e",
+            "name": "resolution_profile",
+            "type": "COMBO",
+            "linkIds": [
+              367
+            ],
+            "pos": [
+              -255.31389396679714,
+              5265.716401543848
+            ]
+          },
+          {
+            "id": "14afd1fc-f752-4f77-ae1b-adf86e39986f",
+            "name": "multiplier",
+            "type": "INT",
+            "linkIds": [
+              368
+            ],
+            "pos": [
+              -255.31389396679714,
+              5285.716401543848
+            ]
+          },
+          {
+            "id": "b9c5e5cd-b1d8-401b-9932-6d8211840872",
+            "name": "model_1",
+            "type": "COMBO",
+            "linkIds": [
+              371
+            ],
+            "pos": [
+              -255.31389396679714,
+              5305.716401543848
+            ]
+          },
+          {
+            "id": "f5ed3397-8455-4fcc-8f6f-e09674f527fa",
+            "name": "batch_size",
+            "type": "INT",
+            "linkIds": [
+              372
+            ],
+            "pos": [
+              -255.31389396679714,
+              5325.716401543848
+            ]
+          },
+          {
+            "id": "216fdd5f-3623-40f5-a0b6-af71fda78f2f",
+            "name": "resize_to",
+            "type": "COMBO",
+            "linkIds": [
+              373
+            ],
+            "pos": [
+              -255.31389396679714,
+              5345.716401543848
+            ]
+          },
+          {
+            "id": "eb89be52-ec11-4f52-bfb8-98f9a1c36fce",
+            "name": "batch_size_1",
+            "type": "INT",
+            "linkIds": [
+              374
+            ],
+            "pos": [
+              -255.31389396679714,
+              5365.716401543848
+            ]
+          },
+          {
+            "id": "a3870639-799c-47a9-bbbf-f3e8894db35b",
+            "name": "frames",
+            "type": "IMAGE",
+            "linkIds": [
+              565
+            ],
+            "localized_name": "frames",
+            "pos": [
+              -255.31389396679714,
+              5385.716401543848
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "5d7a4695-ad09-49b6-9d86-c26f8406cbc4",
+            "name": "upscaled_images",
+            "type": "IMAGE",
+            "linkIds": [
+              531
+            ],
+            "localized_name": "upscaled_images",
+            "pos": [
+              721.382490026955,
+              5308.011556408893
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 176,
+            "type": "AutoLoadRifeTensorrtModel",
+            "pos": [
+              257.2462659105559,
+              5175.97127567051
+            ],
+            "size": [
+              322.5669921875,
+              130
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 4,
+            "inputs": [
+              {
+                "localized_name": "custom_config",
+                "name": "custom_config",
+                "shape": 7,
+                "type": "RIFE_RESOLUTION_CONFIG",
+                "link": null
+              },
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "COMBO",
+                "widget": {
+                  "name": "model"
+                },
+                "link": 366
+              },
+              {
+                "localized_name": "resolution_profile",
+                "name": "resolution_profile",
+                "type": "COMBO",
+                "widget": {
+                  "name": "resolution_profile"
+                },
+                "link": 367
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "rife_trt_model",
+                "name": "rife_trt_model",
+                "type": "RIFE_TRT_MODEL",
+                "links": [
+                  332
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "Auto-TensorRT-RIFE",
+              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
+              "Node name for S&R": "AutoLoadRifeTensorrtModel",
+              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
+            },
+            "widgets_values": [
+              "rife425_ensemble_False_scale_1_sim",
+              "fp16",
+              "large",
+              1
+            ],
+            "widgets_values_named": {
+              "model": "rife425_ensemble_False_scale_1_sim",
+              "precision": "fp16",
+              "resolution_profile": "large",
+              "batch_size": 1
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 186,
+            "type": "LoadUpscalerTensorrtModel",
+            "pos": [
+              -141.21624588966407,
+              5248.628687035224
+            ],
+            "size": [
+              295.4078125,
+              106
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 4,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "COMBO",
+                "widget": {
+                  "name": "model"
+                },
+                "link": 371
+              },
+              {
+                "localized_name": "batch_size",
+                "name": "batch_size",
+                "type": "INT",
+                "widget": {
+                  "name": "batch_size"
+                },
+                "link": 372
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "upscaler_trt_model",
+                "name": "upscaler_trt_model",
+                "type": "UPSCALER_TRT_MODEL",
+                "links": [
+                  356
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "Auto-TensorRT-Upscaler",
+              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
+              "Node name for S&R": "LoadUpscalerTensorrtModel",
+              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+            },
+            "widgets_values": [
+              "2xLexicaRRDBNet",
+              "fp16",
+              2
+            ],
+            "widgets_values_named": {
+              "model": "2xLexicaRRDBNet",
+              "precision": "fp16",
+              "batch_size": 2
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 185,
+            "type": "UpscalerTensorrt",
+            "pos": [
+              -152.63359564852007,
+              5405.523677769308
+            ],
+            "size": [
+              311.232421875,
+              76
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 4,
+            "inputs": [
+              {
+                "localized_name": "images",
+                "name": "images",
+                "type": "IMAGE",
+                "link": 565
+              },
+              {
+                "localized_name": "upscaler_trt_model",
+                "name": "upscaler_trt_model",
+                "type": "UPSCALER_TRT_MODEL",
+                "link": 356
+              },
+              {
+                "localized_name": "resize_to",
+                "name": "resize_to",
+                "type": "COMBO",
+                "widget": {
+                  "name": "resize_to"
+                },
+                "link": 373
+              },
+              {
+                "localized_name": "batch_size",
+                "name": "batch_size",
+                "type": "INT",
+                "widget": {
+                  "name": "batch_size"
+                },
+                "link": 374
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "upscaled_images",
+                "name": "upscaled_images",
+                "type": "IMAGE",
+                "links": [
+                  530
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "Auto-TensorRT-Upscaler",
+              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
+              "Node name for S&R": "UpscalerTensorrt",
+              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+            },
+            "widgets_values": [
+              "1080p",
+              2,
+              2048,
+              2048
+            ],
+            "widgets_values_named": {
+              "resize_to": "1080p",
+              "batch_size": 2,
+              "resize_width": 2048,
+              "resize_height": 2048
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 177,
+            "type": "AutoRifeTensorrt",
+            "pos": [
+              251.4872161141925,
+              5356.595216318193
+            ],
+            "size": [
+              327.0858377006316,
+              224
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 4,
+            "inputs": [
+              {
+                "localized_name": "frames",
+                "name": "frames",
+                "type": "IMAGE",
+                "link": 530
+              },
+              {
+                "localized_name": "rife_trt_model",
+                "name": "rife_trt_model",
+                "type": "RIFE_TRT_MODEL",
+                "link": 332
+              },
+              {
+                "localized_name": "interpolation_states",
+                "name": "interpolation_states",
+                "shape": 7,
+                "type": "INTERPOLATION_STATES",
+                "link": null
+              },
+              {
+                "localized_name": "multiplier",
+                "name": "multiplier",
+                "type": "INT",
+                "widget": {
+                  "name": "multiplier"
+                },
+                "link": 368
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "IMMAGINE",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  531
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "Auto-TensorRT-RIFE",
+              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
+              "Node name for S&R": "AutoRifeTensorrt",
+              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
+            },
+            "widgets_values": [
+              100,
+              2,
+              false,
+              1,
+              ""
+            ],
+            "widgets_values_named": {
+              "clear_cache_after_n_frames": 100,
+              "multiplier": 2,
+              "keep_model_loaded": false,
+              "batch_size": 1,
+              "multiplier_list": ""
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          }
+        ],
+        "groups": [
+          {
+            "id": 50,
+            "title": "FRAME INTERPOLATION",
+            "bounding": [
+              234.62607178124523,
+              5101.872432264332,
+              360.18135699195864,
+              506.4775823828222
+            ],
+            "color": "#a1309b",
+            "flags": {}
+          },
+          {
+            "id": 51,
+            "title": "UPSCALE",
+            "bounding": [
+              -170.23729293584518,
+              5187.092513505099,
+              353.08890270001507,
+              333.11325781765845
+            ],
+            "color": "#a1309b",
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 332,
+            "origin_id": 176,
+            "origin_slot": 0,
+            "target_id": 177,
+            "target_slot": 1,
+            "type": "RIFE_TRT_MODEL"
+          },
+          {
+            "id": 356,
+            "origin_id": 186,
+            "origin_slot": 0,
+            "target_id": 185,
+            "target_slot": 1,
+            "type": "UPSCALER_TRT_MODEL"
+          },
+          {
+            "id": 366,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 176,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 371,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 186,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 373,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 185,
+            "target_slot": 2,
+            "type": "COMBO"
+          },
+          {
+            "id": 374,
+            "origin_id": -10,
+            "origin_slot": 6,
+            "target_id": 185,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
+            "id": 530,
+            "origin_id": 185,
+            "origin_slot": 0,
+            "target_id": 177,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 531,
+            "origin_id": 177,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 565,
+            "origin_id": -10,
+            "origin_slot": 7,
+            "target_id": 185,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 367,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 176,
+            "target_slot": 2,
+            "type": "COMBO"
+          },
+          {
+            "id": 372,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 186,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 368,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 177,
+            "target_slot": 3,
+            "type": "INT"
+          }
+        ],
+        "extra": {
+          "pixaromaGroups": []
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.3855432894295317,
+      "offset": [
+        2678.802093090577,
+        1000.0849753037264
+      ]
+    },
+    "frontendVersion": "1.59.15",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "extensions": {
+    "models": []
+  },
+  "version": 0.4,
+  "seed_widgets": {
+    "9": 12,
+    "19": 16
+  }
+}
