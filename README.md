@@ -4,6 +4,8 @@
 
 Workflow, provisioning e Docker image per ComfyUI su VastAI e RunPod.
 
+[![Join the ForgeHub Discord](https://discord.com/api/guilds/1578889783093231737/widget.png?style=banner2)](https://discord.gg/kFJ26Hvazm)
+
 ---
 
 ## OneClick Templates
