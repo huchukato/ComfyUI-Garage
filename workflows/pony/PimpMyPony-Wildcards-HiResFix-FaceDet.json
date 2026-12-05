@@ -1,19 +1,19 @@
 {
   "id": "2cfd697f-f2a4-4f94-9ae2-1c60e3bd7fe1",
   "revision": 0,
-  "last_node_id": 164,
-  "last_link_id": 338,
+  "last_node_id": 179,
+  "last_link_id": 380,
   "nodes": [
     {
       "id": 82,
       "type": "WildcardProcessor",
       "pos": [
-        -54.44581900338659,
-        -518.7876127412391
+        -54.29813221361499,
+        -518.1315356815803
       ],
       "size": [
-        461.81434659090905,
-        620.3688920454547
+        451.9008598721591,
+        645.198575568182
       ],
       "flags": {},
       "order": 0,
@@ -36,26 +36,26 @@
         }
       ],
       "properties": {
-        "aux_id": "huchukato/ComfyUI-TagForge",
+        "cnr_id": "ComfyUI-TagForge",
         "ver": "43677b093ae8c18ac35768c575d1edb2f5483119",
         "Node name for S&R": "WildcardProcessor",
-        "cnr_id": "ComfyUI-TagForge"
+        "aux_id": "huchukato/ComfyUI-TagForge"
       },
       "widgets_values": [
-        "white background, 1girl, kido saori, light purple hair, very long hair, bangs, aqua eyes, large breasts, __pmp/prmpt/clths/types_general__",
-        537289708651977,
+        "__pmp/rndm/scene/char-ref-nsfw__",
+        330352086588962,
         "randomize",
-        "score_9, score_8_up, score_7_up, white background, 1girl, kido saori, light purple hair, very long hair, bangs, aqua eyes, large breasts, couture",
+        "score_9, score_8_up, score_7_up, white background, upper body, 1girl, aqua hair, spiky hair, ringlets, dark brown eyes, narrowed eyes, large breasts, average height, boyshort panties, bustier, standing, looking at viewer",
         "populate",
         "score_9, score_8_up, score_7_up, masterwork, masterpiece, best quality, detailed, depth of field, high detail, very aesthetic, dynamic pose, dynamic angle, pier, day, dim lighting, sidelighting, colored shadow, 1girl, tifa lockhart, final fantasy vii, black hair, red eyes, large breasts, gag, areola slip, 1boy, large penis, veiny penis, from above, looking up, handjob, allfours, open mouth, oral sex, deepthroat, veined penis, cum, cum on tongue, ",
         0.5,
         "Pony"
       ],
       "widgets_values_named": {
-        "text": "white background, 1girl, kido saori, light purple hair, very long hair, bangs, aqua eyes, large breasts, __pmp/prmpt/clths/types_general__",
-        "seed": 537289708651977,
+        "text": "__pmp/rndm/scene/char-ref-nsfw__",
+        "seed": 330352086588962,
         "control_after_generate": "randomize",
-        "populated_text": "score_9, score_8_up, score_7_up, white background, 1girl, kido saori, light purple hair, very long hair, bangs, aqua eyes, large breasts, couture",
+        "populated_text": "score_9, score_8_up, score_7_up, white background, upper body, 1girl, aqua hair, spiky hair, ringlets, dark brown eyes, narrowed eyes, large breasts, average height, boyshort panties, bustier, standing, looking at viewer",
         "mode": "populate",
         "deduplicate": "score_9, score_8_up, score_7_up, masterwork, masterpiece, best quality, detailed, depth of field, high detail, very aesthetic, dynamic pose, dynamic angle, pier, day, dim lighting, sidelighting, colored shadow, 1girl, tifa lockhart, final fantasy vii, black hair, red eyes, large breasts, gag, areola slip, 1boy, large penis, veiny penis, from above, looking up, handjob, allfours, open mouth, oral sex, deepthroat, veined penis, cum, cum on tongue, ",
         "downvote_factor": 0.5,
@@ -68,12 +68,12 @@
       "id": 92,
       "type": "1670af9c-dfc1-4b35-a06d-fe7124ad9ebf",
       "pos": [
-        438.5786917968746,
-        -518.545172469068
+        422.5240504261361,
+        -518.0211743607954
       ],
       "size": [
-        452.5228115315085,
-        615.125390625
+        450.703125,
+        350
       ],
       "flags": {},
       "order": 7,
@@ -96,31 +96,13 @@
           "link": 338
         },
         {
-          "label": "bbox",
-          "name": "model_name",
-          "type": "COMBO",
+          "name": "seed",
+          "shape": 7,
+          "type": "INT",
           "widget": {
-            "name": "model_name"
+            "name": "seed"
           },
-          "link": null
-        },
-        {
-          "label": "sam",
-          "name": "model_name_1",
-          "type": "COMBO",
-          "widget": {
-            "name": "model_name_1"
-          },
-          "link": null
-        },
-        {
-          "label": "detailer_sampler",
-          "name": "sampler_name_1",
-          "type": "COMBO",
-          "widget": {
-            "name": "sampler_name_1"
-          },
-          "link": null
+          "link": 380
         }
       ],
       "outputs": [
@@ -129,8 +111,17 @@
           "name": "image_2",
           "type": "IMAGE",
           "links": [
-            336,
-            337
+            337,
+            373
+          ]
+        },
+        {
+          "label": "HIRES",
+          "name": "image_1",
+          "type": "IMAGE",
+          "links": [
+            372,
+            378
           ]
         },
         {
@@ -138,7 +129,7 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            335
+            377
           ]
         }
       ],
@@ -150,28 +141,24 @@
       "widgets_values": [
         "",
         "score_6, score_5, score_4, worst quality, low quality, ugly, malformed, bad anatomy, grayscale",
-        "pimpmypony_pmpSemiRealAnime.safetensors",
+        818601256261247,
+        "pimpmypony_pmpIncaseStyle.safetensors",
         "832 x 1216",
         30,
         4.5,
         "euler_ancestral",
-        "karras",
-        "bbox/face_yolov8m.pt",
-        "sam_vit_b_01ec64.pth",
-        "euler"
+        "karras"
       ],
       "widgets_values_named": {
         "positive": "",
         "negative": "score_6, score_5, score_4, worst quality, low quality, ugly, malformed, bad anatomy, grayscale",
-        "ckpt_name": "pimpmypony_pmpSemiRealAnime.safetensors",
+        "seed": 818601256261247,
+        "ckpt_name": "pimpmypony_pmpIncaseStyle.safetensors",
         "resolution": "832 x 1216",
         "steps": 30,
         "cfg": 4.5,
         "sampler_name": "euler_ancestral",
-        "scheduler": "karras",
-        "model_name": "bbox/face_yolov8m.pt",
-        "model_name_1": "sam_vit_b_01ec64.pth",
-        "sampler_name_1": "euler"
+        "scheduler": "karras"
       },
       "color": "#8050d3",
       "bgcolor": "#322b3e"
@@ -185,7 +172,7 @@
       ],
       "size": [
         444.81011171875,
-        160.30951796875001
+        160
       ],
       "flags": {
         "no_title": true
@@ -195,10 +182,10 @@
       "inputs": [],
       "outputs": [],
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaMonitor",
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "monitorState": {
           "version": 1,
           "layout": "bars",
@@ -250,11 +237,11 @@
       "inputs": [],
       "outputs": [],
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaRunTimer",
-        "cnr_id": "ComfyUI-Pixaroma",
-        "runTimerLastMs": 57412.20000000298
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "runTimerLastMs": 15156.200000047684
       },
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
@@ -278,10 +265,10 @@
       "inputs": [],
       "outputs": [],
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "cnr_id": "ComfyUI-Pixaroma"
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
       "widgets_values": [
         "{\"text\":\"Pimp My Pony\",\"fontSize\":119,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#ec4899\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
@@ -311,10 +298,10 @@
       "inputs": [],
       "outputs": [],
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "cnr_id": "ComfyUI-Pixaroma"
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
       "widgets_values": [
         "{\"text\":\"PonyXL / Illustrious Text To Image + HiResFix + FaceDetailer\",\"fontSize\":29,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#f472b6\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.7,\"fontWeight\":\"normal\",\"lineHeight\":1}"
@@ -333,8 +320,8 @@
         -520.1448461548282
       ],
       "size": [
-        859.4900951171878,
-        1393.8632521875002
+        867.7048607421877,
+        1419.1782482812503
       ],
       "flags": {},
       "order": 8,
@@ -354,23 +341,23 @@
       ],
       "outputs": [],
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaSaveImage",
-        "cnr_id": "ComfyUI-Pixaroma",
-        "saveImageState": "{\"version\":1,\"folder\":\"PMP\",\"pattern\":\"FD_%date:yyyy-MM-dd%_%counter%\",\"format\":\"jpg\",\"quality\":100,\"embedWorkflow\":true,\"civitaiMeta\":false,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"webpLossless\":false,\"inputSubfolders\":false,\"showOpen\":true,\"showCopy\":true,\"showFolder\":true,\"showPng\":true,\"showJpg\":true,\"showWebp\":true}",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "saveImageState": "{\"version\":1,\"folder\":\"PMP\",\"pattern\":\"FD_%date:yyyy-MM-dd%_%counter%\",\"format\":\"jpg\",\"quality\":100,\"embedWorkflow\":true,\"civitaiMeta\":false,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"webpLossless\":false,\"print300\":false,\"inputSubfolders\":false,\"showOpen\":true,\"showCopy\":true,\"showFolder\":true,\"showPng\":true,\"showJpg\":true,\"showWebp\":true}",
         "pixSiLastRun": {
           "ok": true,
           "sum": "saved 1 image",
           "folder": "/workspace/runpod-slim/ComfyUI/output/PMP",
           "entries": [
             {
-              "filename": "FD_2026-10-08_001.jpg",
+              "filename": "FD_2026-12-05_027.jpg",
               "subfolder": "PMP",
               "type": "output",
               "token": "",
               "path": "",
-              "bust": "1791432836958"
+              "bust": "1796464623259"
             }
           ],
           "n": 1,
@@ -395,8 +382,8 @@
         -509.7175697485769
       ],
       "size": [
-        611.9845225781248,
-        1380.9304778906253
+        612.3443709062499,
+        1410.292717433594
       ],
       "flags": {},
       "order": 5,
@@ -405,10 +392,10 @@
       "outputs": [],
       "title": "README",
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaNote",
-        "cnr_id": "ComfyUI-Pixaroma"
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
       "widgets_values": [
         "{\"version\":1,\"content\":\"<h1 style=\\\"color: #ff8c42\\\">PIMPMYPONY TXT2IMG — WILDCARDS + FACE DETAILER</h1>\\n<p>PonyXL / Illustrious Text-to-Image with TagForge wildcards and built-in <b>Easy-Use Face Detailer</b> (no Impact Pack needed).</p>\\n\\n<h2>🖥️ Civitai Model</h2>\\n<ul>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=2628215\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - Real Anime</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=2611135\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - InCase Style</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=1346446\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - Semi Real Anime</a></li>\\n</ul>\\n<p>The workflow ships with <code>ilustmix_v111.safetensors</code> — any Pony/Illustrious XL checkpoint works.</p>\\n<hr>\\n\\n<h2>😊 FACE DETAILER (Easy-Use — no Impact Pack)</h2>\\n<p>Runs on <code>UltralyticsDetector → PreDetailerFix → DetailerFix</code> from <b>ComfyUI-Easy-Use</b>.</p>\\n<p><b>Required detector models:</b></p>\\n<ul>\\n<li><code>face_yolov8m.pt</code> → <code>ComfyUI/models/ultralytics/bbox/</code><br>\\n<a href=\\\"https://huggingface.co/Bingsu/adetailer/resolve/main/face_yolov8m.pt\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">🔗 download</a></li>\\n<li><code>sam_vit_b_01ec64.pth</code> → <code>ComfyUI/models/sams/</code><br>\\n<a href=\\\"https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">🔗 download</a></li>\\n</ul>\\n<hr>\\n\\n<h2>🎛️ AutoTag Node with Wildcards included</h2>\\n<p>Install it from ComfyUI Manager or clone the repo:</p>\\n<pre>cd ComfyUI/custom_nodes\\ngit clone https://github.com/huchukato/ComfyUI-TagForge.git</pre>\\n\\n<p>✨ <b>Wildcard Sub-Selection</b> (a1111-sd-webui-tagcomplete style):</p>\\n<ul>\\n<li>Type <code>__</code> to see available wildcards</li>\\n<li>Select a wildcard with arrow keys and press Enter → inserts <code>__wildcard_name__</code></li>\\n<li>Auto-show options → immediately displays all options from that wildcard</li>\\n<li>Select an option and press Enter → replaces wildcard with chosen option</li>\\n<li>ESC → keeps inserted wildcard and closes options</li>\\n</ul>\\n\\n<p>🌟 <b>Features</b></p>\\n<ul>\\n<li>Smart parsing: wildcards with complex paths (e.g. <code>__pmp/blwjob/blwjb__</code>)</li>\\n<li>Line-by-line options: each line in wildcard file becomes a separate option</li>\\n<li>Text overflow handling: long options truncated with hover expansion</li>\\n<li>Full compatibility with existing wildcard files and formats</li>\\n<li>Multiple sources: repository, ComfyUI/models and DynamicPrompts</li>\\n</ul>\\n\\n<p>📁 <b>Wildcard Sources</b> (in priority order):</p>\\n<ol>\\n<li>Repository wildcards/ folder</li>\\n<li>ComfyUI models/wildcards/</li>\\n<li>ComfyUI custom_nodes/wildcards/</li>\\n<li>DynamicPrompts wildcards/</li>\\n<li>Extra model paths configuration</li>\\n</ol>\\n<p><i>This extension is based on ComfyUI-Custom-Scripts.</i></p>\\n<hr>\\n\\n<h2>📁 Manual Wildcard Setup (Optional)</h2>\\n<p>To use wildcards with Easy-Use you may need to copy the wildcards folder:</p>\\n<pre>cp -r /path/to/ComfyUI-TagForge/wildcards \\\\\\n    /path/to/ComfyUI/custom_nodes/ComfyUI-Easy-Use/wildcards/</pre>\\n<p>Then <b>restart ComfyUI</b> to load the new wildcards.</p>\",\"buttonColor\":\"#f66744\",\"lineColor\":\"#f66744\",\"width\":517.0199082421873,\"height\":814.8184835546876}",
@@ -422,15 +409,15 @@
       "bgcolor": "#3f3131"
     },
     {
-      "id": 157,
+      "id": 173,
       "type": "PixaromaCompare",
       "pos": [
-        -52.44902091938619,
-        159.89826457471048
+        -50.45454545454542,
+        180.47230113636402
       ],
       "size": [
-        950.4979270703125,
-        718.3447292968751
+        458.2682394921877,
+        713.762989240057
       ],
       "flags": {},
       "order": 9,
@@ -440,52 +427,107 @@
           "name": "image1",
           "shape": 7,
           "type": "IMAGE",
-          "link": 335
+          "link": 372
         },
         {
           "name": "image2",
           "shape": 7,
           "type": "IMAGE",
-          "link": 336
+          "link": 373
         }
       ],
       "outputs": [],
+      "title": "HIRES vs FACEDET",
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
-        "Node name for S&R": "PixaromaCompare",
         "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+        "Node name for S&R": "PixaromaCompare",
         "compareState": {
           "mode": 0,
           "showWhich": 0,
-          "opacity": 0.5,
+          "opacity": 0.6185995807658896,
           "images": [
             {
-              "filename": "pixaroma_compare_pixcmp_fkafl_00001_.png",
+              "filename": "pixaroma_compare_pixcmp_efpjh_00017_.png",
               "subfolder": "",
               "type": "temp"
             },
             {
-              "filename": "pixaroma_compare_pixcmp_fkafl_00002_.png",
+              "filename": "pixaroma_compare_pixcmp_efpjh_00018_.png",
               "subfolder": "",
               "type": "temp"
             }
           ]
         }
       },
-      "color": "#d350ac",
-      "bgcolor": "#3e2b38"
+      "color": "#9b8ad5",
+      "bgcolor": "#36333f"
     },
     {
-      "id": 158,
-      "type": "Fast Groups Bypasser (rgthree)",
+      "id": 176,
+      "type": "PixaromaCompare",
       "pos": [
-        -458.0029750365707,
-        -676.8013376791962
+        430.3057370738635,
+        185.09998252840842
       ],
       "size": [
-        371.78976093749986,
-        82
+        453.7976628906255,
+        717.298599786932
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 377
+        },
+        {
+          "name": "image2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 378
+        }
+      ],
+      "outputs": [],
+      "title": "RAW vs HIRES",
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+        "Node name for S&R": "PixaromaCompare",
+        "compareState": {
+          "mode": 0,
+          "showWhich": 0,
+          "opacity": 0.6207513172932675,
+          "images": [
+            {
+              "filename": "pixaroma_compare_pixcmp_okanu_00005_.png",
+              "subfolder": "",
+              "type": "temp"
+            },
+            {
+              "filename": "pixaroma_compare_pixcmp_okanu_00006_.png",
+              "subfolder": "",
+              "type": "temp"
+            }
+          ]
+        }
+      },
+      "color": "#8050d3",
+      "bgcolor": "#322b3e"
+    },
+    {
+      "id": 179,
+      "type": "PixaromaSeed",
+      "pos": [
+        420,
+        -110
+      ],
+      "size": [
+        461.12951203571083,
+        246
       ],
       "flags": {},
       "order": 6,
@@ -493,50 +535,40 @@
       "inputs": [],
       "outputs": [
         {
-          "name": "OPT_CONNECTION",
-          "type": "*",
-          "links": null
+          "name": "seed",
+          "type": "INT",
+          "links": [
+            380
+          ]
         }
       ],
-      "title": "Enhancer",
       "properties": {
-        "matchColors": "red",
-        "matchTitle": "",
-        "showNav": true,
-        "showAllGraphs": true,
-        "sort": "position",
-        "customSortAlphabet": "",
-        "toggleRestriction": "default"
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+        "Node name for S&R": "PixaromaSeed",
+        "seedState": "{\"seed\":6966003939327150,\"mode\":\"random\",\"compact\":false,\"digits\":16}"
       },
-      "color": "#8050d3",
-      "bgcolor": "#322b3e"
+      "widgets_values": [
+        {
+          "seed": 6966003939327150,
+          "mode": "random",
+          "compact": false,
+          "digits": 16
+        }
+      ],
+      "widgets_values_named": {
+        "seed_ui": {
+          "seed": 6966003939327150,
+          "mode": "random",
+          "compact": false,
+          "digits": 16
+        }
+      },
+      "color": "#9c7bd5",
+      "bgcolor": "#36313f"
     }
   ],
   "links": [
-    [
-      276,
-      82,
-      0,
-      92,
-      0,
-      "STRING"
-    ],
-    [
-      335,
-      92,
-      1,
-      157,
-      0,
-      "IMAGE"
-    ],
-    [
-      336,
-      92,
-      0,
-      157,
-      1,
-      "IMAGE"
-    ],
     [
       337,
       92,
@@ -546,12 +578,60 @@
       "IMAGE"
     ],
     [
+      373,
+      92,
+      0,
+      173,
+      1,
+      "IMAGE"
+    ],
+    [
+      372,
+      92,
+      1,
+      173,
+      0,
+      "IMAGE"
+    ],
+    [
+      377,
+      92,
+      2,
+      176,
+      0,
+      "IMAGE"
+    ],
+    [
+      378,
+      92,
+      1,
+      176,
+      1,
+      "IMAGE"
+    ],
+    [
+      276,
+      82,
+      0,
+      92,
+      0,
+      "STRING"
+    ],
+    [
       338,
       82,
       1,
       92,
       1,
       "STRING"
+    ],
+    [
+      380,
+      179,
+      0,
+      92,
+      2,
+      "INT"
     ]
   ],
   "groups": [],
@@ -562,8 +642,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 9,
-          "lastNodeId": 164,
-          "lastLinkId": 338,
+          "lastNodeId": 179,
+          "lastLinkId": 380,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -574,8 +654,8 @@
           "bounding": [
             326.2375872802732,
             -47.9042334065694,
-            141.216796875,
-            268
+            130.564453125,
+            228
           ]
         },
         "outputNode": {
@@ -584,7 +664,7 @@
             2483.2013498530914,
             -4.669200381759521,
             128,
-            88
+            108
           ]
         },
         "inputs": [
@@ -596,7 +676,7 @@
               274
             ],
             "pos": [
-              443.4543841552732,
+              432.8020404052732,
               -23.904233406569404
             ]
           },
@@ -608,8 +688,20 @@
               275
             ],
             "pos": [
-              443.4543841552732,
+              432.8020404052732,
               -3.9042334065694035
+            ]
+          },
+          {
+            "id": "6cc547bf-9021-4e92-9f16-2b95d21ef38f",
+            "name": "seed",
+            "type": "INT",
+            "linkIds": [
+              379
+            ],
+            "pos": [
+              432.8020404052732,
+              16.095766593430596
             ]
           },
           {
@@ -620,8 +712,8 @@
               272
             ],
             "pos": [
-              443.4543841552732,
-              16.095766593430596
+              432.8020404052732,
+              36.0957665934306
             ]
           },
           {
@@ -632,8 +724,8 @@
               273
             ],
             "pos": [
-              443.4543841552732,
-              36.0957665934306
+              432.8020404052732,
+              56.0957665934306
             ]
           },
           {
@@ -644,8 +736,8 @@
               280
             ],
             "pos": [
-              443.4543841552732,
-              56.0957665934306
+              432.8020404052732,
+              76.0957665934306
             ]
           },
           {
@@ -656,8 +748,8 @@
               281
             ],
             "pos": [
-              443.4543841552732,
-              76.0957665934306
+              432.8020404052732,
+              96.0957665934306
             ]
           },
           {
@@ -668,8 +760,8 @@
               282
             ],
             "pos": [
-              443.4543841552732,
-              96.0957665934306
+              432.8020404052732,
+              116.0957665934306
             ]
           },
           {
@@ -680,47 +772,8 @@
               283
             ],
             "pos": [
-              443.4543841552732,
-              116.0957665934306
-            ]
-          },
-          {
-            "id": "38717ed5-6d94-48cb-b5fa-9a07cfd06b8a",
-            "name": "model_name",
-            "type": "COMBO",
-            "linkIds": [
-              296
-            ],
-            "label": "bbox",
-            "pos": [
-              443.4543841552732,
+              432.8020404052732,
               136.0957665934306
-            ]
-          },
-          {
-            "id": "3fdcb4f2-5145-4dde-9e2e-e6c10e122bae",
-            "name": "model_name_1",
-            "type": "COMBO",
-            "linkIds": [
-              297
-            ],
-            "label": "sam",
-            "pos": [
-              443.4543841552732,
-              156.0957665934306
-            ]
-          },
-          {
-            "id": "64463d6b-7113-41c0-813e-32159ecaeafb",
-            "name": "sampler_name_1",
-            "type": "COMBO",
-            "linkIds": [
-              308
-            ],
-            "label": "detailer_sampler",
-            "pos": [
-              443.4543841552732,
-              176.0957665934306
             ]
           }
         ],
@@ -739,16 +792,29 @@
             ]
           },
           {
-            "id": "3441186e-20de-4f7a-a2a8-f9cf5555f647",
+            "id": "cde941d1-fa48-491c-8901-4411b16b2ad1",
+            "name": "image_1",
+            "type": "IMAGE",
+            "linkIds": [
+              369
+            ],
+            "label": "HIRES",
+            "pos": [
+              2507.2013498530914,
+              39.330799618240476
+            ]
+          },
+          {
+            "id": "85d122e4-7eb3-4645-9c95-5591225df176",
             "name": "image",
             "type": "IMAGE",
             "linkIds": [
-              334
+              374
             ],
             "label": "RAW",
             "pos": [
               2507.2013498530914,
-              39.330799618240476
+              59.330799618240476
             ]
           }
         ],
@@ -758,8 +824,8 @@
             "id": 131,
             "type": "easy fullLoader",
             "pos": [
-              572.4590538719696,
-              -206.0892536209276
+              572.133682825274,
+              -204.4420626970311
             ],
             "size": [
               400,
@@ -847,51 +913,63 @@
                 "name": "pipe",
                 "type": "PIPE_LINE",
                 "links": [
-                  258
+                  365
                 ]
               },
               {
                 "localized_name": "model",
                 "name": "model",
                 "type": "MODEL",
-                "links": []
+                "links": [
+                  353
+                ]
               },
               {
                 "localized_name": "vae",
                 "name": "vae",
                 "type": "VAE",
-                "links": []
+                "links": [
+                  354
+                ]
               },
               {
                 "localized_name": "clip",
                 "name": "clip",
                 "type": "CLIP",
-                "links": []
+                "links": [
+                  355
+                ]
               },
               {
                 "localized_name": "positive",
                 "name": "positive",
                 "type": "CONDITIONING",
-                "links": []
+                "links": [
+                  356
+                ]
               },
               {
                 "localized_name": "negative",
                 "name": "negative",
                 "type": "CONDITIONING",
-                "links": []
+                "links": [
+                  357
+                ]
               },
               {
                 "localized_name": "latent",
                 "name": "latent",
                 "type": "LATENT",
-                "links": []
+                "links": [
+                  358
+                ]
               }
             ],
             "properties": {
-              "aux_id": "yolain/ComfyUI-Easy-Use",
+              "cnr_id": "comfyui-easy-use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy fullLoader",
-              "cnr_id": "comfyui-easy-use"
+              "aux_id": "yolain/ComfyUI-Easy-Use"
             },
             "widgets_values": [
               "ilustmix_v111.safetensors",
@@ -940,8 +1018,8 @@
             "id": 132,
             "type": "easy fullkSampler",
             "pos": [
-              992.9898723717815,
-              -202.98390865197172
+              991.053914643942,
+              -200.4338130734954
             ],
             "size": [
               264.58203125,
@@ -955,49 +1033,49 @@
                 "localized_name": "pipe",
                 "name": "pipe",
                 "type": "PIPE_LINE",
-                "link": 258
+                "link": 365
               },
               {
                 "localized_name": "model",
                 "name": "model",
                 "shape": 7,
                 "type": "MODEL",
-                "link": null
+                "link": 353
               },
               {
                 "localized_name": "positive",
                 "name": "positive",
                 "shape": 7,
                 "type": "CONDITIONING",
-                "link": null
+                "link": 356
               },
               {
                 "localized_name": "negative",
                 "name": "negative",
                 "shape": 7,
                 "type": "CONDITIONING",
-                "link": null
+                "link": 357
               },
               {
                 "localized_name": "latent",
                 "name": "latent",
                 "shape": 7,
                 "type": "LATENT",
-                "link": null
+                "link": 358
               },
               {
                 "localized_name": "vae",
                 "name": "vae",
                 "shape": 7,
                 "type": "VAE",
-                "link": null
+                "link": 354
               },
               {
                 "localized_name": "clip",
                 "name": "clip",
                 "shape": 7,
                 "type": "CLIP",
-                "link": null
+                "link": 355
               },
               {
                 "localized_name": "xyPlot",
@@ -1048,6 +1126,16 @@
                   "name": "scheduler"
                 },
                 "link": 283
+              },
+              {
+                "localized_name": "seed",
+                "name": "seed",
+                "shape": 7,
+                "type": "INT",
+                "widget": {
+                  "name": "seed"
+                },
+                "link": 379
               }
             ],
             "outputs": [
@@ -1056,7 +1144,7 @@
                 "name": "pipe",
                 "type": "PIPE_LINE",
                 "links": [
-                  314
+                  366
                 ]
               },
               {
@@ -1064,7 +1152,8 @@
                 "name": "image",
                 "type": "IMAGE",
                 "links": [
-                  334
+                  359,
+                  374
                 ]
               },
               {
@@ -1095,7 +1184,9 @@
                 "localized_name": "vae",
                 "name": "vae",
                 "type": "VAE",
-                "links": []
+                "links": [
+                  360
+                ]
               },
               {
                 "localized_name": "clip",
@@ -1111,10 +1202,10 @@
               }
             ],
             "properties": {
-              "aux_id": "yolain/ComfyUI-Easy-Use",
+              "cnr_id": "comfyui-easy-use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy fullkSampler",
-              "cnr_id": "comfyui-easy-use"
+              "aux_id": "yolain/ComfyUI-Easy-Use"
             },
             "widgets_values": [
               20,
@@ -1125,7 +1216,7 @@
               "Hide",
               0,
               "ComfyUI",
-              555479443986597,
+              818601256261247,
               "randomize"
             ],
             "widgets_values_named": {
@@ -1137,7 +1228,7 @@
               "image_output": "Hide",
               "link_id": 0,
               "save_prefix": "ComfyUI",
-              "seed": 555479443986597,
+              "seed": 818601256261247,
               "control_after_generate": "randomize"
             },
             "color": "#6a3fcf",
@@ -1157,17 +1248,7 @@
             "flags": {},
             "order": 2,
             "mode": 0,
-            "inputs": [
-              {
-                "localized_name": "model_name",
-                "name": "model_name",
-                "type": "COMBO",
-                "widget": {
-                  "name": "model_name"
-                },
-                "link": 296
-              }
-            ],
+            "inputs": [],
             "outputs": [
               {
                 "localized_name": "bbox_segm_pipe",
@@ -1179,10 +1260,10 @@
               }
             ],
             "properties": {
-              "aux_id": "yolain/ComfyUI-Easy-Use",
+              "cnr_id": "comfyui-easy-use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy ultralyticsDetectorPipe",
-              "cnr_id": "comfyui-easy-use"
+              "aux_id": "yolain/ComfyUI-Easy-Use"
             },
             "widgets_values": [
               "bbox/face_yolov8m.pt",
@@ -1213,17 +1294,7 @@
             "flags": {},
             "order": 3,
             "mode": 0,
-            "inputs": [
-              {
-                "localized_name": "model_name",
-                "name": "model_name",
-                "type": "COMBO",
-                "widget": {
-                  "name": "model_name"
-                },
-                "link": 297
-              }
-            ],
+            "inputs": [],
             "outputs": [
               {
                 "localized_name": "sam_pipe",
@@ -1235,10 +1306,10 @@
               }
             ],
             "properties": {
-              "aux_id": "yolain/ComfyUI-Easy-Use",
+              "cnr_id": "comfyui-easy-use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy samLoaderPipe",
-              "cnr_id": "comfyui-easy-use"
+              "aux_id": "yolain/ComfyUI-Easy-Use"
             },
             "widgets_values": [
               "sam_vit_b_01ec64.pth",
@@ -1282,7 +1353,7 @@
                 "localized_name": "pipe",
                 "name": "pipe",
                 "type": "PIPE_LINE",
-                "link": 324
+                "link": 368
               },
               {
                 "localized_name": "bbox_segm_pipe",
@@ -1303,16 +1374,7 @@
                 "name": "optional_image",
                 "shape": 7,
                 "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "sampler_name",
-                "name": "sampler_name",
-                "type": "COMBO",
-                "widget": {
-                  "name": "sampler_name"
-                },
-                "link": 308
+                "link": 363
               }
             ],
             "outputs": [
@@ -1321,21 +1383,21 @@
                 "name": "pipe",
                 "type": "PIPE_LINE",
                 "links": [
-                  267
+                  364
                 ]
               }
             ],
             "properties": {
-              "aux_id": "yolain/ComfyUI-Easy-Use",
+              "cnr_id": "comfyui-easy-use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy preDetailerFix",
-              "cnr_id": "comfyui-easy-use"
+              "aux_id": "yolain/ComfyUI-Easy-Use"
             },
             "widgets_values": [
               512,
               true,
               768,
-              885342300546305,
+              891394910209009,
               "randomize",
               20,
               7,
@@ -1353,7 +1415,7 @@
               "guide_size": 512,
               "guide_size_for": true,
               "max_size": 768,
-              "seed": 885342300546305,
+              "seed": 891394910209009,
               "control_after_generate": "randomize",
               "steps": 20,
               "cfg": 7,
@@ -1389,7 +1451,7 @@
                 "localized_name": "pipe",
                 "name": "pipe",
                 "type": "PIPE_LINE",
-                "link": 267
+                "link": 364
               },
               {
                 "localized_name": "model",
@@ -1430,10 +1492,10 @@
               }
             ],
             "properties": {
-              "aux_id": "yolain/ComfyUI-Easy-Use",
+              "cnr_id": "comfyui-easy-use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy detailerFix",
-              "cnr_id": "comfyui-easy-use"
+              "aux_id": "yolain/ComfyUI-Easy-Use"
             },
             "widgets_values": [
               "Hide",
@@ -1452,8 +1514,8 @@
             "id": 152,
             "type": "easy hiresFix",
             "pos": [
-              1311.2313253954924,
-              -226.65468537619472
+              1316.608081942135,
+              -211.80149709454545
             ],
             "size": [
               277.66015625,
@@ -1468,21 +1530,21 @@
                 "name": "pipe",
                 "shape": 7,
                 "type": "PIPE_LINE",
-                "link": 314
+                "link": 366
               },
               {
                 "localized_name": "image",
                 "name": "image",
                 "shape": 7,
                 "type": "IMAGE",
-                "link": null
+                "link": 359
               },
               {
                 "localized_name": "vae",
                 "name": "vae",
                 "shape": 7,
                 "type": "VAE",
-                "link": null
+                "link": 360
               }
             ],
             "outputs": [
@@ -1491,27 +1553,31 @@
                 "name": "pipe",
                 "type": "PIPE_LINE",
                 "links": [
-                  313
+                  367
                 ]
               },
               {
                 "localized_name": "image",
                 "name": "image",
                 "type": "IMAGE",
-                "links": []
+                "links": [
+                  361
+                ]
               },
               {
                 "localized_name": "latent",
                 "name": "latent",
                 "type": "LATENT",
-                "links": []
+                "links": [
+                  362
+                ]
               }
             ],
             "properties": {
-              "aux_id": "yolain/ComfyUI-Easy-Use",
+              "cnr_id": "comfyui-easy-use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy hiresFix",
-              "cnr_id": "comfyui-easy-use"
+              "aux_id": "yolain/ComfyUI-Easy-Use"
             },
             "widgets_values": [
               "4xUltrasharp_4xUltrasharpV10.pth",
@@ -1548,8 +1614,8 @@
             "id": 153,
             "type": "easy fullkSampler",
             "pos": [
-              1318.1851449399317,
-              80.99311180204054
+              1317.9695866214959,
+              84.43797775892904
             ],
             "size": [
               265.1397999057144,
@@ -1563,7 +1629,7 @@
                 "localized_name": "pipe",
                 "name": "pipe",
                 "type": "PIPE_LINE",
-                "link": 313
+                "link": 367
               },
               {
                 "localized_name": "model",
@@ -1591,7 +1657,7 @@
                 "name": "latent",
                 "shape": 7,
                 "type": "LATENT",
-                "link": null
+                "link": 362
               },
               {
                 "localized_name": "vae",
@@ -1619,7 +1685,7 @@
                 "name": "image",
                 "shape": 7,
                 "type": "IMAGE",
-                "link": null
+                "link": 361
               }
             ],
             "outputs": [
@@ -1628,14 +1694,17 @@
                 "name": "pipe",
                 "type": "PIPE_LINE",
                 "links": [
-                  324
+                  368
                 ]
               },
               {
                 "localized_name": "image",
                 "name": "image",
                 "type": "IMAGE",
-                "links": []
+                "links": [
+                  363,
+                  369
+                ]
               },
               {
                 "localized_name": "model",
@@ -1681,10 +1750,10 @@
               }
             ],
             "properties": {
-              "aux_id": "yolain/ComfyUI-Easy-Use",
+              "cnr_id": "comfyui-easy-use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy fullkSampler",
-              "cnr_id": "comfyui-easy-use"
+              "aux_id": "yolain/ComfyUI-Easy-Use"
             },
             "widgets_values": [
               12,
@@ -1695,7 +1764,7 @@
               "Hide",
               0,
               "ComfyUI",
-              989781005829217,
+              810285772927096,
               "randomize"
             ],
             "widgets_values_named": {
@@ -1707,7 +1776,7 @@
               "image_output": "Hide",
               "link_id": 0,
               "save_prefix": "ComfyUI",
-              "seed": 989781005829217,
+              "seed": 810285772927096,
               "control_after_generate": "randomize"
             },
             "color": "#d350ac",
@@ -1754,14 +1823,6 @@
         ],
         "links": [
           {
-            "id": 258,
-            "origin_id": 131,
-            "origin_slot": 0,
-            "target_id": 132,
-            "target_slot": 0,
-            "type": "PIPE_LINE"
-          },
-          {
             "id": 265,
             "origin_id": 133,
             "origin_slot": 0,
@@ -1778,7 +1839,103 @@
             "type": "PIPE_LINE"
           },
           {
-            "id": 267,
+            "id": 318,
+            "origin_id": 136,
+            "origin_slot": 1,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 353,
+            "origin_id": 131,
+            "origin_slot": 1,
+            "target_id": 132,
+            "target_slot": 1,
+            "type": "MODEL"
+          },
+          {
+            "id": 354,
+            "origin_id": 131,
+            "origin_slot": 2,
+            "target_id": 132,
+            "target_slot": 5,
+            "type": "VAE"
+          },
+          {
+            "id": 355,
+            "origin_id": 131,
+            "origin_slot": 3,
+            "target_id": 132,
+            "target_slot": 6,
+            "type": "CLIP"
+          },
+          {
+            "id": 356,
+            "origin_id": 131,
+            "origin_slot": 4,
+            "target_id": 132,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 357,
+            "origin_id": 131,
+            "origin_slot": 5,
+            "target_id": 132,
+            "target_slot": 3,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 358,
+            "origin_id": 131,
+            "origin_slot": 6,
+            "target_id": 132,
+            "target_slot": 4,
+            "type": "LATENT"
+          },
+          {
+            "id": 359,
+            "origin_id": 132,
+            "origin_slot": 1,
+            "target_id": 152,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 360,
+            "origin_id": 132,
+            "origin_slot": 6,
+            "target_id": 152,
+            "target_slot": 2,
+            "type": "VAE"
+          },
+          {
+            "id": 361,
+            "origin_id": 152,
+            "origin_slot": 1,
+            "target_id": 153,
+            "target_slot": 8,
+            "type": "IMAGE"
+          },
+          {
+            "id": 362,
+            "origin_id": 152,
+            "origin_slot": 2,
+            "target_id": 153,
+            "target_slot": 4,
+            "type": "LATENT"
+          },
+          {
+            "id": 363,
+            "origin_id": 153,
+            "origin_slot": 1,
+            "target_id": 135,
+            "target_slot": 3,
+            "type": "IMAGE"
+          },
+          {
+            "id": 364,
             "origin_id": 135,
             "origin_slot": 0,
             "target_id": 136,
@@ -1786,71 +1943,15 @@
             "type": "PIPE_LINE"
           },
           {
-            "id": 272,
-            "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 131,
-            "target_slot": 5,
-            "type": "COMBO"
-          },
-          {
-            "id": 280,
-            "origin_id": -10,
-            "origin_slot": 4,
-            "target_id": 132,
-            "target_slot": 9,
-            "type": "INT"
-          },
-          {
-            "id": 281,
-            "origin_id": -10,
-            "origin_slot": 5,
-            "target_id": 132,
-            "target_slot": 10,
-            "type": "FLOAT"
-          },
-          {
-            "id": 282,
-            "origin_id": -10,
-            "origin_slot": 6,
-            "target_id": 132,
-            "target_slot": 11,
-            "type": "COMBO"
-          },
-          {
-            "id": 283,
-            "origin_id": -10,
-            "origin_slot": 7,
-            "target_id": 132,
-            "target_slot": 12,
-            "type": "COMBO"
-          },
-          {
-            "id": 296,
-            "origin_id": -10,
-            "origin_slot": 8,
-            "target_id": 133,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 297,
-            "origin_id": -10,
-            "origin_slot": 9,
-            "target_id": 134,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 313,
-            "origin_id": 152,
+            "id": 365,
+            "origin_id": 131,
             "origin_slot": 0,
-            "target_id": 153,
+            "target_id": 132,
             "target_slot": 0,
             "type": "PIPE_LINE"
           },
           {
-            "id": 314,
+            "id": 366,
             "origin_id": 132,
             "origin_slot": 0,
             "target_id": 152,
@@ -1858,7 +1959,15 @@
             "type": "PIPE_LINE"
           },
           {
-            "id": 324,
+            "id": 367,
+            "origin_id": 152,
+            "origin_slot": 0,
+            "target_id": 153,
+            "target_slot": 0,
+            "type": "PIPE_LINE"
+          },
+          {
+            "id": 368,
             "origin_id": 153,
             "origin_slot": 0,
             "target_id": 135,
@@ -1866,12 +1975,20 @@
             "type": "PIPE_LINE"
           },
           {
-            "id": 273,
-            "origin_id": -10,
-            "origin_slot": 3,
-            "target_id": 131,
-            "target_slot": 6,
-            "type": "COMBO"
+            "id": 369,
+            "origin_id": 153,
+            "origin_slot": 1,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 374,
+            "origin_id": 132,
+            "origin_slot": 1,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "IMAGE"
           },
           {
             "id": 274,
@@ -1890,28 +2007,60 @@
             "type": "STRING"
           },
           {
-            "id": 308,
+            "id": 379,
             "origin_id": -10,
-            "origin_slot": 10,
-            "target_id": 135,
-            "target_slot": 4,
+            "origin_slot": 2,
+            "target_id": 132,
+            "target_slot": 13,
+            "type": "INT"
+          },
+          {
+            "id": 272,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 131,
+            "target_slot": 5,
             "type": "COMBO"
           },
           {
-            "id": 318,
-            "origin_id": 136,
-            "origin_slot": 1,
-            "target_id": -20,
-            "target_slot": 0,
-            "type": "IMAGE"
+            "id": 273,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 131,
+            "target_slot": 6,
+            "type": "COMBO"
           },
           {
-            "id": 334,
-            "origin_id": 132,
-            "origin_slot": 1,
-            "target_id": -20,
-            "target_slot": 1,
-            "type": "IMAGE"
+            "id": 280,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 132,
+            "target_slot": 9,
+            "type": "INT"
+          },
+          {
+            "id": 281,
+            "origin_id": -10,
+            "origin_slot": 6,
+            "target_id": 132,
+            "target_slot": 10,
+            "type": "FLOAT"
+          },
+          {
+            "id": 282,
+            "origin_id": -10,
+            "origin_slot": 7,
+            "target_id": 132,
+            "target_slot": 11,
+            "type": "COMBO"
+          },
+          {
+            "id": 283,
+            "origin_id": -10,
+            "origin_slot": 8,
+            "target_id": 132,
+            "target_slot": 12,
+            "type": "COMBO"
           }
         ],
         "extra": {
@@ -1922,7 +2071,7 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.53.10",
+    "frontendVersion": "1.59.15",
     "workflowRendererVersion": "LG",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
@@ -1935,10 +2084,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.8264462809917354,
+      "scale": 0.7513148009015777,
       "offset": [
-        1438.0452560512517,
-        920.7702560244618
+        1746.9814233989891,
+        1028.211769685078
       ]
     }
   },
@@ -1949,6 +2098,8 @@
   },
   "version": 0.4,
   "seed_widgets": {
-    "82": 1
+    "82": 1,
+    "92": 2,
+    "179": 1
   }
 }
