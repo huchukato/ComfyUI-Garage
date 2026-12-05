@@ -356,26 +356,25 @@ The T2VA Turbo workflow includes a **WildcardProcessor** node that injects rando
 
 | Wildcard | Category | What it randomizes |
 |---|---|---|
-| `__pmp/prmpt/vidstyle__` | Video style | Cinematic / anime / vintage film / 3D CG / claymation / watercolor / fantasy etc. |
-| `__pmp/prmpt/imgcmp/shots__` | Camera shot | Close-up / wide / medium / dolly / crane / orbit / handheld etc. |
-| `__pmp/prmpt/lctns/rndmlctns__` | Location | Random setting (bedroom / beach / studio / alley / forest / rooftop etc.) |
-| `__pmp/prmpt/light/rndmlight__` | Lighting | Key light direction, color temperature, soft/hard, ambient mood |
+| `__pmp/prmpt/camera/shots__` | Camera shot | Close-up / wide / medium / dolly / crane / orbit / handheld etc. |
+| `__pmp/rndm/lctns__` | Location | Random setting (bedroom / beach / studio / alley / forest / rooftop etc.) |
+| `__pmp/rndm/light__` | Lighting | Key light direction, color temperature, soft/hard, ambient mood |
 | `__pmp/prmpt/char/favchar__` | Character | Random character archetype (age, body type, hair, ethnicity) |
-| `__pmp/prmpt/clths/rndmclth__` | Clothing | Random outfit / garment description |
+| `__pmp/rndm/clth__` | Clothing | Random outfit / garment description |
 | `__pmp/prmpt/clths/nudty_brsts__` | NSFW | Breast / nudity descriptors (NSFW preset) |
 | `__pmp/actsolo/brstplng__` | NSFW action | Solo breast-play action verbs (NSFW preset) |
 
 **How It Works**
 
 1. The **WildcardProcessor** node sits before the Qwen3.5 prompt enhancer
-2. At queue time, each `__wildcard__` token is replaced with a random line from the corresponding `.txt` file inside `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/`
+2. At queue time, each `__wildcard__` token is replaced with a random line from the corresponding `.yaml` wildcard inside `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/`
 3. The expanded text is passed to Qwen3.5, which converts it into the official MiniMax H3 prompt format
 4. **Different seed = different wildcard picks** — use a fixed seed if you want reproducible results
 
 **Customizing Wildcards**
 
-- **Edit existing**: open the `.txt` files under `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/` and add/remove lines (one entry per line)
-- **Add your own**: create a new `.txt` file, e.g. `pmp/prmpt/mytags.txt`, then reference it as `__pmp/prmpt/mytags__`
+- **Edit existing**: open the `.yaml` files under `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/` and add/remove list entries
+- **Add your own**: create a new `.yaml` file, e.g. `pmp/prmpt/mytags.yaml`, then reference it as `__pmp/prmpt/mytags__`
 - **Remove a wildcard**: delete the `__...__` token from the WildcardProcessor `text` field in the workflow
 - **Disable randomization**: replace the `__wildcard__` token with a fixed string
 
@@ -917,26 +916,25 @@ The T2VA Turbo workflow includes a **WildcardProcessor** node that injects rando
 
 | Wildcard | Category | What it randomizes |
 |---|---|---|
-| `__pmp/prmpt/vidstyle__` | Video style | Cinematic / anime / vintage film / 3D CG / claymation / watercolor / fantasy etc. |
-| `__pmp/prmpt/imgcmp/shots__` | Camera shot | Close-up / wide / medium / dolly / crane / orbit / handheld etc. |
-| `__pmp/prmpt/lctns/rndmlctns__` | Location | Random setting (bedroom / beach / studio / alley / forest / rooftop etc.) |
-| `__pmp/prmpt/light/rndmlight__` | Lighting | Key light direction, color temperature, soft/hard, ambient mood |
+| `__pmp/prmpt/camera/shots__` | Camera shot | Close-up / wide / medium / dolly / crane / orbit / handheld etc. |
+| `__pmp/rndm/lctns__` | Location | Random setting (bedroom / beach / studio / alley / forest / rooftop etc.) |
+| `__pmp/rndm/light__` | Lighting | Key light direction, color temperature, soft/hard, ambient mood |
 | `__pmp/prmpt/char/favchar__` | Character | Random character archetype (age, body type, hair, ethnicity) |
-| `__pmp/prmpt/clths/rndmclth__` | Clothing | Random outfit / garment description |
+| `__pmp/rndm/clth__` | Clothing | Random outfit / garment description |
 | `__pmp/prmpt/clths/nudty_brsts__` | NSFW | Breast / nudity descriptors (NSFW preset) |
 | `__pmp/actsolo/brstplng__` | NSFW action | Solo breast-play action verbs (NSFW preset) |
 
 ### How It Works
 
 1. The **WildcardProcessor** node sits before the Qwen3.5 prompt enhancer
-2. At queue time, each `__wildcard__` token is replaced with a random line from the corresponding `.txt` file inside `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/`
+2. At queue time, each `__wildcard__` token is replaced with a random line from the corresponding `.yaml` wildcard inside `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/`
 3. The expanded text is passed to Qwen3.5, which converts it into the official MiniMax H3 prompt format
 4. **Different seed = different wildcard picks** — use a fixed seed if you want reproducible results
 
 ### Customizing Wildcards
 
-- **Edit existing**: open the `.txt` files under `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/` and add/remove lines (one entry per line)
-- **Add your own**: create a new `.txt` file, e.g. `pmp/prmpt/mytags.txt`, then reference it as `__pmp/prmpt/mytags__`
+- **Edit existing**: open the `.yaml` files under `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/` and add/remove list entries
+- **Add your own**: create a new `.yaml` file, e.g. `pmp/prmpt/mytags.yaml`, then reference it as `__pmp/prmpt/mytags__`
 - **Remove a wildcard**: delete the `__...__` token from the WildcardProcessor `text` field in the workflow
 - **Disable randomization**: replace the `__wildcard__` token with a fixed string
 
