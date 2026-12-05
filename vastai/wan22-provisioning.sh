@@ -6,8 +6,13 @@ COMFYUI_DIR=${WORKSPACE}/ComfyUI
 APT_PACKAGES=(
 )
 
+# Latest llama-cpp-python wheel for the pod CUDA (pinned fallback if GitHub is unreachable)
+LLAMA_CPP_CUDA="cu132"
+LLAMA_CPP_WHEEL="$(python3 -c "import json,sys,urllib.request; rels=json.load(urllib.request.urlopen('https://api.github.com/repos/JamePeng/llama-cpp-python/releases?per_page=30')); print(next((a['browser_download_url'] for r in rels for a in r['assets'] if '+'+sys.argv[1]+'-' in a['name'] and 'cp312' in a['name'] and a['name'].endswith('linux_x86_64.whl')),''))" "$LLAMA_CPP_CUDA" 2>/dev/null || true)"
+LLAMA_CPP_WHEEL="${LLAMA_CPP_WHEEL:-https://github.com/JamePeng/llama-cpp-python/releases/download/v0.4.10-cu132-linux-20261205/llama_cpp_python-0.4.10+cu132-cp312-cp312-linux_x86_64.whl}"
+
 PIP_PACKAGES=(
-    "--upgrade --force-reinstall --no-cache-dir https://github.com/JamePeng/llama-cpp-python/releases/download/v0.4.10-cu132-linux-20261205/llama_cpp_python-0.4.10+cu132-cp312-cp312-linux_x86_64.whl"
+    "--upgrade --force-reinstall --no-cache-dir $LLAMA_CPP_WHEEL"
     "sageattention"
     "tensorrt_cu13==10.15.1.29"
     "tensorrt_cu13_bindings==10.15.1.29"
