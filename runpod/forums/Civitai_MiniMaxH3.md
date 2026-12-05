@@ -27,7 +27,7 @@ Deploy the endpoint → attach a ≥160 GB network volume → paste the endpoint
 
 ---
 
-## ⬆️ 2026/12/04 UPDATE ⬆️
+## ⬆️ 2026/12/05 UPDATE ⬆️
 
 ### 🎬 Director NG — A Full Studio Inside One Node
 
@@ -41,6 +41,23 @@ The next generation of the Director ships: **`MiniMaxH3-Director-NG-R2VA-Qwen3.5
 - **ComfyUI only** — the Studio is a full GUI inside the nodes, it is not (and cannot be) a ForgeHub recipe; the app drives the T2VA/I2VA/FL2VA/R2VA endpoints instead
 - **⚠️ Bypass does NOT hide a card**: context cards travel inside the pipe — a bypassed card still counts as an active reference. Unwire or delete the node to exclude it
 - Also ships: **9 official example workflows** (text to video, characters & voice, music video, shots from pictures, storyboard, control video, inpaint, custom sampling) — auto-downloaded at pod boot in `workflows/Director NG`
+
+### 🃏 Director Enhanced 1.2.6 — Wildcards Inside the Director
+
+- **`__wildcard__` and `{a|b}` expansion is now built into the Director's own text fields** — idea, shots, soundscape, music, prepend text and prompt override resolve when the context is built, so **"Make H3 prompt" shows exactly the expanded prompts a run will sample** (the roll is seeded from the raw texts: identical plan = identical expansion, edit a field and it re-rolls)
+- No upstream `Wildcard Processor` node needed — it only resolves at execution time and cannot reach the panel; when the **ComfyUI-TagForge** pack is installed the Director reuses its loader and directories, otherwise a compatible engine scans `custom_nodes/*/wildcards` + `models/wildcards` on its own
+- `mmh3/style` **matchref1/2** rewritten to neutral *"first/second reference picture"* phrasing — one wildcard now works for both R2VA video and MMH3 Image references
+
+### 🔧 Director Enhanced 1.2.5 — accumulated fixes
+
+- **Analyze asks only for a description** — the Context card's content/usage/keep-in-video stay user controls; a plain-sentence answer fills the suggestion and small models get a much easier contract
+- **Provider dropdown keeps the picked provider** — the select rebuilt its options on every sync and snapped back to the first entry
+- **qwenvl lists the full QwenVL catalog** — "Load models" answers with the same names the Unified node shows (GGUF catalog + disk scan + HF models, each downloading on first use)
+- **Turbo flag off** in the nine example workflows (they shipped Turbo on with no LoRA set — a state that only warned)
+
+### 🧹 Slimmer pod boot
+
+- Dropped the Q6_K GGUF + mmproj pair, the separate `h3-realism-people` LoRA (baked into the TriPRISM merge) and the censored base DiT — faster first boot, smaller image
 
 ---
 
