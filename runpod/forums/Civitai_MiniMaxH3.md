@@ -1,3 +1,5 @@
+[![Join the ForgeHub Discord](https://discord.com/api/guilds/1578889783093231737/widget.png?style=banner2)](https://discord.gg/kFJ26Hvazm)
+
 # [MiniMax H3] NSFW T2VA/I2VA/FL2VA/R2VA + Director NG Workflows 🎬 Auto Prompt | Native Audio | TensorRT Upscale | RIFE Interpolation
 
 ![MiniMax H3 Qwen3VL](https://raw.githubusercontent.com/huchukato/ComfyUI-QwenVL-Mod/main/img/bannerminimax.png)
