@@ -41,7 +41,7 @@ NODES=(
     "https://github.com/ltdrdata/ComfyUI-Impact-Subpack"
     "https://github.com/kijai/ComfyUI-KJNodes"
     "https://github.com/huchukato/ComfyUI-PerfectVideoResolution"
-    "https://github.com/huchukato/ComfyUI-Gallery"
+    "https://github.com/huchukato/ComfyUI-GalleryPro"
     "https://github.com/huchukato/ComfyUI-MiniMaxH3-Director-Enhanced"
 )
 

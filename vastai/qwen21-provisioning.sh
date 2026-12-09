@@ -33,7 +33,7 @@ NODES=(
     "https://github.com/pixaroma/ComfyUI-Pixaroma"
     "https://github.com/kijai/ComfyUI-KJNodes"
     "https://github.com/huchukato/ComfyUI-PerfectVideoResolution"
-    "https://github.com/huchukato/ComfyUI-Gallery"
+    "https://github.com/huchukato/ComfyUI-GalleryPro"
     "https://github.com/yolain/ComfyUI-Easy-Use"
     "https://github.com/ltdrdata/ComfyUI-Impact-Pack"
     "https://github.com/ltdrdata/ComfyUI-Impact-Subpack"
