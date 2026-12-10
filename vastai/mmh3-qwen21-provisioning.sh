@@ -53,9 +53,8 @@ WORKFLOWS=(
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Director-NG-R2VA-Qwen3.5.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax-image/MiniMaxH3-Image-Txt2Img-Qwen3.5.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax-image/MiniMaxH3-Image-Edit-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImageEdit21-Wildcards-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImageEdit21-Turbo-Wildcards-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-T2I-Wildcards-Qwen3.5.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-Turbo-T2I-Wildcards-Qwen3.5.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-Turbo-Edit-Wildcards-Qwen3.5.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/2in1-LoRaStack-Merge.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/Pony-XL-Outpaint.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/RIFE-Upscale-TensorRT.json"
@@ -89,7 +88,6 @@ CONTROLNET_MODELS=(
 LARGE_MODELS=(
     # ── Qwen Image 2.1 (storyboard Stage1) ──
     "diffusion_models|qwen_image_2.1_turbo_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors|7300000000"
-    "diffusion_models|qwen-image-2.1-step90000-INT8-ConvRot-comfy.safetensors|https://huggingface.co/huchukato/garage/resolve/main/diffusion_models/qwen-image-2.1-step90000-INT8-ConvRot-comfy.safetensors|7000000000"
     "text_encoders|qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors|https://huggingface.co/craftingmod/Qwen3-VL-8B-Heretic-INT8/resolve/main/qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors|10900000000"
     "vae|qwen_image_2.1_vae_bf16.safetensors|https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors|670000000"
     "loras|elusarcas-qwen2-1-detailer-v1.safetensors|https://huggingface.co/huchukato/garage/resolve/main/loras/qwen/elusarcas-qwen2-1-detailer-v1.safetensors|79000000"
