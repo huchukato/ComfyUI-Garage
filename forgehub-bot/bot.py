@@ -28,6 +28,7 @@ LLM_URL = os.environ.get(
 LLM_MODEL = os.environ.get("LLM_MODEL", "openrouter/free")
 REPLY_COOLDOWN = 30
 ALERT_USER_ID = int(os.environ.get("ALERT_USER_ID", "0"))
+ADMIN_USER_IDS = {int(x) for x in os.environ.get("ADMIN_USER_IDS", "").split(",") if x.strip()} | {ALERT_USER_ID} - {0}
 WATCH_CHANNEL_IDS = {int(x) for x in os.environ.get("WATCH_CHANNEL_IDS", "").split(",") if x.strip()}
 GITHUB_CHANNEL_ID = int(os.environ.get("GITHUB_CHANNEL_ID", "0"))
 
@@ -129,6 +130,8 @@ class ForgeHubBot(discord.Client):
             except Exception as e:
                 print(f"alert DM failed: {e}")
         if message.channel.id != HELP_CHANNEL_ID:
+            return
+        if message.author.id in ADMIN_USER_IDS:
             return
         now = time.time()
         last = self.cooldowns.get(message.author.id, 0)
