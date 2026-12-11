@@ -37,6 +37,7 @@ NODES=(
     "https://github.com/yolain/ComfyUI-Easy-Use"
     "https://github.com/ltdrdata/ComfyUI-Impact-Pack"
     "https://github.com/ltdrdata/ComfyUI-Impact-Subpack"
+    "https://github.com/lbouaraba/comfyui-krea2edit"
 )
 
 WORKFLOWS=(
@@ -45,6 +46,8 @@ WORKFLOWS=(
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/RIFE-Upscale-TensorRT.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-Turbo-T2I-Wildcards-Qwen3.5.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-Turbo-Edit-Wildcards-Qwen3.5.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/krea2/Krea2-Turbo-T2I-Qwen3.5.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/krea2/Krea2-Turbo-Edit-Lora-Qwen3.5.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/pony/PimpMyPony-Wildcards-HiResFix-FaceDet.json"
 )
 
@@ -82,6 +85,12 @@ QWEN21_MODELS=(
     # ── QwenVL-Mod enhancer LLM: Defiant-Fable NEO-MAX Q6_K + mmproj ──
     "LLM/GGUF|Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf|https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/resolve/main/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf|8500000000"
     "LLM/GGUF|mmproj-BF16.gguf|https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/resolve/main/mmproj-BF16.gguf|900000000"
+    # ── Krea 2 stack: Turbo DiT + required Qwen3-VL-4B heretic TE + Qwen-Image v1 VAE + v2 edit LoRAs ──
+    "diffusion_models|krea2_turbo_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_int8_convrot.safetensors|13500000000"
+    "text_encoders|qwen3-vl-4b-heretic_int8.safetensors|https://huggingface.co/DreamFast/Qwen3-VL-4b-Heretic-ComfyUI/resolve/main/qwen3-vl-4b-heretic_int8.safetensors|4900000000"
+    "vae|qwen_image_vae.safetensors|https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors|254000000"
+    "loras|krea2_identity_edit_v2.safetensors|https://huggingface.co/conradlocke/krea2-identity-edit/resolve/main/krea2_identity_edit_v2.safetensors|1830000000"
+    "loras|krea2_general_edit_v2.safetensors|https://huggingface.co/conradlocke/krea2-identity-edit/resolve/main/krea2_general_edit_v2.safetensors|1830000000"
 )
 
 
@@ -123,7 +132,7 @@ function provisioning_start() {
     echo "🔄 Downloading PMP wildcards from Garage..."
     WILDCARD_DIR="${COMFYUI_DIR}/custom_nodes/ComfyUI-TagForge/wildcards"
     WILDCARD_BASE="https://github.com/huchukato/ComfyUI-Garage/raw/master/wildcards"
-    WILDCARD_FILES="pmp/act.yaml pmp/actff.yaml pmp/actffm.yaml pmp/actmmf.yaml pmp/actsolo.yaml pmp/blwjob.yaml pmp/blwjobclean.yaml pmp/rndm.yaml pmp/prmpt/acc.yaml pmp/prmpt/artstyle.yaml pmp/prmpt/camera.yaml pmp/prmpt/char.yaml pmp/prmpt/clths.yaml pmp/prmpt/dynmc.yaml pmp/prmpt/exprss.yaml pmp/prmpt/eyes.yaml pmp/prmpt/hair.yaml pmp/prmpt/lctns.yaml pmp/prmpt/lens.yaml pmp/prmpt/light.yaml pmp/prmpt/pose.yaml qwen21/edit.yaml"
+    WILDCARD_FILES="pmp/act.yaml pmp/actff.yaml pmp/actffm.yaml pmp/actmmf.yaml pmp/actsolo.yaml pmp/blwjob.yaml pmp/blwjobclean.yaml pmp/rndm.yaml pmp/prmpt/acc.yaml pmp/prmpt/artstyle.yaml pmp/prmpt/camera.yaml pmp/prmpt/char.yaml pmp/prmpt/clths.yaml pmp/prmpt/dynmc.yaml pmp/prmpt/exprss.yaml pmp/prmpt/eyes.yaml pmp/prmpt/hair.yaml pmp/prmpt/lctns.yaml pmp/prmpt/lens.yaml pmp/prmpt/light.yaml pmp/prmpt/pose.yaml qwen21/edit.yaml krea2/edit.yaml"
     for wf in $WILDCARD_FILES; do
         mkdir -p "$WILDCARD_DIR/$(dirname "$wf")"
         wget -q --tries=3 --timeout=30 "$WILDCARD_BASE/$wf" -O "$WILDCARD_DIR/$wf" || echo "⚠️ wildcard $wf download failed"
