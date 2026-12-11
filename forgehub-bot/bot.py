@@ -3,6 +3,7 @@ import json
 import os
 import re
 import time
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -133,24 +134,24 @@ class ForgeHubBot(discord.Client):
         last = self.cooldowns.get(message.author.id, 0)
         if now - last < REPLY_COOLDOWN:
             return
-        entry = match_faq(message.content)
         self.cooldowns[message.author.id] = now
-        if entry:
-            await message.reply(entry["answer"], mention_author=False)
-        else:
-            try:
-                if not LLM_API_KEY:
-                    raise RuntimeError("no llm")
-                async with message.channel.typing():
-                    answer, footer = await llm_answer(message.content)
+        try:
+            if not LLM_API_KEY:
+                raise RuntimeError("no llm")
+            async with message.channel.typing():
+                answer, footer = await llm_answer(message.content)
+            await message.reply(
+                answer[:1900] + f"\n-# 🤖 {footer}",
+                mention_author=False,
+                view=HumanEscalationView(self),
+            )
+        except Exception:
+            entry = match_faq(message.content)
+            if entry:
+                await message.reply(entry["answer"], mention_author=False)
+            else:
                 await message.reply(
-                    answer[:1900] + f"\n-# 🤖 {footer}",
-                    mention_author=False,
-                    view=HumanEscalationView(self),
-                )
-            except Exception:
-                await message.reply(
-                    "No canned answer for that — a human will get back to you. "
+                    "No answer for that — a human will get back to you. "
                     "If it's a bug, post in <#%d>." % BUG_CHANNEL_ID,
                     mention_author=False,
                 )
@@ -228,26 +229,67 @@ async def get_readme():
     return _readme_cache
 
 
-async def llm_answer(question):
-    readme = await get_readme()
-    faq_text = FAQ_PATH.read_text()
-    system = (
-        "You are ForgeBot, the support assistant for ForgeHub — a desktop app that "
-        "orchestrates ComfyUI workflows on Runpod Serverless endpoints. Answer "
-        "briefly and concretely using the context below. If the answer is not "
-        "there, say so honestly: bugs go to #bug-reports, feature requests to "
-        "#ideas-and-suggestions. You are fully "
-        "multilingual: always reply in the same language the user writes in, "
-        "whatever it is.\n\n## FAQ\n" + faq_text +
-        "\n\n## Knowledge\n" + (Path(__file__).parent / "knowledge.md").read_text() +
-        "\n\n## README\n" + readme[:12000]
-    )
+SEARCH_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+             "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+
+
+def _clean_html(s):
+    s = re.sub(r"<[^>]+>", "", s)
+    return (s.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+             .replace("&quot;", '"').replace("&#x27;", "'").strip())
+
+
+async def web_search(query, max_results=5):
+    try:
+        async with aiohttp.ClientSession() as s:
+            async with s.get(
+                "https://lite.duckduckgo.com/lite/", params={"q": query},
+                headers={"User-Agent": SEARCH_UA},
+                timeout=aiohttp.ClientTimeout(total=15),
+            ) as r:
+                html = await r.text()
+        rows = re.findall(
+            r"href=\"([^\"]+)\"[^>]*class=['\"]result-link['\"][^>]*>(.*?)</a>",
+            html, re.DOTALL)
+        snippets = re.findall(r"class=['\"]result-snippet['\"][^>]*>(.*?)</td>", html, re.DOTALL)
+        out = []
+        for i, (url, title) in enumerate(rows):
+            m = re.search(r"uddg=([^&]+)", url)
+            if m:
+                url = urllib.parse.unquote(m.group(1))
+            sn = _clean_html(snippets[i]) if i < len(snippets) else ""
+            out.append(f"[{i+1}] {_clean_html(title)}\n{url}\n{sn}")
+        if out:
+            return "\n\n".join(out[:max_results])
+    except Exception:
+        pass
+    try:
+        params = urllib.parse.urlencode({
+            "action": "query", "generator": "search", "gsrsearch": query,
+            "gsrlimit": str(max_results), "prop": "extracts|info", "exintro": "1",
+            "explaintext": "1", "inprop": "url", "format": "json", "formatversion": "2",
+        })
+        async with aiohttp.ClientSession() as s:
+            async with s.get(
+                f"https://en.wikipedia.org/w/api.php?{params}",
+                headers={"User-Agent": "ForgeBot/1.0 (Discord support bot)"},
+                timeout=aiohttp.ClientTimeout(total=15),
+            ) as r:
+                data = await r.json()
+        pages = (data.get("query") or {}).get("pages") or []
+        out = [f"[{i+1}] {p['title']} (wikipedia)\n{p.get('fullurl','')}\n{(p.get('extract') or '')[:400]}"
+               for i, p in enumerate(pages)]
+        if out:
+            return "\n\n".join(out)
+    except Exception:
+        pass
+    return "no results"
+
+
+async def _llm_call(messages):
     payload = {
         "model": LLM_MODEL,
-        "messages": [
-            {"role": "system", "content": system},
-            {"role": "user", "content": question},
-        ],
+        "messages": messages,
         "max_tokens": 2048,
         "temperature": 0.4,
     }
@@ -271,11 +313,56 @@ async def llm_answer(question):
                 await asyncio.sleep(2 * (attempt + 1))
     if not data:
         raise RuntimeError(f"LLM upstream failed ({last_err})")
-    answer = re.sub(r"<think>.*?</think>", "",
-                    data["choices"][0]["message"]["content"] or "",
-                    flags=re.DOTALL).strip() or "*(empty answer)*"
+    return data
+
+
+async def llm_answer(question):
+    readme = await get_readme()
+    faq_text = FAQ_PATH.read_text()
+    system = (
+        "You are ForgeBot, the support assistant for ForgeHub — a desktop app that "
+        "orchestrates ComfyUI workflows on Runpod Serverless endpoints. Answer "
+        "briefly and concretely using the context below. If the answer is not "
+        "there, say so honestly: bugs go to #bug-reports, feature requests to "
+        "#ideas-and-suggestions. You are fully "
+        "multilingual: always reply in the same language the user writes in, "
+        "whatever it is. You have web access: when the context below cannot answer "
+        "and fresh external info would help (news, releases, third-party services, "
+        "model/workflow docs), reply with exactly `SEARCH: <query>` in English — "
+        "results will be provided for your final answer. Use it only when genuinely "
+        "needed.\n\n## FAQ\n" + faq_text +
+        "\n\n## Knowledge\n" + (Path(__file__).parent / "knowledge.md").read_text() +
+        "\n\n## README\n" + readme[:12000]
+    )
+    messages = [
+        {"role": "system", "content": system},
+        {"role": "user", "content": question},
+    ]
+    data, searched = None, False
+    for round_ in range(2):
+        data = await _llm_call(messages)
+        answer = re.sub(r"<think>.*?</think>", "",
+                        data["choices"][0]["message"]["content"] or "",
+                        flags=re.DOTALL).strip()
+        m = re.match(r"SEARCH:\s*(.+)", answer, re.I)
+        if not m or round_ == 1:
+            break
+        searched = True
+        query = m.group(1).strip()
+        results = await web_search(query)
+        messages += [
+            {"role": "assistant", "content": answer},
+            {"role": "user", "content":
+             f"Search results for '{query}':\n\n{results}\n\n"
+             "Now answer the original question using these results."},
+        ]
+    if m and round_ == 1:
+        answer = re.sub(r"^SEARCH:.*", "", answer, flags=re.I).strip()
+    answer = answer or "*(empty answer)*"
     cost = (data.get("usage") or {}).get("cost")
     footer = data.get("model") or LLM_MODEL
+    if searched:
+        footer += " · web"
     if isinstance(cost, (int, float)):
         footer += f" · ${cost:.4f}"
     return answer, footer
