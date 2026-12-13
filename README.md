@@ -25,10 +25,10 @@ Workflow, provisioning e Docker image per ComfyUI su VastAI e RunPod.
 
 | Template | Link |
 |---|---|
-| WAN 2.2 - CUDA 13 (Blackwell) | [Deploy on RunPod](https://console.runpod.io/hub/template/1v8gfux2zd?ref=ioakclrv) |
-| MiniMax H3 Turbo | [Deploy on RunPod](https://console.runpod.io/hub/template/bii5d425kp?ref=ioakclrv) |
-| MiniMax H3 + Qwen 2.1 | [Deploy on RunPod](https://console.runpod.io/hub/template/janme4pbim?ref=ioakclrv) |
-| LTX 2.5 + Qwen 2.1 | [Deploy on RunPod](https://console.runpod.io/hub/template/mixtytd9um?ref=ioakclrv) |
+| WAN2.2 Uncensored - CU13 | [Deploy on RunPod](https://console.runpod.io/hub/template/1v8gfux2zd?ref=ioakclrv) |
+| MiniMax H3 Uncensored - CU13 | [Deploy on RunPod](https://console.runpod.io/hub/template/bii5d425kp?ref=ioakclrv) |
+| MiniMax H3 - Qwen Image 2.1 | [Deploy on RunPod](https://console.runpod.io/hub/template/janme4pbim?ref=ioakclrv) |
+| LTX 2.5 - Qwen Image 2.1 | [Deploy on RunPod](https://console.runpod.io/hub/template/mixtytd9um?ref=ioakclrv) |
 
 ---
 
