@@ -18,7 +18,6 @@ Workflow, provisioning e Docker image per ComfyUI su VastAI e RunPod.
 | Pixal3D / Trellis 2 | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20Pixal3D%20%2F%20Trellis%202) |
 | MiniMax H3 Turbo Uncensored - Qwen3.5 | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20MiniMax%20H3%20Turbo%20Uncensored%20-%20Qwen3.5%20AutoPrompt) |
 | LTX 2.5 Uncensored - Qwen3.5 | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20LTX%202.5%20Uncensored%20-%20Qwen3.5%20AutoPrompt) |
-| LTX 2.3 Uncensored - Qwen3.5 | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20LTX%202.3%20Uncensored%20-%20Qwen3.5%20AutoPrompt) |
 
 ### RunPod
 
@@ -29,7 +28,6 @@ Workflow, provisioning e Docker image per ComfyUI su VastAI e RunPod.
 | MiniMax H3 Turbo | [Deploy on RunPod](https://console.runpod.io/hub/template/bii5d425kp?ref=ioakclrv) |
 | MiniMax H3 + Qwen 2.1 | [Deploy on RunPod](https://console.runpod.io/hub/template/janme4pbim?ref=ioakclrv) |
 | LTX 2.5 | [Deploy on RunPod](https://console.runpod.io/hub/template/mixtytd9um?ref=ioakclrv) |
-| LTX 2.3 | [Deploy on RunPod](https://console.runpod.io/hub/template/06xkj4x3dt?ref=ioakclrv) |
 | UmeAiRT Toolkit - Pony/SDXL | [Deploy on RunPod](https://console.runpod.io/hub/template/c6sucxx0tu?ref=ioakclrv) |
 
 ---
@@ -40,22 +38,20 @@ Workflow, provisioning e Docker image per ComfyUI su VastAI e RunPod.
 ComfyUI-Garage/
 ├── vastai/                 Provisioning script per Vast.ai
 │   ├── wan22-provisioning.sh
-│   ├── pixal3d-provisioning.sh
-│   ├── ltx23-provisioning.sh
 │   ├── ltx25-provisioning.sh
-│   └── mmh3-provisioning.sh
+│   ├── ltx25-qwen21-provisioning.sh
+│   ├── mmh3-provisioning.sh
+│   ├── mmh3-qwen21-provisioning.sh
+│   └── qwen21-provisioning.sh
 ├── workflows/              Workflow JSON pronti da caricare in ComfyUI
-│   ├── wan22/              WAN 2.2 (8 WF)
-│   ├── pixal3d/            Pixal3D / Trellis 2 (1 WF)
-│   ├── minimax/            MiniMax H3 Turbo (5 WF)
-│   ├── ltx/
-│   │   ├── 23/             LTX 2.3 (2 WF)
-│   │   └── 25/             LTX 2.5 (2 WF)
-│   ├── pony/               PimpMyPony (3 WF)
-│   ├── umeairt/            UmeAiRT Toolkit SDXL (9 WF)
-│   ├── t2i/                Text-to-Image (2 WF)
-│   ├── qwen21/             Qwen Image Edit 2.1 (1 WF)
-│   └── utils/              Utility (3 WF)
+│   ├── wan22/              WAN 2.2
+│   ├── ltx/                LTX 2.5
+│   ├── minimax/            MiniMax H3 Turbo
+│   ├── minimax-image/      MiniMax H3 Image
+│   ├── krea2/              Krea 2 Turbo
+│   ├── pony/               PimpMyPony
+│   ├── qwen21/             Qwen Image 2.1
+│   └── utils/              Utility
 └── img/                    Banner per README
 ```
 
@@ -63,10 +59,11 @@ ComfyUI-Garage/
 
 ```
 https://github.com/huchukato/ComfyUI-Garage/raw/master/vastai/wan22-provisioning.sh
-https://github.com/huchukato/ComfyUI-Garage/raw/master/vastai/pixal3d-provisioning.sh
-https://github.com/huchukato/ComfyUI-Garage/raw/master/vastai/ltx23-provisioning.sh
 https://github.com/huchukato/ComfyUI-Garage/raw/master/vastai/ltx25-provisioning.sh
+https://github.com/huchukato/ComfyUI-Garage/raw/master/vastai/ltx25-qwen21-provisioning.sh
 https://github.com/huchukato/ComfyUI-Garage/raw/master/vastai/mmh3-provisioning.sh
+https://github.com/huchukato/ComfyUI-Garage/raw/master/vastai/mmh3-qwen21-provisioning.sh
+https://github.com/huchukato/ComfyUI-Garage/raw/master/vastai/qwen21-provisioning.sh
 ```
 
 ## Workflow disponibili
