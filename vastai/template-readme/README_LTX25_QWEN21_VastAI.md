@@ -1,4 +1,4 @@
-![ComfyUI-QwenVL-Mod LTX 2.5 + Qwen 2.1](https://raw.githubusercontent.com/huchukato/ComfyUI-Garage/master/img/b-ltx25-qwen21-cu132-v.jpeg)
+![ComfyUI-QwenVL-Mod LTX 2.5 + Qwen 2.1](https://raw.githubusercontent.com/huchukato/ComfyUI-Garage/master/img/vastai-ltx25-qwen21.jpg)
 
 # Vast.ai - ComfyUI - LTX 2.5 Uncensored + Qwen 2.1 Image Edit - Qwen3.5
 

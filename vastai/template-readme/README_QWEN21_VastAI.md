@@ -1,4 +1,4 @@
-![ComfyUI-QwenVL-Mod Qwen Image Edit 2.1](https://raw.githubusercontent.com/huchukato/ComfyUI-Garage/master/img/b-qwen21edit-v.jpeg)
+![ComfyUI-QwenVL-Mod Qwen Image Edit 2.1](https://raw.githubusercontent.com/huchukato/ComfyUI-Garage/master/img/vastai-qwen21.jpg)
 
 # Vast.ai - ComfyUI - Qwen Image 2.1 + Krea 2 - Uncensored - Qwen3.5
 
