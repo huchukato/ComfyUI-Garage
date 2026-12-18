@@ -16,7 +16,7 @@ Workflow, provisioning e Docker image per ComfyUI su VastAI e RunPod.
 |---|---|
 | WAN 2.2 Uncensored - Qwen3.5 AutoPrompt | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20Wan%202.2%20Uncensored%20-%20Qwen3.5%20AutoPrompt) |
 | MiniMax H3 Turbo Uncensored - Qwen3.5 | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&template_id=f6b12e98d43e051e503f6c3910f6bf02) |
-| MiniMax H3 + Qwen Image 2.1 - Qwen3.5 Autoprompt | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20MiniMax%20H3%20%2B%20Qwen%20Image%202.1%20-%20Qwen3.5%20Autoprompt) |
+| MiniMax H3 + Qwen Image 2.1 - Qwen3.5 Autoprompt | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20MiniMax%20H3%20%2B%20Qwen%20Image%202.1%20-%20Qwen%203.5%20Autoprompt) |
 | LTX 2.5 Uncensored - Qwen3.5 AutoPrompt | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20LTX%202.5%20Uncensored%20-%20Qwen3.5%20AutoPrompt) |
 | LTX 2.5 + Qwen 2.1 Image Edit - Qwen3.5 AutoPrompt | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20LTX%202.5%20-%20Qwen%202.1%20Image%20Edit%20-%20Qwen3.5%20AutoPrompt) |
 | Qwen Image Edit 2.1 - Qwen3.5 AutoPrompt | [Deploy on Vast.ai](https://cloud.vast.ai/?ref_id=188688&creator_id=188688&name=OneClick%20-%20ComfyUI%20-%20Qwen%20Image%20Edit%202.1%20-%20Qwen3.5%20AutoPrompt) |
@@ -25,10 +25,10 @@ Workflow, provisioning e Docker image per ComfyUI su VastAI e RunPod.
 
 | Template | Link |
 |---|---|
-| WAN2.2 Uncensored - CU13 | [Deploy on RunPod](https://console.runpod.io/hub/template/1v8gfux2zd?ref=ioakclrv) |
-| MiniMax H3 Uncensored - CU13 | [Deploy on RunPod](https://console.runpod.io/hub/template/bii5d425kp?ref=ioakclrv) |
-| MiniMax H3 - Qwen Image 2.1 | [Deploy on RunPod](https://console.runpod.io/hub/template/janme4pbim?ref=ioakclrv) |
-| LTX 2.5 - Qwen Image 2.1 | [Deploy on RunPod](https://console.runpod.io/hub/template/mixtytd9um?ref=ioakclrv) |
+| WAN2.2 Uncensored - CU13 | [Deploy on RunPod](https://get.runpod.io/huchukato-tpl-wan22?sid1=github) |
+| MiniMax H3 Uncensored - CU13 | [Deploy on RunPod](https://get.runpod.io/huchukato-tpl-mmh3?sid1=github) |
+| MiniMax H3 - Qwen Image 2.1 | [Deploy on RunPod](https://get.runpod.io/huchukato-tpl-mmh3qwen?sid1=github) |
+| LTX 2.5 - Qwen Image 2.1 | [Deploy on RunPod](https://get.runpod.io/huchukato-tpl-ltx25?sid1=github) |
 
 ---
 
