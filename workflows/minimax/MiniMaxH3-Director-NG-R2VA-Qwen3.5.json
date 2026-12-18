@@ -8,16 +8,21 @@
       "id": 6,
       "type": "NGContextConnector",
       "pos": [
-        1247.6266462700416,
-        10.585133763597273
+        1231.0861977814714,
+        29.623977699199514
       ],
       "size": [
         660,
-        393
+        433
       ],
       "flags": {},
       "order": 10,
       "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGContextConnector"
+      },
       "inputs": [
         {
           "name": "clip",
@@ -53,10 +58,20 @@
           "link": 20
         },
         {
+          "name": "context_text",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
           "label": "context text 1",
           "name": "context_text.text_0",
           "shape": 7,
           "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "name": "context_image",
+          "type": "COMFY_AUTOGROW_V3",
           "link": null
         },
         {
@@ -74,10 +89,20 @@
           "link": null
         },
         {
+          "name": "context_video",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
           "label": "context video 1",
           "name": "context_video.video_0",
           "shape": 7,
           "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "name": "context_audio",
+          "type": "COMFY_AUTOGROW_V3",
           "link": null
         },
         {
@@ -109,11 +134,6 @@
           ]
         }
       ],
-      "properties": {
-        "cnr_id": "minimaxh3-director",
-        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
-        "Node name for S&R": "NGContextConnector"
-      },
       "widgets_values": [
         ""
       ],
@@ -137,6 +157,20 @@
       "flags": {},
       "order": 9,
       "mode": 0,
+      "properties": {
+        "ng_preview_settings": {
+          "volume": 1,
+          "fade_in": 0,
+          "fade_out": 0
+        },
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGContextImage",
+        "ng_analysis": {
+          "fingerprint": "[\"Qwen21_2026-12-12_001_.jpg\",\"A stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions.\",\"[\\\"character\\\"]\"]",
+          "model": "HF: Qwen3.5-9B-Defiant-Fable-Heretic"
+        }
+      },
       "inputs": [
         {
           "name": "ai_provider",
@@ -154,24 +188,10 @@
           ]
         }
       ],
-      "properties": {
-        "ng_preview_settings": {
-          "volume": 1,
-          "fade_in": 0,
-          "fade_out": 0
-        },
-        "cnr_id": "minimaxh3-director",
-        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
-        "Node name for S&R": "NGContextImage",
-        "ng_analysis": {
-          "fingerprint": "[\"Qwen21_2026-10-24_008%.jpg\",\"A slender anime-style woman with long black hair, large expressive eyes, and a fair complexion, wearing a tight pale pink bodysuit that clings to her curves; the right panel shows a close-up of her face and upper torso with hands gently holding her chest.\",\"[\\\"character\\\"]\"]",
-          "model": "HF: Qwen3.5-9B-Defiant-Fable-Heretic"
-        }
-      },
       "widgets_values": [
-        "Qwen21_2026-10-24_008%.jpg",
-        "Ania",
-        "A slender anime-style woman with long black hair, large expressive eyes, and a fair complexion, wearing a tight pale pink bodysuit that clings to her curves; the right panel shows a close-up of her face and upper torso with hands gently holding her chest.",
+        "Qwen21_2026-12-12_001_.jpg",
+        "Catwoman",
+        "A stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions.",
         "character",
         "reference",
         "high",
@@ -185,9 +205,9 @@
         ""
       ],
       "widgets_values_named": {
-        "image": "Qwen21_2026-10-24_008%.jpg",
-        "name": "Ania",
-        "description": "A slender anime-style woman with long black hair, large expressive eyes, and a fair complexion, wearing a tight pale pink bodysuit that clings to her curves; the right panel shows a close-up of her face and upper torso with hands gently holding her chest.",
+        "image": "Qwen21_2026-12-12_001_.jpg",
+        "name": "Catwoman",
+        "description": "A stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions.",
         "content": "character",
         "usage": "reference",
         "preserve": "high",
@@ -207,16 +227,42 @@
       "id": 9,
       "type": "NGH3Director",
       "pos": [
-        1932.2324701336777,
-        5.315247399960856
+        1915.6920216451074,
+        24.354091335563098
       ],
       "size": [
         1400,
-        2267
+        2166
       ],
       "flags": {},
       "order": 11,
       "mode": 0,
+      "properties": {
+        "ng_context_names": {
+          "ctx_luna": "Catwoman"
+        },
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGH3Director",
+        "models": [
+          {
+            "name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+            "directory": "loras"
+          },
+          {
+            "name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+            "directory": "loras"
+          }
+        ],
+        "ng_quick": {
+          "direction": "auto",
+          "speech": "none",
+          "language": "English",
+          "preset": "MiniMax › NSFW R2VA"
+        }
+      },
       "inputs": [
         {
           "name": "context",
@@ -245,35 +291,9 @@
           "links": null
         }
       ],
-      "properties": {
-        "cnr_id": "minimaxh3-director",
-        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
-        "ng_context_names": {
-          "ctx_luna": "Ania"
-        },
-        "Node name for S&R": "NGH3Director",
-        "models": [
-          {
-            "name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
-            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
-            "directory": "loras"
-          },
-          {
-            "name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
-            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
-            "directory": "loras"
-          }
-        ],
-        "ng_quick": {
-          "direction": "auto",
-          "speech": "none",
-          "language": "English",
-          "preset": "MiniMax › NSFW R2VA"
-        }
-      },
       "widgets_values": [
-        "@Ania plays with her breasts for the camera, fingers teasing her nipples erect, {gentle squeezing|slow circular caresses}.",
-        "{\"format\":\"h3-director-shots\",\"schema_version\":1,\"shots\":[{\"id\":\"1286493e-06d9-4129-ab5d-2c1e2e7fe22c\",\"start\":0,\"end\":8,\"text\":\"0–4s: A medium shot of @Ania standing still, her expression calm and inviting. The camera holds a static shot. 4–8s: A medium shot of @Ania slowly raising her hands to her chest, her fingers teasing her nipples. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"a95a65fe-f12d-4d1f-9472-758082eedcd5\",\"start\":8,\"end\":15,\"text\":\"0–2.3s: A close-up of @Ania's hands performing slow circular caresses on her breasts. The camera slowly zooms in with small amplitude at a slow speed. 2.3–4.7s: A close-up of @Ania's hands gently squeezing and teasing her nipples. The camera holds a static shot. 4.7–7s: A close-up of @Ania's hands continuing their slow circular caresses. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"c5655811-94f8-4593-8c87-c10fe8f7e461\",\"start\":15,\"end\":20,\"text\":\"A medium shot of @Ania looking directly at the camera with a soft, inviting expression as she continues to play with her breasts. The camera slowly pulls out with small amplitude at a slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null}],\"audio\":[],\"audio_lanes\":[],\"look\":\"2D anime style, soft pastel lighting with a dreamy, intimate atmosphere.\",\"part_prompts\":[{\"index\":0,\"key\":\"2b07b245b457\",\"text\":\"subject_definitions:\\n<Subject 1> is a slender anime-style woman with long black hair, large expressive eyes, and a fair complexion, wearing a tight pale pink bodysuit that clings to her curves; the right panel shows a close-up of her face and upper torso with hands gently holding her chest, shown in <Picture 1>.\\n\\nsummary: [reference generation] A dreamy, pastel-lit anime scene where a slender woman in a pale pink bodysuit gently caresses her chest, her expression shifting from calm to softly inviting. <Picture 1> defines her appearance and pose; <Subject 1> is the animated version in motion.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 2D anime style, soft pastel lighting with a dreamy, intimate atmosphere. [Shot 1] 0–4s: A medium shot of <Subject 1> standing still, her expression calm and inviting. The camera holds a static shot. 4–8s: A medium shot of <Subject 1> slowly raising her hands to her chest, her fingers teasing her nipples. The camera holds a static shot. [Shot 2] At 00:08.000, the camera cuts to a new shot. 8–10.3s: A close-up of <Subject 1>'s hands performing slow circular caresses on her breasts. The camera slowly zooms in with small amplitude at a slow speed.\\n\\noverall_soundscape: Soft, ambient room tone with the gentle rustle of fabric and subtle, rhythmic breathing.\\n\\nnon_diegetic_music: A delicate, ethereal piano melody with a slow tempo.\",\"by\":\"ai\"},{\"index\":1,\"key\":\"7ca255e0d032\",\"text\":\"subject_definitions:\\n<Subject 1> is a slender anime-style woman with long black hair, large expressive eyes, and a fair complexion, wearing a tight pale pink bodysuit that clings to her curves; the right panel shows a close-up of her face and upper torso with hands gently holding her chest, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment continues the intimate close-up of @Ania’s self-touch, shifting from nipple-focused teasing to broader chest caresses, then cutting to a direct-to-camera medium shot that invites the viewer into her soft, inviting gaze. <Picture 1> defines her appearance and pose; <Subject 1> carries that identity through the new framing.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: The video maintains a 2D anime aesthetic with soft pastel lighting and a dreamy, intimate atmosphere. [Shot 1] 0–2.5s: A tight close-up frames <Subject 1>’s hands as they gently squeeze and tease her nipples, fingers moving with deliberate slowness. Her eyes remain half-lidded, focused inward, lips slightly parted. The camera holds a static shot, allowing the subtle rise and fall of her chest to anchor the frame. 2.5–5.8s: Her hands transition into slow, circular caresses across her cleavage, palms pressing lightly before lifting again. A faint, rhythmic breath syncs with the motion. The camera remains fixed, emphasizing the texture of the bodysuit against skin and the gentle sway of her upper body. [Shot 2] At 00:05.792, the camera cuts to a medium shot where <Subject 1> lifts her gaze directly into the lens. Her expression softens into a warm, inviting smile, eyes brightening slightly as she continues to stroke her breasts with one hand while the other rests lightly on her hip. The camera slowly pulls out with small amplitude at a slow speed, revealing more of the pale pink bodysuit’s neckline and the curve of her collarbone. Light catches the fine strands of her black hair, which falls over one shoulder, framing her face naturally.\\n\\noverall_soundscape: Soft, ambient room tone with the gentle rustle of fabric and subtle, rhythmic breathing that deepens slightly during caresses.\\n\\nnon_diegetic_music: A delicate, ethereal piano melody with a slow tempo, playing softly in the background.\",\"by\":\"ai\"}]}",
+        "@Catwoman __pmp/rndm/lctns-nsfw__, __mmh3/nsfw/act/breastplay__",
+        "{\"format\":\"h3-director-shots\",\"schema_version\":1,\"shots\":[{\"id\":\"13e29970-4e43-480f-9c0d-36d8183a0743\",\"start\":0,\"end\":7,\"text\":\"A medium shot of @Catwoman standing on a sunlit beach, her black catsuit gleaming under the golden hour glow. She faces the camera, her expression playful and alluring, hands resting lightly on her chest. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"a86edfda-b9fc-4e7a-95ad-9a5e93a10205\",\"start\":7,\"end\":13,\"text\":\"0–1.8s: A close-up of @Catwoman as she begins to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed. 1.8–6s: A close-up of @Catwoman as she continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"62ef0ab5-93dd-48d3-8d56-fb3d25e0995d\",\"start\":13,\"end\":20,\"text\":\"A medium shot of @Catwoman as she gently squeezes her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed. A medium shot of @Catwoman as she continues to gently squeeze her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null}],\"audio\":[],\"audio_lanes\":[],\"look\":\"3D CG, seaside at golden hour with warm amber light and soft sea mist.\",\"part_prompts\":[{\"index\":0,\"key\":\"cc5f503c0758\",\"text\":\"subject_definitions:\\n<Subject 1> is a stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment presents a stylized 3D CG character in a black catsuit under golden-hour seaside lighting, shifting from a medium full-body pose to an intimate close-up where she playfully interacts with her chest while maintaining direct eye contact. <Picture 1> informs the costume and silhouette details, while <Subject 1> embodies the character’s movement and expression.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, seaside at golden hour with warm amber light and soft sea mist. [Shot 1] A medium shot of <Subject 1> stands on a sunlit beach, her black catsuit gleaming under the golden hour glow. She faces the camera, her expression playful and alluring, hands resting lightly on her chest. The camera holds a static shot. [Shot 2] At 00:07.000, the camera cuts to a new shot. 7–8.8s: A close-up of <Subject 1> as she begins to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed. 8.8–13s: A close-up of <Subject 1> as she continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed.\\n\\noverall_soundscape: Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.\\n\\nnon_diegetic_music: A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.\",\"by\":\"ai\"},{\"index\":1,\"key\":\"e92e9bf6a428\",\"text\":\"subject_definitions:\\n<Subject 1> is a stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment continues the intimate close-up of <Subject 1> in her black catsuit, focusing on her tactile interaction with her chest and her direct, engaging gaze into the lens. <Picture 1> provides the specific costume details and facial expressions that define her character.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, intimate close-up with soft, directional lighting highlighting the texture of the catsuit and skin. [Shot 1] 0–3.8s: The camera holds a static shot on a close-up of <Subject 1>, who continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera holds a static shot, keeping the framing of the preceding video. [Shot 2] At 00:03.792, the camera cuts to a medium shot of <Subject 1> as she gently squeezes her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed. A medium shot of <Subject 1> as she continues to gently squeeze her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed.\\n\\noverall_soundscape: Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.\\n\\nnon_diegetic_music: A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.\",\"by\":\"ai\"}]}",
         20,
         0,
         768,
@@ -281,14 +301,14 @@
         "ref2va",
         "video_audio",
         "22",
-        "Soft, ambient room tone with the gentle rustle of fabric and subtle, rhythmic breathing.",
-        "A delicate, ethereal piano melody with a slow tempo.",
+        "Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.",
+        "A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.",
         "None",
         82145618,
         "fixed",
         8,
         "euler",
-        "beta",
+        "beta57",
         12,
         3,
         false,
@@ -308,8 +328,8 @@
         ""
       ],
       "widgets_values_named": {
-        "idea": "@Ania plays with her breasts for the camera, fingers teasing her nipples erect, {gentle squeezing|slow circular caresses}.",
-        "shots": "{\"format\":\"h3-director-shots\",\"schema_version\":1,\"shots\":[{\"id\":\"1286493e-06d9-4129-ab5d-2c1e2e7fe22c\",\"start\":0,\"end\":8,\"text\":\"0–4s: A medium shot of @Ania standing still, her expression calm and inviting. The camera holds a static shot. 4–8s: A medium shot of @Ania slowly raising her hands to her chest, her fingers teasing her nipples. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"a95a65fe-f12d-4d1f-9472-758082eedcd5\",\"start\":8,\"end\":15,\"text\":\"0–2.3s: A close-up of @Ania's hands performing slow circular caresses on her breasts. The camera slowly zooms in with small amplitude at a slow speed. 2.3–4.7s: A close-up of @Ania's hands gently squeezing and teasing her nipples. The camera holds a static shot. 4.7–7s: A close-up of @Ania's hands continuing their slow circular caresses. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"c5655811-94f8-4593-8c87-c10fe8f7e461\",\"start\":15,\"end\":20,\"text\":\"A medium shot of @Ania looking directly at the camera with a soft, inviting expression as she continues to play with her breasts. The camera slowly pulls out with small amplitude at a slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null}],\"audio\":[],\"audio_lanes\":[],\"look\":\"2D anime style, soft pastel lighting with a dreamy, intimate atmosphere.\",\"part_prompts\":[{\"index\":0,\"key\":\"2b07b245b457\",\"text\":\"subject_definitions:\\n<Subject 1> is a slender anime-style woman with long black hair, large expressive eyes, and a fair complexion, wearing a tight pale pink bodysuit that clings to her curves; the right panel shows a close-up of her face and upper torso with hands gently holding her chest, shown in <Picture 1>.\\n\\nsummary: [reference generation] A dreamy, pastel-lit anime scene where a slender woman in a pale pink bodysuit gently caresses her chest, her expression shifting from calm to softly inviting. <Picture 1> defines her appearance and pose; <Subject 1> is the animated version in motion.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 2D anime style, soft pastel lighting with a dreamy, intimate atmosphere. [Shot 1] 0–4s: A medium shot of <Subject 1> standing still, her expression calm and inviting. The camera holds a static shot. 4–8s: A medium shot of <Subject 1> slowly raising her hands to her chest, her fingers teasing her nipples. The camera holds a static shot. [Shot 2] At 00:08.000, the camera cuts to a new shot. 8–10.3s: A close-up of <Subject 1>'s hands performing slow circular caresses on her breasts. The camera slowly zooms in with small amplitude at a slow speed.\\n\\noverall_soundscape: Soft, ambient room tone with the gentle rustle of fabric and subtle, rhythmic breathing.\\n\\nnon_diegetic_music: A delicate, ethereal piano melody with a slow tempo.\",\"by\":\"ai\"},{\"index\":1,\"key\":\"7ca255e0d032\",\"text\":\"subject_definitions:\\n<Subject 1> is a slender anime-style woman with long black hair, large expressive eyes, and a fair complexion, wearing a tight pale pink bodysuit that clings to her curves; the right panel shows a close-up of her face and upper torso with hands gently holding her chest, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment continues the intimate close-up of @Ania’s self-touch, shifting from nipple-focused teasing to broader chest caresses, then cutting to a direct-to-camera medium shot that invites the viewer into her soft, inviting gaze. <Picture 1> defines her appearance and pose; <Subject 1> carries that identity through the new framing.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: The video maintains a 2D anime aesthetic with soft pastel lighting and a dreamy, intimate atmosphere. [Shot 1] 0–2.5s: A tight close-up frames <Subject 1>’s hands as they gently squeeze and tease her nipples, fingers moving with deliberate slowness. Her eyes remain half-lidded, focused inward, lips slightly parted. The camera holds a static shot, allowing the subtle rise and fall of her chest to anchor the frame. 2.5–5.8s: Her hands transition into slow, circular caresses across her cleavage, palms pressing lightly before lifting again. A faint, rhythmic breath syncs with the motion. The camera remains fixed, emphasizing the texture of the bodysuit against skin and the gentle sway of her upper body. [Shot 2] At 00:05.792, the camera cuts to a medium shot where <Subject 1> lifts her gaze directly into the lens. Her expression softens into a warm, inviting smile, eyes brightening slightly as she continues to stroke her breasts with one hand while the other rests lightly on her hip. The camera slowly pulls out with small amplitude at a slow speed, revealing more of the pale pink bodysuit’s neckline and the curve of her collarbone. Light catches the fine strands of her black hair, which falls over one shoulder, framing her face naturally.\\n\\noverall_soundscape: Soft, ambient room tone with the gentle rustle of fabric and subtle, rhythmic breathing that deepens slightly during caresses.\\n\\nnon_diegetic_music: A delicate, ethereal piano melody with a slow tempo, playing softly in the background.\",\"by\":\"ai\"}]}",
+        "idea": "@Catwoman __pmp/rndm/lctns-nsfw__, __mmh3/nsfw/act/breastplay__",
+        "shots": "{\"format\":\"h3-director-shots\",\"schema_version\":1,\"shots\":[{\"id\":\"13e29970-4e43-480f-9c0d-36d8183a0743\",\"start\":0,\"end\":7,\"text\":\"A medium shot of @Catwoman standing on a sunlit beach, her black catsuit gleaming under the golden hour glow. She faces the camera, her expression playful and alluring, hands resting lightly on her chest. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"a86edfda-b9fc-4e7a-95ad-9a5e93a10205\",\"start\":7,\"end\":13,\"text\":\"0–1.8s: A close-up of @Catwoman as she begins to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed. 1.8–6s: A close-up of @Catwoman as she continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"62ef0ab5-93dd-48d3-8d56-fb3d25e0995d\",\"start\":13,\"end\":20,\"text\":\"A medium shot of @Catwoman as she gently squeezes her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed. A medium shot of @Catwoman as she continues to gently squeeze her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null}],\"audio\":[],\"audio_lanes\":[],\"look\":\"3D CG, seaside at golden hour with warm amber light and soft sea mist.\",\"part_prompts\":[{\"index\":0,\"key\":\"cc5f503c0758\",\"text\":\"subject_definitions:\\n<Subject 1> is a stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment presents a stylized 3D CG character in a black catsuit under golden-hour seaside lighting, shifting from a medium full-body pose to an intimate close-up where she playfully interacts with her chest while maintaining direct eye contact. <Picture 1> informs the costume and silhouette details, while <Subject 1> embodies the character’s movement and expression.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, seaside at golden hour with warm amber light and soft sea mist. [Shot 1] A medium shot of <Subject 1> stands on a sunlit beach, her black catsuit gleaming under the golden hour glow. She faces the camera, her expression playful and alluring, hands resting lightly on her chest. The camera holds a static shot. [Shot 2] At 00:07.000, the camera cuts to a new shot. 7–8.8s: A close-up of <Subject 1> as she begins to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed. 8.8–13s: A close-up of <Subject 1> as she continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed.\\n\\noverall_soundscape: Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.\\n\\nnon_diegetic_music: A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.\",\"by\":\"ai\"},{\"index\":1,\"key\":\"e92e9bf6a428\",\"text\":\"subject_definitions:\\n<Subject 1> is a stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment continues the intimate close-up of <Subject 1> in her black catsuit, focusing on her tactile interaction with her chest and her direct, engaging gaze into the lens. <Picture 1> provides the specific costume details and facial expressions that define her character.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, intimate close-up with soft, directional lighting highlighting the texture of the catsuit and skin. [Shot 1] 0–3.8s: The camera holds a static shot on a close-up of <Subject 1>, who continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera holds a static shot, keeping the framing of the preceding video. [Shot 2] At 00:03.792, the camera cuts to a medium shot of <Subject 1> as she gently squeezes her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed. A medium shot of <Subject 1> as she continues to gently squeeze her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed.\\n\\noverall_soundscape: Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.\\n\\nnon_diegetic_music: A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.\",\"by\":\"ai\"}]}",
         "project_seconds": 20,
         "chunk_seconds": 0,
         "width": 768,
@@ -317,14 +337,14 @@
         "mode": "ref2va",
         "continuity": "video_audio",
         "pin_frames": "22",
-        "soundscape": "Soft, ambient room tone with the gentle rustle of fabric and subtle, rhythmic breathing.",
-        "music": "A delicate, ethereal piano melody with a slow tempo.",
+        "soundscape": "Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.",
+        "music": "A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.",
         "style": "None",
         "seed": 82145618,
         "control_after_generate": "fixed",
         "steps": 8,
         "sampler_name": "euler",
-        "scheduler": "beta",
+        "scheduler": "beta57",
         "shift_video": 12,
         "shift_audio": 3,
         "turbo": false,
@@ -360,6 +380,11 @@
       "flags": {},
       "order": 12,
       "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGProjectRender"
+      },
       "inputs": [
         {
           "name": "sequence",
@@ -395,11 +420,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "cnr_id": "minimaxh3-director",
-        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
-        "Node name for S&R": "NGProjectRender"
-      },
       "widgets_values": [
         ""
       ],
@@ -423,13 +443,13 @@
       "flags": {},
       "order": 0,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
         "cnr_id": "minimaxh3-director",
         "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
         "Node name for S&R": "NGGuide"
       },
+      "inputs": [],
+      "outputs": [],
       "widgets_values": [
         "wf9-advanced",
         ""
@@ -443,16 +463,21 @@
       "id": 19,
       "type": "NGAIProvider",
       "pos": [
-        1247.6266462700416,
-        470.5851337635981
+        1231.0861977814714,
+        489.62397769920034
       ],
       "size": [
         660,
-        672
+        690
       ],
       "flags": {},
       "order": 8,
       "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGAIProvider"
+      },
       "inputs": [
         {
           "name": "clip",
@@ -471,11 +496,6 @@
           ]
         }
       ],
-      "properties": {
-        "cnr_id": "minimaxh3-director",
-        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
-        "Node name for S&R": "NGAIProvider"
-      },
       "widgets_values": [
         "local",
         "qwenvl",
@@ -541,14 +561,14 @@
       },
       "order": 1,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
         "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
+      "inputs": [],
+      "outputs": [],
       "widgets_values": [
         "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#ec4899\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
@@ -574,14 +594,14 @@
       },
       "order": 2,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
         "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
+      "inputs": [],
+      "outputs": [],
       "widgets_values": [
         "{\"text\":\"DIRECTOR\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#f472b6\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
@@ -607,14 +627,14 @@
       },
       "order": 3,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
         "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
+      "inputs": [],
+      "outputs": [],
       "widgets_values": [
         "{\"text\":\"Next Generation\",\"fontSize\":35,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
@@ -633,15 +653,13 @@
       ],
       "size": [
         376.00975871618766,
-        176.919038328746
+        177
       ],
       "flags": {
         "no_title": true
       },
       "order": 4,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "c8740b64fd09d93b89273b489791ac6ca42512f2",
@@ -676,6 +694,8 @@
           "showTitle": true
         }
       },
+      "inputs": [],
+      "outputs": [],
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
     },
@@ -695,8 +715,6 @@
       },
       "order": 5,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "c8740b64fd09d93b89273b489791ac6ca42512f2",
@@ -704,6 +722,8 @@
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "runTimerLastMs": 12233
       },
+      "inputs": [],
+      "outputs": [],
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
     },
@@ -721,6 +741,11 @@
       "flags": {},
       "order": 6,
       "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.1",
+        "previewExposures": []
+      },
       "inputs": [
         {
           "label": "FL2VA",
@@ -817,11 +842,6 @@
           ]
         }
       ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.47.1",
-        "previewExposures": []
-      },
       "widgets_values": [
         "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
         "PRISM_DMAD_PDMD_int8.safetensors",
@@ -855,6 +875,11 @@
       "flags": {},
       "order": 13,
       "mode": 4,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.34.1",
+        "previewExposures": []
+      },
       "inputs": [
         {
           "name": "frames",
@@ -871,11 +896,6 @@
           ]
         }
       ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.34.1",
-        "previewExposures": []
-      },
       "widgets_values": [
         "rife425_ensemble_False_scale_1_sim",
         "large",
@@ -911,6 +931,12 @@
       "flags": {},
       "order": 15,
       "mode": 4,
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "4d907bee61e92c2e65af3bd6383a4e4d356126d1",
+        "Node name for S&R": "VHS_VideoCombine",
+        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite"
+      },
       "inputs": [
         {
           "name": "images",
@@ -944,12 +970,6 @@
         }
       ],
       "title": "48 FPS",
-      "properties": {
-        "cnr_id": "comfyui-videohelpersuite",
-        "ver": "4d907bee61e92c2e65af3bd6383a4e4d356126d1",
-        "Node name for S&R": "VHS_VideoCombine",
-        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite"
-      },
       "widgets_values": {
         "frame_rate": 48,
         "loop_count": 0,
@@ -1033,9 +1053,6 @@
       "flags": {},
       "order": 7,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
-      "title": "OPTIONS",
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
@@ -1065,6 +1082,9 @@
         },
         "pixAccent": "#059669"
       },
+      "inputs": [],
+      "outputs": [],
+      "title": "OPTIONS",
       "widgets_values": [
         {
           "version": 1,
@@ -1130,27 +1150,6 @@
       "flags": {},
       "order": 14,
       "mode": 0,
-      "inputs": [
-        {
-          "name": "video_frames",
-          "type": "IMAGE",
-          "link": 935
-        },
-        {
-          "name": "audio",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": 936
-        },
-        {
-          "name": "name",
-          "shape": 7,
-          "type": "STRING",
-          "link": null
-        }
-      ],
-      "outputs": [],
-      "title": "24FPS",
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
@@ -1178,6 +1177,27 @@
           }
         }
       },
+      "inputs": [
+        {
+          "name": "video_frames",
+          "type": "IMAGE",
+          "link": 935
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 936
+        },
+        {
+          "name": "name",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "title": "24FPS",
       "widgets_values": [
         24,
         ""
@@ -1232,36 +1252,12 @@
       "IMAGE"
     ],
     [
-      929,
-      10,
-      2,
-      435,
-      1,
-      "AUDIO"
-    ],
-    [
-      928,
-      10,
-      1,
-      433,
-      0,
-      "IMAGE"
-    ],
-    [
       935,
       10,
       1,
       441,
       0,
       "IMAGE"
-    ],
-    [
-      936,
-      10,
-      2,
-      441,
-      1,
-      "AUDIO"
     ],
     [
       27,
@@ -1316,7 +1312,7 @@
       7,
       0,
       6,
-      7,
+      9,
       "NG_CONTEXT"
     ],
     [
@@ -1324,8 +1320,32 @@
       28,
       5,
       6,
-      11,
+      15,
       "VAE"
+    ],
+    [
+      929,
+      10,
+      2,
+      435,
+      1,
+      "AUDIO"
+    ],
+    [
+      936,
+      10,
+      2,
+      441,
+      1,
+      "AUDIO"
+    ],
+    [
+      928,
+      10,
+      1,
+      433,
+      0,
+      "IMAGE"
     ]
   ],
   "groups": [
@@ -1357,10 +1377,10 @@
       "id": 4,
       "title": "🎬 3 · Director: shots, timeline and Run",
       "bounding": [
-        1222.2324701336784,
-        -74.68475260003909,
+        1205.692021645108,
+        -55.645908664436845,
         2126.5590114327747,
-        7752.59733250747
+        7907.59733250747
       ],
       "color": "#2a2f4a",
       "flags": {}
@@ -1637,6 +1657,18 @@
             "flags": {},
             "order": 0,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "unet_name",
@@ -1659,18 +1691,6 @@
               }
             ],
             "title": "Model: First / last frame (fl2va)",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.42.0",
-              "Node name for S&R": "UNETLoader",
-              "models": [
-                {
-                  "name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
-                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
-                  "directory": "diffusion_models"
-                }
-              ]
-            },
             "widgets_values": [
               "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
               "default"
@@ -1696,6 +1716,18 @@
             "flags": {},
             "order": 1,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "unet_name",
@@ -1718,18 +1750,6 @@
               }
             ],
             "title": "Model: References (ref2va)",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.42.0",
-              "Node name for S&R": "UNETLoader",
-              "models": [
-                {
-                  "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
-                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
-                  "directory": "diffusion_models"
-                }
-              ]
-            },
             "widgets_values": [
               "PRISM_DMAD_PDMD_int8.safetensors",
               "default"
@@ -1755,6 +1775,18 @@
             "flags": {},
             "order": 2,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "CLIPLoader",
+              "models": [
+                {
+                  "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                  "directory": "text_encoders"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "clip_name",
@@ -1777,18 +1809,6 @@
               }
             ],
             "title": "Text encoder",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.42.0",
-              "Node name for S&R": "CLIPLoader",
-              "models": [
-                {
-                  "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-                  "directory": "text_encoders"
-                }
-              ]
-            },
             "widgets_values": [
               "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
               "minimax",
@@ -1816,6 +1836,18 @@
             "flags": {},
             "order": 3,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "minimax_h3_video_vae_fp16.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "nome_vae",
@@ -1838,18 +1870,6 @@
               }
             ],
             "title": "Video VAE",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.42.0",
-              "Node name for S&R": "VAELoader",
-              "models": [
-                {
-                  "name": "minimax_h3_video_vae_fp16.safetensors",
-                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors",
-                  "directory": "vae"
-                }
-              ]
-            },
             "widgets_values": [
               "minimax_h3_video_vae_fp16.safetensors"
             ],
@@ -1873,6 +1893,18 @@
             "flags": {},
             "order": 4,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "minimax_h3_audio_vae_fp32.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "nome_vae",
@@ -1895,18 +1927,6 @@
               }
             ],
             "title": "Audio VAE",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.42.0",
-              "Node name for S&R": "VAELoader",
-              "models": [
-                {
-                  "name": "minimax_h3_audio_vae_fp32.safetensors",
-                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
-                  "directory": "vae"
-                }
-              ]
-            },
             "widgets_values": [
               "minimax_h3_audio_vae_fp32.safetensors"
             ],
@@ -1930,6 +1950,18 @@
             "flags": {},
             "order": 5,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "taeh3.safetensors",
+                  "url": "https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors",
+                  "directory": "vae_approx"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "nome_vae",
@@ -1952,18 +1984,6 @@
               }
             ],
             "title": "Preview VAE",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.42.0",
-              "Node name for S&R": "VAELoader",
-              "models": [
-                {
-                  "name": "taeh3.safetensors",
-                  "url": "https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors",
-                  "directory": "vae_approx"
-                }
-              ]
-            },
             "widgets_values": [
               "taeh3.safetensors"
             ],
@@ -1987,6 +2007,11 @@
             "flags": {},
             "order": 6,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2005,11 +2030,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.41.2",
-              "Node name for S&R": "ModelAttentionBackend"
-            },
             "widgets_values": [
               "comfy kitchen attention"
             ],
@@ -2033,6 +2053,11 @@
             "flags": {},
             "order": 7,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "BlockSparseAttention"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2051,11 +2076,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.41.2",
-              "Node name for S&R": "BlockSparseAttention"
-            },
             "widgets_values": [
               "sol-attn",
               1,
@@ -2095,6 +2115,11 @@
             "flags": {},
             "order": 8,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2113,11 +2138,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.41.2",
-              "Node name for S&R": "ModelAttentionBackend"
-            },
             "widgets_values": [
               "comfy kitchen attention"
             ],
@@ -2141,6 +2161,11 @@
             "flags": {},
             "order": 9,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "BlockSparseAttention"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2159,11 +2184,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.41.2",
-              "Node name for S&R": "BlockSparseAttention"
-            },
             "widgets_values": [
               "sol-attn",
               1,
@@ -2250,54 +2270,6 @@
             "type": "VAE"
           },
           {
-            "id": 32,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 13,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 33,
-            "origin_id": -10,
-            "origin_slot": 1,
-            "target_id": 14,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 34,
-            "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 15,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 35,
-            "origin_id": -10,
-            "origin_slot": 3,
-            "target_id": 16,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 36,
-            "origin_id": -10,
-            "origin_slot": 4,
-            "target_id": 17,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 37,
-            "origin_id": -10,
-            "origin_slot": 5,
-            "target_id": 18,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
             "id": 40,
             "origin_id": 13,
             "origin_slot": 0,
@@ -2344,6 +2316,54 @@
             "target_id": 32,
             "target_slot": 0,
             "type": "MODEL"
+          },
+          {
+            "id": 32,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 13,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 33,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 14,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 34,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 15,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 35,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 16,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 36,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 17,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 37,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 18,
+            "target_slot": 0,
+            "type": "COMBO"
           }
         ],
         "extra": {
@@ -2381,6 +2401,19 @@
           ]
         },
         "inputs": [
+          {
+            "id": "a3870639-799c-47a9-bbbf-f3e8894db35b",
+            "name": "frames",
+            "type": "IMAGE",
+            "linkIds": [
+              565
+            ],
+            "localized_name": "frames",
+            "pos": [
+              -255.31389396679714,
+              5385.716401543848
+            ]
+          },
           {
             "id": "20fd32a7-edca-4124-bf57-23e56c481bdb",
             "name": "model",
@@ -2464,19 +2497,6 @@
               -255.31389396679714,
               5365.716401543848
             ]
-          },
-          {
-            "id": "a3870639-799c-47a9-bbbf-f3e8894db35b",
-            "name": "frames",
-            "type": "IMAGE",
-            "linkIds": [
-              565
-            ],
-            "localized_name": "frames",
-            "pos": [
-              -255.31389396679714,
-              5385.716401543848
-            ]
           }
         ],
         "outputs": [
@@ -2510,14 +2530,13 @@
             "flags": {},
             "order": 0,
             "mode": 4,
+            "properties": {
+              "cnr_id": "Auto-TensorRT-RIFE",
+              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
+              "Node name for S&R": "AutoLoadRifeTensorrtModel",
+              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
+            },
             "inputs": [
-              {
-                "localized_name": "custom_config",
-                "name": "custom_config",
-                "shape": 7,
-                "type": "RIFE_RESOLUTION_CONFIG",
-                "link": null
-              },
               {
                 "localized_name": "model",
                 "name": "model",
@@ -2535,6 +2554,13 @@
                   "name": "resolution_profile"
                 },
                 "link": 367
+              },
+              {
+                "localized_name": "custom_config",
+                "name": "custom_config",
+                "shape": 7,
+                "type": "RIFE_RESOLUTION_CONFIG",
+                "link": null
               }
             ],
             "outputs": [
@@ -2547,12 +2573,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "Auto-TensorRT-RIFE",
-              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
-              "Node name for S&R": "AutoLoadRifeTensorrtModel",
-              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
-            },
             "widgets_values": [
               "rife425_ensemble_False_scale_1_sim",
               "fp16",
@@ -2582,6 +2602,12 @@
             "flags": {},
             "order": 3,
             "mode": 4,
+            "properties": {
+              "cnr_id": "Auto-TensorRT-Upscaler",
+              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
+              "Node name for S&R": "LoadUpscalerTensorrtModel",
+              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2612,12 +2638,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "Auto-TensorRT-Upscaler",
-              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
-              "Node name for S&R": "LoadUpscalerTensorrtModel",
-              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
-            },
             "widgets_values": [
               "2xLexicaRRDBNet",
               "fp16",
@@ -2645,6 +2665,12 @@
             "flags": {},
             "order": 2,
             "mode": 4,
+            "properties": {
+              "cnr_id": "Auto-TensorRT-Upscaler",
+              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
+              "Node name for S&R": "UpscalerTensorrt",
+              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+            },
             "inputs": [
               {
                 "localized_name": "images",
@@ -2687,12 +2713,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "Auto-TensorRT-Upscaler",
-              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
-              "Node name for S&R": "UpscalerTensorrt",
-              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
-            },
             "widgets_values": [
               "1080p",
               2,
@@ -2722,6 +2742,12 @@
             "flags": {},
             "order": 1,
             "mode": 4,
+            "properties": {
+              "cnr_id": "Auto-TensorRT-RIFE",
+              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
+              "Node name for S&R": "AutoRifeTensorrt",
+              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
+            },
             "inputs": [
               {
                 "localized_name": "frames",
@@ -2736,13 +2762,6 @@
                 "link": 332
               },
               {
-                "localized_name": "interpolation_states",
-                "name": "interpolation_states",
-                "shape": 7,
-                "type": "INTERPOLATION_STATES",
-                "link": null
-              },
-              {
                 "localized_name": "multiplier",
                 "name": "multiplier",
                 "type": "INT",
@@ -2750,6 +2769,13 @@
                   "name": "multiplier"
                 },
                 "link": 368
+              },
+              {
+                "localized_name": "interpolation_states",
+                "name": "interpolation_states",
+                "shape": 7,
+                "type": "INTERPOLATION_STATES",
+                "link": null
               }
             ],
             "outputs": [
@@ -2762,12 +2788,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "Auto-TensorRT-RIFE",
-              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
-              "Node name for S&R": "AutoRifeTensorrt",
-              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
-            },
             "widgets_values": [
               100,
               2,
@@ -2830,38 +2850,6 @@
             "type": "UPSCALER_TRT_MODEL"
           },
           {
-            "id": 366,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 176,
-            "target_slot": 1,
-            "type": "COMBO"
-          },
-          {
-            "id": 371,
-            "origin_id": -10,
-            "origin_slot": 3,
-            "target_id": 186,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 373,
-            "origin_id": -10,
-            "origin_slot": 5,
-            "target_id": 185,
-            "target_slot": 2,
-            "type": "COMBO"
-          },
-          {
-            "id": 374,
-            "origin_id": -10,
-            "origin_slot": 6,
-            "target_id": 185,
-            "target_slot": 3,
-            "type": "INT"
-          },
-          {
             "id": 530,
             "origin_id": 185,
             "origin_slot": 0,
@@ -2880,32 +2868,64 @@
           {
             "id": 565,
             "origin_id": -10,
-            "origin_slot": 7,
+            "origin_slot": 0,
             "target_id": 185,
             "target_slot": 0,
             "type": "IMAGE"
           },
           {
-            "id": 367,
+            "id": 366,
             "origin_id": -10,
             "origin_slot": 1,
             "target_id": 176,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 367,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 176,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 368,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 177,
             "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 371,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 186,
+            "target_slot": 0,
             "type": "COMBO"
           },
           {
             "id": 372,
             "origin_id": -10,
-            "origin_slot": 4,
+            "origin_slot": 5,
             "target_id": 186,
             "target_slot": 1,
             "type": "INT"
           },
           {
-            "id": 368,
+            "id": 373,
             "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 177,
+            "origin_slot": 6,
+            "target_id": 185,
+            "target_slot": 2,
+            "type": "COMBO"
+          },
+          {
+            "id": 374,
+            "origin_id": -10,
+            "origin_slot": 7,
+            "target_id": 185,
             "target_slot": 3,
             "type": "INT"
           }
@@ -2919,13 +2939,13 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.46650738020973365,
+      "scale": 0.6830134553650705,
       "offset": [
-        1017.3810499924722,
-        640.6635949847272
+        192.38067855400456,
+        505.0644424326827
       ]
     },
-    "frontendVersion": "1.59.15",
+    "frontendVersion": "1.61.21",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,

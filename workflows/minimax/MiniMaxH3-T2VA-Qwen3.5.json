@@ -18,10 +18,10 @@
       "flags": {},
       "order": 0,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "Note: MiniMax H3",
-      "properties": {},
       "widgets_values": [
         "## MiniMax H3\n\n[MiniMax H3](https://www.minimax.io/blog/minimax-h3) is MiniMax's general-purpose, omni-modal generation model. It jointly understands text, image, video, and audio, and generates video with **native stereo audio**: voice, sound effects, and music are modeled jointly in a single forward pass, not layered on afterward. Output is 768p, 24fps, and up to about 15 seconds. The open weights are 768p only. 2K comes from MiniMax's hosted H3-Regenerate-2K API and is not available locally.\n\n## About this workflow\n\nThis template runs the **Text to Video** task (`MiniMaxH3ImageToVideo` node in text-only mode).\n\n- **t2va** (text-to-video): no images connected, pure text prompt → video+audio\n\n**Key inputs**\n\n- **first_frame / last_frame**: optional keyframes; the model generates the motion between them\n- **prompt**: describe the shots, motion, and the accompanying audio (dialogue, SFX, music) in one block\n- **width / height**: set via Resolution Selector. H3's native canvas is a 768px short edge, capped at 768x1344 pixels, rounded to a multiple of 32\n- **duration (seconds)**: converted to a valid frame `length` by the Math Expression node, snapping up to the model's 17-frame-per-block (17k+5) grid at 24fps"
       ],
@@ -45,10 +45,10 @@
       "flags": {},
       "order": 1,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "Note: Model Links",
-      "properties": {},
       "widgets_values": [
         "## Model Links\n\n**vae**\n\n- [minimax_h3_video_vae_fp16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors)\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors)\n\n**diffusion_models**\n\n- [minimax_h3_fl2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/minimax_h3_fl2va_pruned_int8_convrot.safetensors)\n\n**text_encoders**\n\n- [qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors](https://huggingface.co/ethanfel/Qwen3-VL-32B-Ultra-Heretic-H3-ComfyUI-INT8-ConvRot/resolve/main/qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors)\n\n**loras (MiniMax-H3 Turbo)**\n\n- [minimax_h3_turbo_v4_step600_ema.safetensors](https://huggingface.co/larryvrh/MiniMax-H3-Turbo-Lora/resolve/main/minimax_h3_turbo_v4_step600_ema.safetensors)\n\n\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 vae/\n│   │   ├── minimax_h3_video_vae_fp16.safetensors\n│   │   └── minimax_h3_audio_vae_fp32.safetensors\n│   ├── 📂 diffusion_models/\n│   │   └── minimax_h3_fl2va_pruned_int8_convrot.safetensors\n│   ├── 📂 text_encoders/\n│   │   └── qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors\n│   └── 📂 loras/\n│       └── minimax_h3_turbo_v4_step600_ema.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
       ],
@@ -72,6 +72,11 @@
       "flags": {},
       "order": 14,
       "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.30.1",
+        "Node name for S&R": "SaveVideo"
+      },
       "inputs": [
         {
           "name": "video",
@@ -87,11 +92,6 @@
         }
       ],
       "title": "Save Video at 24 FPS",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.30.1",
-        "Node name for S&R": "SaveVideo"
-      },
       "widgets_values": [
         "video/MiniMax_H3_24FPS",
         "auto",
@@ -121,6 +121,12 @@
       "flags": {},
       "order": 17,
       "mode": 4,
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "4ee72c065db22c9d96c2427954dc69e7b908444b",
+        "Node name for S&R": "VHS_VideoCombine",
+        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite"
+      },
       "inputs": [
         {
           "name": "images",
@@ -154,12 +160,6 @@
         }
       ],
       "title": "48FPS",
-      "properties": {
-        "cnr_id": "comfyui-videohelpersuite",
-        "ver": "4ee72c065db22c9d96c2427954dc69e7b908444b",
-        "Node name for S&R": "VHS_VideoCombine",
-        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite"
-      },
       "widgets_values": {
         "frame_rate": 48,
         "loop_count": 0,
@@ -227,12 +227,12 @@
       "flags": {},
       "order": 2,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "Wildcards",
-      "properties": {},
       "widgets_values": [
-        "## 🎲 Wildcards (T2VA Workflow)\n\nThe T2VA Turbo workflow includes a **WildcardProcessor** node that injects randomized prompt fragments from the **MadBe's Prompt Engine** (`__pmp/prmpt/*`) wildcard library. Each generation picks a random entry from each wildcard file, so the same seed produces different results across runs unless you pin the seed.\n\n### Wildcards Used in the T2VA Workflow\n\n| Wildcard | Category | What it randomizes |\n|---|---|---|\n| | `__pmp/prmpt/camera/shots__` | Camera shot | Close-up / wide / medium / dolly / crane / orbit / handheld etc. |\n| `__pmp/rndm/lctns__` | Location | Random setting (bedroom / beach / studio / alley / forest / rooftop etc.) |\n| `__pmp/rndm/light__` | Lighting | Key light direction, color temperature, soft/hard, ambient mood |\n| `__pmp/prmpt/char/favchar__` | Character | Random character archetype (age, body type, hair, ethnicity) |\n| `__pmp/rndm/clth__` | Clothing | Random outfit / garment description |\n| `__pmp/prmpt/clths/nudty_brsts__` | NSFW | Breast / nudity descriptors (NSFW preset) |\n| `__pmp/actsolo/brstplng__` | NSFW action | Solo breast-play action verbs (NSFW preset) |\n\n### How It Works\n\n1. The **WildcardProcessor** node sits before the Qwen3-VL prompt enhancer\n2. At queue time, each `__wildcard__` token is replaced with a random line from the corresponding `.txt` file inside `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/`\n3. The expanded text is passed to Qwen3-VL, which converts it into the official MiniMax H3 prompt format\n4. **Different seed = different wildcard picks** — use a fixed seed if you want reproducible results\n\n### Customizing Wildcards\n\n- **Edit existing**: open the `.txt` files under `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/` and add/remove lines (one entry per line)\n- **Add your own**: create a new `.txt` file, e.g. `pmp/prmpt/mytags.txt`, then reference it as `__pmp/prmpt/mytags__`\n- **Remove a wildcard**: delete the `__...__` token from the WildcardProcessor `text` field in the workflow\n- **Disable randomization**: replace the `__wildcard__` token with a fixed string\n\n### Required Custom Node\n\n- **ComfyUI-TagForge** (includes the `WildcardProcessor` node and the `__pmp/prmpt/*` wildcard set) — [huchukato/ComfyUI-TagForge](https://github.com/huchukato/ComfyUI-TagForge)\n\n> The wildcard files ship with the custom node. If a wildcard resolves to empty, the custom node is missing or the wildcard folder is not installed.\n"
+        "## 🎲 Wildcards (T2VA Workflow)\n\nThe T2VA Turbo workflow includes a **WildcardProcessor** node that injects randomized prompt fragments from the **MadBe's Prompt Engine** (`__pmp/prmpt/*`) wildcard library. Each generation picks a random entry from each wildcard file, so the same seed produces different results across runs unless you pin the seed.\n\n### Wildcards Used in the T2VA Workflow\n\n| Wildcard | Category | What it randomizes |\n|---|---|---|\n| `__pmp/prmpt/camera/shots__` | Camera shot | Close-up / wide / medium / dolly / crane / orbit / handheld etc. |\n| `__pmp/rndm/lctns__` | Location | Random setting (bedroom / beach / studio / alley / forest / rooftop etc.) |\n| `__pmp/rndm/light__` | Lighting | Key light direction, color temperature, soft/hard, ambient mood |\n| `__pmp/prmpt/char/favchar__` | Character | Random character archetype (age, body type, hair, ethnicity) |\n| `__pmp/rndm/clth__` | Clothing | Random outfit / garment description |\n| `__pmp/prmpt/clths/nudty_brsts__` | NSFW | Breast / nudity descriptors (NSFW preset) |\n| `__pmp/actsolo/brstplng__` | NSFW action | Solo breast-play action verbs (NSFW preset) |\n\n### How It Works\n\n1. The **WildcardProcessor** node sits before the Qwen3-VL prompt enhancer\n2. At queue time, each `__wildcard__` token is replaced with a random line from the corresponding `.txt` file inside `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/`\n3. The expanded text is passed to Qwen3-VL, which converts it into the official MiniMax H3 prompt format\n4. **Different seed = different wildcard picks** — use a fixed seed if you want reproducible results\n\n### Customizing Wildcards\n\n- **Edit existing**: open the `.txt` files under `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/` and add/remove lines (one entry per line)\n- **Add your own**: create a new `.txt` file, e.g. `pmp/prmpt/mytags.txt`, then reference it as `__pmp/prmpt/mytags__`\n- **Remove a wildcard**: delete the `__...__` token from the WildcardProcessor `text` field in the workflow\n- **Disable randomization**: replace the `__wildcard__` token with a fixed string\n\n### Required Custom Node\n\n- **ComfyUI-TagForge** (includes the `WildcardProcessor` node and the `__pmp/prmpt/*` wildcard set) — [huchukato/ComfyUI-TagForge](https://github.com/huchukato/ComfyUI-TagForge)\n\n> The wildcard files ship with the custom node. If a wildcard resolves to empty, the custom node is missing or the wildcard folder is not installed.\n"
       ],
       "widgets_values_named": {
         "text": "## 🎲 Wildcards (T2VA Workflow)\n\nThe T2VA Turbo workflow includes a **WildcardProcessor** node that injects randomized prompt fragments from the **MadBe's Prompt Engine** (`__pmp/prmpt/*`) wildcard library. Each generation picks a random entry from each wildcard file, so the same seed produces different results across runs unless you pin the seed.\n\n### Wildcards Used in the T2VA Workflow\n\n| Wildcard | Category | What it randomizes |\n|---|---|---|\n| `__pmp/prmpt/camera/shots__` | Camera shot | Close-up / wide / medium / dolly / crane / orbit / handheld etc. |\n| `__pmp/rndm/lctns__` | Location | Random setting (bedroom / beach / studio / alley / forest / rooftop etc.) |\n| `__pmp/rndm/light__` | Lighting | Key light direction, color temperature, soft/hard, ambient mood |\n| `__pmp/prmpt/char/favchar__` | Character | Random character archetype (age, body type, hair, ethnicity) |\n| `__pmp/rndm/clth__` | Clothing | Random outfit / garment description |\n| `__pmp/prmpt/clths/nudty_brsts__` | NSFW | Breast / nudity descriptors (NSFW preset) |\n| `__pmp/actsolo/brstplng__` | NSFW action | Solo breast-play action verbs (NSFW preset) |\n\n### How It Works\n\n1. The **WildcardProcessor** node sits before the Qwen3-VL prompt enhancer\n2. At queue time, each `__wildcard__` token is replaced with a random line from the corresponding `.txt` file inside `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/`\n3. The expanded text is passed to Qwen3-VL, which converts it into the official MiniMax H3 prompt format\n4. **Different seed = different wildcard picks** — use a fixed seed if you want reproducible results\n\n### Customizing Wildcards\n\n- **Edit existing**: open the `.txt` files under `ComfyUI/custom_nodes/ComfyUI-Wildcards/wildcards/pmp/prmpt/` and add/remove lines (one entry per line)\n- **Add your own**: create a new `.txt` file, e.g. `pmp/prmpt/mytags.txt`, then reference it as `__pmp/prmpt/mytags__`\n- **Remove a wildcard**: delete the `__...__` token from the WildcardProcessor `text` field in the workflow\n- **Disable randomization**: replace the `__wildcard__` token with a fixed string\n\n### Required Custom Node\n\n- **ComfyUI-TagForge** (includes the `WildcardProcessor` node and the `__pmp/prmpt/*` wildcard set) — [huchukato/ComfyUI-TagForge](https://github.com/huchukato/ComfyUI-TagForge)\n\n> The wildcard files ship with the custom node. If a wildcard resolves to empty, the custom node is missing or the wildcard folder is not installed.\n"
@@ -254,10 +254,10 @@
       "flags": {},
       "order": 3,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "Note: Size Settings Reference",
-      "properties": {},
       "widgets_values": [
         "| megapixels | Aspect | Output (multiple=32) |\n|---|---|---|\n| 0.2 | 16:9 | 608 x 352 |\n| 0.3 | 16:9 | 736 x 416 |\n| 0.4 | 16:9 | 864 x 480 |\n| 0.5 | 16:9 | 960 x 544 |\n| 0.6 | 16:9 | 1056 x 608 |\n| 0.7 | 16:9 | 1152 x 640 |\n| 0.8 | 16:9 | 1216 x 672 |\n| 0.9 | 16:9 | 1280 x 736 |\n| 0.98 | 16:9 | 1344 x 768 |\n| 1.0 | 16:9 | 1376 x 768 |\n| 1.2 | 16:9 | 1504 x 832 |\n| 1.5 | 16:9 | 1664 x 928 |\n| 1.8 | 16:9 | 1824 x 1024 |\n| 2.0 | 16:9 | 1920 x 1088 |\n"
       ],
@@ -281,6 +281,12 @@
       "flags": {},
       "order": 4,
       "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-PerfectVideoResolution",
+        "ver": "51969284b70f9769fe5952496a5e97c06927db7b",
+        "Node name for S&R": "ComfyUI-PerfectVideoResolution",
+        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
+      },
       "inputs": [
         {
           "name": "image",
@@ -337,12 +343,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "cnr_id": "ComfyUI-PerfectVideoResolution",
-        "ver": "51969284b70f9769fe5952496a5e97c06927db7b",
-        "Node name for S&R": "ComfyUI-PerfectVideoResolution",
-        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
-      },
       "widgets_values": [
         "MiniMax H3",
         "9:16",
@@ -382,15 +382,6 @@
       "flags": {},
       "order": 5,
       "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "OPT_CONNECTION",
-          "type": "*",
-          "links": null
-        }
-      ],
-      "title": "SPEED PATCH",
       "properties": {
         "matchColors": "Yellow",
         "matchTitle": "",
@@ -400,6 +391,15 @@
         "customSortAlphabet": "",
         "toggleRestriction": "default"
       },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "SPEED PATCH",
       "color": "#432",
       "bgcolor": "#653"
     },
@@ -419,14 +419,14 @@
       },
       "order": 6,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "a63a793842dfd59013d0df0e749ffd4441678307",
         "Node name for S&R": "PixaromaMonitor",
         "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
+      "inputs": [],
+      "outputs": [],
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
     },
@@ -444,10 +444,10 @@
       "flags": {},
       "order": 7,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "CONFIGURATION",
-      "properties": {},
       "widgets_values": [
         "# MiniMax H3 — Accelerazione: preset e parametri\n\n## Catena modello (ordine corretto nel subgraph)\n\n`Load Diffusion Model (INT8)` → `LoraLoader` → `ModelAttentionBackend` (comfy kitchen attention) → `BlockSparseAttention` (sol-attn, tau) → `MiniMaxH3SigmaShift` (shift V/A) → `BasicGuider` (CFG 1.0) → `SamplerCustomAdvanced`\n\n## Tabella preset (definitiva)\n\n| Preset | Steps | CFG | Shift V | Shift A | Tau | LoRA (strength 1.0) |\n|--------|-------|-----|---------|---------|-----|---------------------|\n| Native Base (FL2VA) | 28–32 | 1.0 | 6.0 | 3.0 | 1.00 | nessuno (bypass) |\n| Native Turbo (FL2VA) | 8 | 1.0 | 12.0 | 4.0 | 1.30 | minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16 |\n| R2VA Native | 25–30 | 1.0 | 4.0 | 3.0 | 1.00 | minimax_h3_ref_lora_rank_256_bf16 (obbligatorio) |\n| R2VA Turbo | 6–8 | 1.0 | 6.0 | 4.0 | 1.30 | minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16 |\n| 10Eros Max Beta5 | 30–40 | 1.0 | 6.0 | 3.0 | 0.85–1.00 | nessuno (bypass) |\n| 10Eros Turbo | 8 | 1.0 | 12.0 | 4.0 | 1.30 | lightx2v_hybrid-4to8step-full-fusion_Turbo_pruned |\n\n## Modelli (INT8 puro — no NVFP4)\n\n- DiT: `minimax_h3_fl2va_pruned_int8_convrot.safetensors` / `minimax_h3_ref2va_pruned_int8_convrot.safetensors` (Comfy-Org)\n- 10Eros: `10Eros_Max_h3_hybrid_beta5_int8.safetensors` (TenStrip)\n- Text encoder: `qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors` (ethanfel Heretic, uncensored) — CLIPLoader type `minimax`\n\n## Args di avvio ComfyUI\n\n`--highvram --disable-auto-launch --fast fp16_accumulation --enable-triton-backend --force-fp16`\n\n## Note\n\n- NVFP4: rimossi — perdita di qualità rilevante; accelerazione via LoRA turbo + sol-attn + triton backend.\n- `ModelAttentionBackend` va inserito a mano tra LoraLoader e BlockSparseAttention se manca nel workflow.\n- 10Eros Beta5 è il checkpoint NON-turbo: per la modalità turbo applicare il LoRA `lightx2v_hybrid` esterno (strength 1.0)."
       ],
@@ -471,15 +471,6 @@
       "flags": {},
       "order": 8,
       "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "OPT_CONNECTION",
-          "type": "*",
-          "links": null
-        }
-      ],
-      "title": "OPTIONS",
       "properties": {
         "matchColors": "Purple",
         "matchTitle": "",
@@ -489,6 +480,15 @@
         "customSortAlphabet": "",
         "toggleRestriction": "default"
       },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "OPTIONS",
       "color": "#323",
       "bgcolor": "#535"
     },
@@ -506,6 +506,11 @@
       "flags": {},
       "order": 15,
       "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.34.1",
+        "previewExposures": []
+      },
       "inputs": [
         {
           "name": "frames",
@@ -522,11 +527,6 @@
           ]
         }
       ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.34.1",
-        "previewExposures": []
-      },
       "widgets_values": [
         "rife425_ensemble_False_scale_1_sim",
         "large",
@@ -564,8 +564,6 @@
       },
       "order": 9,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "a63a793842dfd59013d0df0e749ffd4441678307",
@@ -573,6 +571,8 @@
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "runTimerLastMs": 131912.19999998808
       },
+      "inputs": [],
+      "outputs": [],
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
     },
@@ -590,6 +590,12 @@
       "flags": {},
       "order": 10,
       "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-TagForge",
+        "ver": "43677b093ae8c18ac35768c575d1edb2f5483119",
+        "Node name for S&R": "WildcardProcessor",
+        "aux_id": "huchukato/ComfyUI-TagForge"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -605,12 +611,6 @@
           "links": null
         }
       ],
-      "properties": {
-        "cnr_id": "ComfyUI-TagForge",
-        "ver": "43677b093ae8c18ac35768c575d1edb2f5483119",
-        "Node name for S&R": "WildcardProcessor",
-        "aux_id": "huchukato/ComfyUI-TagForge"
-      },
       "widgets_values": [
         "__pmp/prmpt/camera/shots__, __pmp/rndm/lctns__, __pmp/rndm/light__, __pmp/prmpt/char/favchar__, large breasts, __pmp/rndm/clth__, __pmp/prmpt/clths/nudty_brsts__, __pmp/actsolo/brstplng__",
         322214504211050,
@@ -648,6 +648,11 @@
       "flags": {},
       "order": 13,
       "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.30.1",
+        "previewExposures": []
+      },
       "inputs": [
         {
           "name": "width",
@@ -723,23 +728,18 @@
           ]
         }
       ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.30.1",
-        "previewExposures": []
-      },
       "widgets_values": [
         1344,
         768,
         "",
         5,
-        "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
+        "PRISM_DMAD_PDMD_int8.safetensors",
         8,
         "euler",
-        "beta",
+        "beta57",
         12,
         3,
-        "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
+        "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
         "MiniMax › NSFW T2V",
         "5s",
         "None",
@@ -752,13 +752,13 @@
         "height": 768,
         "prompt": "",
         "value_1": 5,
-        "unet_name": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
+        "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
         "steps": 8,
         "sampler_name": "euler",
-        "scheduler": "beta",
+        "scheduler": "beta57",
         "shift_video": 12,
         "shift_audio": 3,
-        "model_name": "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
+        "model_name": "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
         "enhancement_style": "MiniMax › NSFW T2V",
         "duration": "5s",
         "camera_tag": "None",
@@ -783,10 +783,10 @@
       "flags": {},
       "order": 11,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "USER HINTS",
-      "properties": {},
       "widgets_values": [
         "# 🎬 MiniMax H3 — User Hints\n\n> 💡 You can write your prompt in **any language**. Qwen3-VL analyzes it, translates it, and converts it into the official MiniMax H3 prompt format.\n\n---\n\n## 🗂️ Choose the right workflow\n\n| Workflow | Mode | Required inputs |\n|---|---|---|\n| `MiniMaxH3-Turbo-T2VA-Qwen3.5.json` | 📝 **T2VA** | text only |\n| `MiniMaxH3-Turbo-I2VA-Qwen3.5.json` | 🖼️ **I2VA** | text + first-frame image |\n| `MiniMaxH3-Turbo-FL2VA-Qwen3.5.json` | 🔄 **FL2VA** | text + first-frame + last-frame image |\n| `MiniMaxH3-Turbo-R2VA-Qwen3.5.json` | 🎞️ **R2VA / Reference** | text + reference image/video/audio for style, character, motion, or camera |\n\n> 🧩 **L2VA** (last frame only) is handled by the I2VA preset when you connect only the last frame.\n\n---\n\n## ✍️ What to write in the prompt\n\nDescribe the scene naturally. Be clear about the concepts below — the model handles the rest.\n\n### 🎨 1. Visual style *(required — put it first)*\n\n- `photorealistic` 📷 · `cinematic` 🎥 · `live-action` 🎬\n- `anime` 🌸 · `cartoon` 🖍️ · `3D CG` 🧊 · `claymation` 🏺\n- `vintage film` 📼 · `watercolor` 🎨 · `fantasy` ✨ · `artistic portrait` 🖼️\n\n> Example: *\"A photorealistic cinematic scene in a bedroom with warm light...\"*\n\n### 👥 2. Subjects\n\n- Number, gender, apparent age, physical appearance, hair, makeup, clothing (or nudity)\n- Initial position, gaze, expression\n\n### 🏃 3. Action / motion\n\n- What happens and in what order\n- Speed: slow 🐢 · rhythmic 🎵 · accelerating 🚀 · pause ⏸️\n- Interaction between characters: contact, gestures, movements\n\n### 📷 4. Camera\n\n- **Shot type**: `close-up` 🔍 · `medium shot` 🎥 · `wide shot` 🌅 · `POV` 👁️\n- **Motion**: `static shot` · `push in` / `pull out` · `pan left/right` · `tilt up/down` · `tracking shot` · `arc shot` · `zoom in/out`\n- **Speed & amplitude**: slow/fast, small amplitude/large amplitude\n\n> Example: *\"The camera starts with a static medium-wide shot, then slowly pushes in toward the face.\"*\n\n### 🌆 5. Environment & lighting\n\n- 📍 Location: bedroom, bathroom, couch, outdoor, night, neon, natural\n- 💡 Light: warm, cold, pink/red neon, windows, shadows\n- 🎨 Dominant color and atmosphere\n\n---\n\n## 🎧 6. Audio *(very important)*\n\nMiniMax H3 generates **native audio**. Explicitly state what you want to hear.\n\n### 🔊 Diegetic sounds *(present in the scene)*\n\nAlways described in the prompt. Be concrete:\n\n| Category | Examples |\n|---|---|\n| 🫁 Breathing | soft, heavy, gasping, rhythmic |\n| 😏 Vocal | moans, sighs, gasps, whimpers, whispers |\n| 💓 Body | heartbeat, skin-to-skin contact, body fluids |\n| 🛏️ Movement | fabric, bedding, sheets rustling |\n| 💋 Contact | kisses, licks, slaps, impacts |\n| 🌧️ Ambient | water, rain, distant traffic, room tone, wind |\n\n> Example: *\"Heavy breathing, soft moans, and the sound of sheets rustling.\"*\n\n### 🎵 Non-diegetic music *(background score)*\n\nBy default the preset outputs **`N/A`** — no background music is generated. 🚫🎵\n\nTo add music, you must **explicitly request it** and describe:\n\n- 🎼 **Genre**: R&B, ambient, synthwave, jazz, deep house, orchestral, lo-fi...\n- 🎸 **Instrumentation**: piano, strings, bass, synths, guitar, drums\n- ⏱️ **Tempo**: slow, moderate, fast\n- 📈 **Rhythm & dynamics**: when it enters, builds, fades\n\n> Examples:\n> - *\"Add a slow R&B background track with deep bass and atmospheric synths.\"*\n> - *\"Soft piano notes at a slow tempo, joined by sustained low strings that gradually increase in volume before fading out.\"*\n> - *\"No music, only realistic sounds from the scene.\"* ← this is the **default** behavior\n\n> 💡 **Tip**: For NSFW scenes, diegetic sounds alone usually feel more realistic. Add music only when it clearly supports the mood.\n\n---\n\n## ⏱️ 7. Duration\n\nPick the matching QwenVL-Mod preset:\n\n| Preset | Duration |\n|---|---|\n| 🎬 MiniMax H3 NSFW (5s) | 5 seconds |\n| 🎬 MiniMax H3 NSFW (10s) | 10 seconds |\n| 🎬 MiniMax H3 NSFW (15s) | 15 seconds |\n\n> MiniMax H3 supports clips from **4 to 15 seconds**.\n\n---\n\n## 📐 Recommended resolution\n\nMiniMax H3 is trained with the **short edge at 768 px** and the long edge **capped at 1344 px**, in multiples of 32.\n\n| Resolution | Orientation |\n|---|---|\n| `768x1344` | 📱 portrait |\n| `896x1152` | 📱 portrait |\n| `960x1280` | 📱 portrait |\n| `1024x1024` | ⬛ square |\n\n> ⚠️ **Avoid generating directly at 1080p.** Generate at native resolution, then use the bundled TensorRT upscale/interpolation nodes.\n\n---\n\n## 📝 Example prompt\n\n> *\"A photorealistic cinematic scene in a bedroom with warm lamplight. A young dark-haired woman lies on the bed wearing only white sheets. A man approaches slowly; the camera does a gentle push in from wide shot to close-up. He kisses her neck, she closes her eyes and sighs. Audio: heavy breathing, whispers, sheets rustling. No background music. Intimate, realistic style, warm light.\"*\n\n---\n\n\n---\n\n## 🎥 Camera Control Tags *(optional)*\n\nAdd these tags anywhere in your prompt — Qwen3-VL detects them and overrides the default camera behavior:\n\n| Tag | Effect |\n|---|---|\n| `[STATIC_CAMERA]` or `[LOCKED_OFF]` | Camera completely static — no zoom, pan, orbit, or any motion |\n| `[SLOW_ZOOM_IN]` | Slow continuous push-in only |\n| `[SLOW_ZOOM_OUT]` | Slow continuous pull-back only |\n| `[ORBIT]` | Smooth 360-degree orbit around the subject |\n| `[HANDHELD]` | Subtle handheld sway with natural micro-movements |\n\nIf no tag is provided, Qwen3-VL chooses a natural camera movement automatically.\n\n**Example:** `[STATIC_CAMERA] she continues a slow rhythmic motion, breathing steadily`\n\n\n## 🚫 What NOT to do\n\n- ❌ Do not request minors, non-consent, or illegal acts — the preset refuses automatically\n- ❌ Do not add lighting or effects inconsistent with the described environment\n- ❌ Do not request durations longer than 15 seconds\n- ❌ Do not request 1080p native generation — use the recommended resolutions and upscale after\n"
       ],
@@ -810,6 +810,12 @@
       "flags": {},
       "order": 16,
       "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaShowText",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
       "inputs": [
         {
           "name": "source",
@@ -825,12 +831,6 @@
         }
       ],
       "title": "Qwen Generated Prompt",
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
-        "Node name for S&R": "PixaromaShowText",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
-      },
       "widgets_values": [
         "A very wide cinematic shot captures Jinx from League of Legends standing on a darkened skyscraper rooftop at night, her vibrant blue hair cascading down her back while glowing pink eyes gleam in the dim moonlight. She wears breastless swimwear that barely covers her lower torso, revealing pale skin against the urban darkness as underlighting from below casts dramatic shadows across her curves while a sliver of moonlight from above highlights her chest and shoulders. Leaning back slightly, fingers gently pinch and twist at her right nipple with deliberate pressure that makes her flinch and throw her head back in a naughty face expression—mouth open in a moan, cheeks flushed, eyes half-lidded with pleasure mixed with mischief. Her left hand slides down her stomach while hips sway subtly against the concrete railing behind her as the camera slowly pushes forward at moderate speed to emphasize her reaction before cutting away as the five-second clip ends, all set within heavy city hum that mutes into near-silence replaced by sharp inhales when touched, soft exhales between stimulations, fabric rustling as she shifts, and distant wind whistling across metal surfaces above."
       ],
@@ -854,9 +854,6 @@
       "flags": {},
       "order": 12,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
-      "title": "FPS",
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
@@ -872,6 +869,9 @@
           "height": 110
         }
       },
+      "inputs": [],
+      "outputs": [],
+      "title": "FPS",
       "widgets_values": [
         {
           "version": 1,
@@ -901,14 +901,6 @@
     }
   ],
   "links": [
-    [
-      242,
-      105,
-      2,
-      126,
-      1,
-      "AUDIO"
-    ],
     [
       457,
       221,
@@ -942,20 +934,28 @@
       "IMAGE"
     ],
     [
-      534,
-      105,
-      1,
-      254,
-      0,
-      "IMAGE"
-    ],
-    [
       556,
       105,
       3,
       258,
       0,
       "*"
+    ],
+    [
+      242,
+      105,
+      2,
+      126,
+      1,
+      "AUDIO"
+    ],
+    [
+      534,
+      105,
+      1,
+      254,
+      0,
+      "IMAGE"
     ],
     [
       194,
@@ -1302,6 +1302,11 @@
             },
             "order": 6,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "VAEDecode"
+            },
             "inputs": [
               {
                 "localized_name": "campioni",
@@ -1326,12 +1331,7 @@
                   239
                 ]
               }
-            ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "VAEDecode"
-            }
+            ]
           },
           {
             "id": 11,
@@ -1347,18 +1347,6 @@
             "flags": {},
             "order": 0,
             "mode": 0,
-            "inputs": [],
-            "outputs": [
-              {
-                "localized_name": "VAE",
-                "name": "VAE",
-                "type": "VAE",
-                "links": [
-                  8,
-                  190
-                ]
-              }
-            ],
             "properties": {
               "cnr_id": "comfy-core",
               "ver": "0.30.1",
@@ -1371,6 +1359,18 @@
                 }
               ]
             },
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  8,
+                  190
+                ]
+              }
+            ],
             "widgets_values": [
               "minimax_h3_video_vae_fp16.safetensors"
             ],
@@ -1392,17 +1392,6 @@
             "flags": {},
             "order": 1,
             "mode": 0,
-            "inputs": [],
-            "outputs": [
-              {
-                "localized_name": "CLIP",
-                "name": "CLIP",
-                "type": "CLIP",
-                "links": [
-                  189
-                ]
-              }
-            ],
             "properties": {
               "cnr_id": "comfy-core",
               "ver": "0.30.1",
@@ -1415,6 +1404,17 @@
                 }
               ]
             },
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  189
+                ]
+              }
+            ],
             "widgets_values": [
               "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
               "minimax",
@@ -1440,6 +1440,11 @@
             "flags": {},
             "order": 7,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "SamplerCustomAdvanced"
+            },
             "inputs": [
               {
                 "localized_name": "rumore",
@@ -1488,12 +1493,7 @@
                 "type": "LATENT",
                 "links": null
               }
-            ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "SamplerCustomAdvanced"
-            }
+            ]
           },
           {
             "id": 24,
@@ -1509,17 +1509,6 @@
             "flags": {},
             "order": 2,
             "mode": 0,
-            "inputs": [],
-            "outputs": [
-              {
-                "localized_name": "VAE",
-                "name": "VAE",
-                "type": "VAE",
-                "links": [
-                  23
-                ]
-              }
-            ],
             "properties": {
               "cnr_id": "comfy-core",
               "ver": "0.30.1",
@@ -1532,6 +1521,17 @@
                 }
               ]
             },
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  23
+                ]
+              }
+            ],
             "widgets_values": [
               "minimax_h3_audio_vae_fp32.safetensors"
             ],
@@ -1553,6 +1553,11 @@
             "flags": {},
             "order": 10,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "CreateVideo"
+            },
             "inputs": [
               {
                 "localized_name": "immagini",
@@ -1578,11 +1583,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "CreateVideo"
-            },
             "widgets_values": [
               24,
               8,
@@ -1614,11 +1614,22 @@
             },
             "order": 12,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "ComfyMathExpression"
+            },
             "inputs": [
+              {
+                "name": "values",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
+              },
               {
                 "label": "a",
                 "localized_name": "a",
                 "name": "values.a",
+                "shape": 7,
                 "type": "FLOAT,INT,BOOLEAN",
                 "link": 205
               },
@@ -1652,11 +1663,6 @@
                 "links": null
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "ComfyMathExpression"
-            },
             "widgets_values": [
               "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
             ],
@@ -1678,6 +1684,11 @@
             "flags": {},
             "order": 13,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "PrimitiveFloat"
+            },
             "inputs": [
               {
                 "localized_name": "value",
@@ -1700,11 +1711,6 @@
               }
             ],
             "title": "Float (duration)",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "PrimitiveFloat"
-            },
             "widgets_values": [
               2
             ],
@@ -1726,6 +1732,11 @@
             "flags": {},
             "order": 8,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "BasicGuider"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -1749,12 +1760,7 @@
                   12
                 ]
               }
-            ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "BasicGuider"
-            }
+            ]
           },
           {
             "id": 15,
@@ -1770,6 +1776,11 @@
             "flags": {},
             "order": 3,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "RandomNoise"
+            },
             "inputs": [],
             "outputs": [
               {
@@ -1781,11 +1792,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "RandomNoise"
-            },
             "widgets_values": [
               849840782212615,
               "randomize"
@@ -1809,6 +1815,11 @@
             "flags": {},
             "order": 11,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "MiniMaxH3ImageToVideo"
+            },
             "inputs": [
               {
                 "localized_name": "clip",
@@ -1821,20 +1832,6 @@
                 "name": "vae",
                 "type": "VAE",
                 "link": 190
-              },
-              {
-                "localized_name": "primo fotogramma",
-                "name": "first_frame",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "ultimo fotogramma",
-                "name": "last_frame",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
               },
               {
                 "localized_name": "prompt",
@@ -1871,6 +1868,20 @@
                   "name": "length"
                 },
                 "link": 199
+              },
+              {
+                "localized_name": "primo fotogramma",
+                "name": "first_frame",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": null
+              },
+              {
+                "localized_name": "ultimo fotogramma",
+                "name": "last_frame",
+                "shape": 7,
+                "type": "IMAGE",
+                "link": null
               }
             ],
             "outputs": [
@@ -1891,11 +1902,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "MiniMaxH3ImageToVideo"
-            },
             "widgets_values": [
               "",
               1344,
@@ -1923,6 +1929,18 @@
             "flags": {},
             "order": 4,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "PRISM_DMAD_PDMD_int8.safetensors",
+                  "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD/resolve/main/PRISM_DMAD_PDMD_int8.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "unet_name",
@@ -1944,18 +1962,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "UNETLoader",
-              "models": [
-                {
-                  "name": "PRISM_DMAD_PDMD_int8.safetensors",
-                  "url": "https://huggingface.co/OliviaRossi/Minimax-H3-Hybrid-DMAD-PDMD/resolve/main/PRISM_DMAD_PDMD_int8.safetensors",
-                  "directory": "diffusion_models"
-                }
-              ]
-            },
             "widgets_values": [
               "PRISM_DMAD_PDMD_int8.safetensors",
               "default"
@@ -1979,6 +1985,11 @@
             "flags": {},
             "order": 14,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.33.0",
+              "Node name for S&R": "KSamplerSelect"
+            },
             "inputs": [
               {
                 "localized_name": "nome_sampler",
@@ -2000,11 +2011,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.33.0",
-              "Node name for S&R": "KSamplerSelect"
-            },
             "widgets_values": [
               "euler"
             ],
@@ -2026,6 +2032,11 @@
             "flags": {},
             "order": 5,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "BasicScheduler"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2062,11 +2073,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "BasicScheduler"
-            },
             "widgets_values": [
               "simple",
               8,
@@ -2092,6 +2098,11 @@
             "flags": {},
             "order": 15,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.34.2",
+              "Node name for S&R": "MiniMaxH3SigmaShift"
+            },
             "inputs": [
               {
                 "localized_name": "modello",
@@ -2129,11 +2140,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.34.2",
-              "Node name for S&R": "MiniMaxH3SigmaShift"
-            },
             "widgets_values": [
               12,
               4
@@ -2157,6 +2163,11 @@
             "flags": {},
             "order": 16,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.37.1",
+              "Node name for S&R": "BlockSparseAttention"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2175,11 +2186,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.37.1",
-              "Node name for S&R": "BlockSparseAttention"
-            },
             "widgets_values": [
               "sol-attn",
               1.3,
@@ -2221,6 +2227,11 @@
             },
             "order": 9,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "VAEDecodeAudio"
+            },
             "inputs": [
               {
                 "localized_name": "campioni",
@@ -2245,12 +2256,7 @@
                   240
                 ]
               }
-            ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "VAEDecodeAudio"
-            }
+            ]
           },
           {
             "id": 256,
@@ -2266,6 +2272,11 @@
             "flags": {},
             "order": 17,
             "mode": 0,
+            "properties": {
+              "cnr_id": "ComfyUI-QwenVL-Mod",
+              "ver": "4d88faa7cb9666a5978e0dd8fd3c73d0fb6e0a17",
+              "Node name for S&R": "QwenVL_Unified_PromptEnhancer"
+            },
             "inputs": [
               {
                 "localized_name": "model_name",
@@ -2351,11 +2362,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "ComfyUI-QwenVL-Mod",
-              "ver": "4d88faa7cb9666a5978e0dd8fd3c73d0fb6e0a17",
-              "Node name for S&R": "QwenVL_Unified_PromptEnhancer"
-            },
             "widgets_values": [
               "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
               "",
@@ -2417,6 +2423,11 @@
             "flags": {},
             "order": 18,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.38.1",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2435,11 +2446,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.38.1",
-              "Node name for S&R": "ModelAttentionBackend"
-            },
             "widgets_values": [
               "comfy kitchen attention"
             ],
@@ -2606,46 +2612,6 @@
             "type": "VIDEO"
           },
           {
-            "id": 199,
-            "origin_id": 107,
-            "origin_slot": 1,
-            "target_id": 104,
-            "target_slot": 7,
-            "type": "INT"
-          },
-          {
-            "id": 200,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 104,
-            "target_slot": 5,
-            "type": "INT"
-          },
-          {
-            "id": 201,
-            "origin_id": -10,
-            "origin_slot": 1,
-            "target_id": 104,
-            "target_slot": 6,
-            "type": "INT"
-          },
-          {
-            "id": 206,
-            "origin_id": -10,
-            "origin_slot": 3,
-            "target_id": 111,
-            "target_slot": 0,
-            "type": "FLOAT"
-          },
-          {
-            "id": 221,
-            "origin_id": -10,
-            "origin_slot": 4,
-            "target_id": 6,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
             "id": 225,
             "origin_id": 14,
             "origin_slot": 0,
@@ -2670,14 +2636,6 @@
             "type": "IMAGE"
           },
           {
-            "id": 238,
-            "origin_id": 23,
-            "origin_slot": 0,
-            "target_id": 91,
-            "target_slot": 1,
-            "type": "AUDIO"
-          },
-          {
             "id": 239,
             "origin_id": 10,
             "origin_slot": 0,
@@ -2692,14 +2650,6 @@
             "target_id": -20,
             "target_slot": 2,
             "type": "AUDIO"
-          },
-          {
-            "id": 273,
-            "origin_id": -10,
-            "origin_slot": 5,
-            "target_id": 9,
-            "target_slot": 2,
-            "type": "INT"
           },
           {
             "id": 295,
@@ -2724,6 +2674,118 @@
             "target_id": 9,
             "target_slot": 0,
             "type": "MODEL"
+          },
+          {
+            "id": 540,
+            "origin_id": 255,
+            "origin_slot": 0,
+            "target_id": 206,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 550,
+            "origin_id": 256,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 3,
+            "type": "STRING"
+          },
+          {
+            "id": 557,
+            "origin_id": 6,
+            "origin_slot": 0,
+            "target_id": 257,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 205,
+            "origin_id": 111,
+            "origin_slot": 0,
+            "target_id": 107,
+            "target_slot": 1,
+            "type": "FLOAT"
+          },
+          {
+            "id": 555,
+            "origin_id": 257,
+            "origin_slot": 0,
+            "target_id": 255,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 238,
+            "origin_id": 23,
+            "origin_slot": 0,
+            "target_id": 91,
+            "target_slot": 1,
+            "type": "AUDIO"
+          },
+          {
+            "id": 549,
+            "origin_id": 256,
+            "origin_slot": 0,
+            "target_id": 104,
+            "target_slot": 2,
+            "type": "STRING"
+          },
+          {
+            "id": 199,
+            "origin_id": 107,
+            "origin_slot": 1,
+            "target_id": 104,
+            "target_slot": 5,
+            "type": "INT"
+          },
+          {
+            "id": 200,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 104,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
+            "id": 201,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 104,
+            "target_slot": 4,
+            "type": "INT"
+          },
+          {
+            "id": 541,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 256,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 206,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 111,
+            "target_slot": 0,
+            "type": "FLOAT"
+          },
+          {
+            "id": 221,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 6,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 273,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 9,
+            "target_slot": 2,
+            "type": "INT"
           },
           {
             "id": 453,
@@ -2758,22 +2820,6 @@
             "type": "FLOAT"
           },
           {
-            "id": 540,
-            "origin_id": 255,
-            "origin_slot": 0,
-            "target_id": 206,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 541,
-            "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 256,
-            "target_slot": 1,
-            "type": "STRING"
-          },
-          {
             "id": 542,
             "origin_id": -10,
             "origin_slot": 10,
@@ -2787,6 +2833,14 @@
             "origin_slot": 11,
             "target_id": 256,
             "target_slot": 2,
+            "type": "COMBO"
+          },
+          {
+            "id": 548,
+            "origin_id": -10,
+            "origin_slot": 12,
+            "target_id": 256,
+            "target_slot": 7,
             "type": "COMBO"
           },
           {
@@ -2806,30 +2860,6 @@
             "type": "COMBO"
           },
           {
-            "id": 549,
-            "origin_id": 256,
-            "origin_slot": 0,
-            "target_id": 104,
-            "target_slot": 4,
-            "type": "STRING"
-          },
-          {
-            "id": 550,
-            "origin_id": 256,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 3,
-            "type": "STRING"
-          },
-          {
-            "id": 546,
-            "origin_id": -10,
-            "origin_slot": 16,
-            "target_id": 256,
-            "target_slot": 5,
-            "type": "BOOLEAN"
-          },
-          {
             "id": 547,
             "origin_id": -10,
             "origin_slot": 15,
@@ -2838,36 +2868,12 @@
             "type": "BOOLEAN"
           },
           {
-            "id": 548,
+            "id": 546,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 16,
             "target_id": 256,
-            "target_slot": 7,
-            "type": "COMBO"
-          },
-          {
-            "id": 557,
-            "origin_id": 6,
-            "origin_slot": 0,
-            "target_id": 257,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 205,
-            "origin_id": 111,
-            "origin_slot": 0,
-            "target_id": 107,
-            "target_slot": 0,
-            "type": "FLOAT"
-          },
-          {
-            "id": 555,
-            "origin_id": 257,
-            "origin_slot": 0,
-            "target_id": 255,
-            "target_slot": 0,
-            "type": "MODEL"
+            "target_slot": 5,
+            "type": "BOOLEAN"
           }
         ],
         "extra": {
@@ -2905,6 +2911,19 @@
           ]
         },
         "inputs": [
+          {
+            "id": "a3870639-799c-47a9-bbbf-f3e8894db35b",
+            "name": "frames",
+            "type": "IMAGE",
+            "linkIds": [
+              553
+            ],
+            "localized_name": "frames",
+            "pos": [
+              -255.31389396679714,
+              5385.716401543848
+            ]
+          },
           {
             "id": "20fd32a7-edca-4124-bf57-23e56c481bdb",
             "name": "model",
@@ -2988,19 +3007,6 @@
               -255.31389396679714,
               5365.716401543848
             ]
-          },
-          {
-            "id": "a3870639-799c-47a9-bbbf-f3e8894db35b",
-            "name": "frames",
-            "type": "IMAGE",
-            "linkIds": [
-              553
-            ],
-            "localized_name": "frames",
-            "pos": [
-              -255.31389396679714,
-              5385.716401543848
-            ]
           }
         ],
         "outputs": [
@@ -3034,14 +3040,13 @@
             "flags": {},
             "order": 0,
             "mode": 4,
+            "properties": {
+              "cnr_id": "Auto-TensorRT-RIFE",
+              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
+              "Node name for S&R": "AutoLoadRifeTensorrtModel",
+              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
+            },
             "inputs": [
-              {
-                "localized_name": "custom_config",
-                "name": "custom_config",
-                "shape": 7,
-                "type": "RIFE_RESOLUTION_CONFIG",
-                "link": null
-              },
               {
                 "localized_name": "model",
                 "name": "model",
@@ -3059,6 +3064,13 @@
                   "name": "resolution_profile"
                 },
                 "link": 367
+              },
+              {
+                "localized_name": "custom_config",
+                "name": "custom_config",
+                "shape": 7,
+                "type": "RIFE_RESOLUTION_CONFIG",
+                "link": null
               }
             ],
             "outputs": [
@@ -3071,12 +3083,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "Auto-TensorRT-RIFE",
-              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
-              "Node name for S&R": "AutoLoadRifeTensorrtModel",
-              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
-            },
             "widgets_values": [
               "rife425_ensemble_False_scale_1_sim",
               "fp16",
@@ -3106,6 +3112,12 @@
             "flags": {},
             "order": 3,
             "mode": 4,
+            "properties": {
+              "cnr_id": "Auto-TensorRT-Upscaler",
+              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
+              "Node name for S&R": "LoadUpscalerTensorrtModel",
+              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -3136,12 +3148,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "Auto-TensorRT-Upscaler",
-              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
-              "Node name for S&R": "LoadUpscalerTensorrtModel",
-              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
-            },
             "widgets_values": [
               "2xLexicaRRDBNet",
               "fp16",
@@ -3169,6 +3175,12 @@
             "flags": {},
             "order": 2,
             "mode": 4,
+            "properties": {
+              "cnr_id": "Auto-TensorRT-Upscaler",
+              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
+              "Node name for S&R": "UpscalerTensorrt",
+              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+            },
             "inputs": [
               {
                 "localized_name": "images",
@@ -3211,12 +3223,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "Auto-TensorRT-Upscaler",
-              "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
-              "Node name for S&R": "UpscalerTensorrt",
-              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
-            },
             "widgets_values": [
               "1080p",
               2,
@@ -3246,6 +3252,12 @@
             "flags": {},
             "order": 1,
             "mode": 4,
+            "properties": {
+              "cnr_id": "Auto-TensorRT-RIFE",
+              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
+              "Node name for S&R": "AutoRifeTensorrt",
+              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
+            },
             "inputs": [
               {
                 "localized_name": "frames",
@@ -3260,13 +3272,6 @@
                 "link": 332
               },
               {
-                "localized_name": "interpolation_states",
-                "name": "interpolation_states",
-                "shape": 7,
-                "type": "INTERPOLATION_STATES",
-                "link": null
-              },
-              {
                 "localized_name": "multiplier",
                 "name": "multiplier",
                 "type": "INT",
@@ -3274,6 +3279,13 @@
                   "name": "multiplier"
                 },
                 "link": 368
+              },
+              {
+                "localized_name": "interpolation_states",
+                "name": "interpolation_states",
+                "shape": 7,
+                "type": "INTERPOLATION_STATES",
+                "link": null
               }
             ],
             "outputs": [
@@ -3286,12 +3298,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "Auto-TensorRT-RIFE",
-              "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
-              "Node name for S&R": "AutoRifeTensorrt",
-              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
-            },
             "widgets_values": [
               100,
               2,
@@ -3354,38 +3360,6 @@
             "type": "UPSCALER_TRT_MODEL"
           },
           {
-            "id": 366,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 176,
-            "target_slot": 1,
-            "type": "COMBO"
-          },
-          {
-            "id": 371,
-            "origin_id": -10,
-            "origin_slot": 3,
-            "target_id": 186,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 373,
-            "origin_id": -10,
-            "origin_slot": 5,
-            "target_id": 185,
-            "target_slot": 2,
-            "type": "COMBO"
-          },
-          {
-            "id": 374,
-            "origin_id": -10,
-            "origin_slot": 6,
-            "target_id": 185,
-            "target_slot": 3,
-            "type": "INT"
-          },
-          {
             "id": 530,
             "origin_id": 185,
             "origin_slot": 0,
@@ -3404,32 +3378,64 @@
           {
             "id": 553,
             "origin_id": -10,
-            "origin_slot": 7,
+            "origin_slot": 0,
             "target_id": 185,
             "target_slot": 0,
             "type": "IMAGE"
           },
           {
-            "id": 367,
+            "id": 366,
             "origin_id": -10,
             "origin_slot": 1,
             "target_id": 176,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 367,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 176,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 368,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 177,
             "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 371,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 186,
+            "target_slot": 0,
             "type": "COMBO"
           },
           {
             "id": 372,
             "origin_id": -10,
-            "origin_slot": 4,
+            "origin_slot": 5,
             "target_id": 186,
             "target_slot": 1,
             "type": "INT"
           },
           {
-            "id": 368,
+            "id": 373,
             "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 177,
+            "origin_slot": 6,
+            "target_id": 185,
+            "target_slot": 2,
+            "type": "COMBO"
+          },
+          {
+            "id": 374,
+            "origin_id": -10,
+            "origin_slot": 7,
+            "target_id": 185,
             "target_slot": 3,
             "type": "INT"
           }
@@ -3442,16 +3448,16 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.59.15",
+    "frontendVersion": "1.61.21",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6209213230591555,
+      "scale": 0.8264462809917358,
       "offset": [
-        2720.969069923787,
-        -4000.5321441359615
+        2100.1422609237884,
+        -4205.423681135962
       ]
     }
   },
