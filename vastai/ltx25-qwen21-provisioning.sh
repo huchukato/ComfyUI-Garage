@@ -30,7 +30,6 @@ NODES=(
     "https://github.com/Lightricks/ComfyUI-LTXVideo"
     "https://github.com/domprosys/ComfyUI-LTXVideo-Extra"
     "https://github.com/huchukato/ComfyUI-Upscaler-TensorRT-Auto"
-    "https://github.com/huchukato/ComfyUI-HuggingFace"
     "https://github.com/Koishi-Star/Euler-Smea-Dyn-Sampler"
     "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
     "https://github.com/rgthree/rgthree-comfy"
