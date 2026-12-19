@@ -1,8 +1,8 @@
 {
   "id": "c0033410-f90d-46e0-9e2a-7228d5a7b623",
   "revision": 0,
-  "last_node_id": 277,
-  "last_link_id": 579,
+  "last_node_id": 284,
+  "last_link_id": 599,
   "nodes": [
     {
       "id": 116,
@@ -62,8 +62,8 @@
       "id": 135,
       "type": "MarkdownNote",
       "pos": [
-        -2231.7784139629966,
-        5656.908738670894
+        -2242.3733343730746,
+        5675.427316014645
       ],
       "size": [
         1011.7582107540695,
@@ -89,8 +89,8 @@
       "id": 242,
       "type": "PixaromaMonitor",
       "pos": [
-        -881.6901739035779,
-        4668.490972453125
+        -885,
+        4684.731221648347
       ],
       "size": [
         305,
@@ -116,8 +116,8 @@
       "id": 241,
       "type": "PixaromaRunTimer",
       "pos": [
-        -557.1081426535779,
-        4692.658941203125
+        -534.1120703125,
+        4721.418721648347
       ],
       "size": [
         307,
@@ -133,7 +133,7 @@
         "ver": "a63a793842dfd59013d0df0e749ffd4441678307",
         "Node name for S&R": "PixaromaRunTimer",
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 55172.299999952316
+        "runTimerLastMs": 63387.90000009537
       },
       "inputs": [],
       "outputs": [],
@@ -262,8 +262,8 @@
       "id": 263,
       "type": "PixaromaLoadImageMini",
       "pos": [
-        -1720.6151236190053,
-        4908.367562498418
+        -1730,
+        4900
       ],
       "size": [
         490,
@@ -285,7 +285,8 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            577
+            577,
+            599
           ]
         },
         {
@@ -296,12 +297,12 @@
       ],
       "title": "Last Frame",
       "widgets_values": [
-        "S02_EP11_ThatNightLucia_307_v01.jpg",
+        "41511452.jpg",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "S02_EP11_ThatNightLucia_307_v01.jpg",
+        "image": "41511452.jpg",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -312,8 +313,8 @@
       "id": 226,
       "type": "ComfyUI-PerfectVideoResolution",
       "pos": [
-        -1190.278498273686,
-        4902.550556535907
+        -1210,
+        4910
       ],
       "size": [
         271.712890625,
@@ -390,8 +391,8 @@
       ],
       "widgets_values": [
         "MiniMax H3",
-        "16:9",
-        "Native — 1344×768",
+        "3:4",
+        "Native — 864×1184",
         32,
         false,
         "lanczos",
@@ -401,8 +402,8 @@
       ],
       "widgets_values_named": {
         "model": "MiniMax H3",
-        "aspect_ratio": "16:9",
-        "resolution": "Native — 1344×768",
+        "aspect_ratio": "3:4",
+        "resolution": "Native — 864×1184",
         "divisible_by": 32,
         "upscale": false,
         "upscale_method": "lanczos",
@@ -425,7 +426,7 @@
         106
       ],
       "flags": {},
-      "order": 13,
+      "order": 14,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -477,8 +478,8 @@
       "id": 261,
       "type": "PixaromaLoadImageMini",
       "pos": [
-        -2214.3396442440167,
-        4909.339114021876
+        -2210,
+        4900
       ],
       "size": [
         460,
@@ -500,7 +501,8 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            576
+            576,
+            597
           ]
         },
         {
@@ -513,12 +515,12 @@
       ],
       "title": "First Frame",
       "widgets_values": [
-        "S02_EP11_ThatNightLucia_306_v01.jpg",
+        "41511452.jpg",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "S02_EP11_ThatNightLucia_306_v01.jpg",
+        "image": "41511452.jpg",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -564,15 +566,15 @@
       "id": 105,
       "type": "4c314f31-ecda-4b08-ae98-faaba1bf613f",
       "pos": [
-        -882.412760906492,
-        4894.863148841673
+        -885,
+        5554.268778351653
       ],
       "size": [
-        646.305218066057,
-        694.2747969531247
+        640,
+        350
       ],
       "flags": {},
-      "order": 14,
+      "order": 15,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -588,7 +590,6 @@
         },
         {
           "name": "last_frame",
-          "shape": 7,
           "type": "IMAGE",
           "link": 579
         },
@@ -624,6 +625,14 @@
             "name": "value_1"
           },
           "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 598
         }
       ],
       "outputs": [
@@ -642,21 +651,12 @@
             549,
             571
           ]
-        },
-        {
-          "label": "PROMPT",
-          "name": "output",
-          "type": "*",
-          "links": [
-            565
-          ]
         }
       ],
       "widgets_values": [
         "",
         1344,
         624274085956692,
-        "__mmh3/nsfw/act/oral__",
         5,
         "PRISM_DMAD_PDMD_int8.safetensors",
         8,
@@ -664,18 +664,12 @@
         "beta57",
         12,
         3,
-        "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
-        "MiniMax › NSFW FL2VA",
-        "5s",
-        "None",
-        false,
-        true
+        ""
       ],
       "widgets_values_named": {
         "width": "",
         "height": 1344,
         "noise_seed": 624274085956692,
-        "prompt": "__mmh3/nsfw/act/oral__",
         "value_1": 5,
         "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
         "steps": 8,
@@ -683,15 +677,10 @@
         "scheduler": "beta57",
         "shift_video": 12,
         "shift_audio": 3,
-        "model_name": "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
-        "preset_prompt": "MiniMax › NSFW FL2VA",
-        "duration": "5s",
-        "camera_tag": "None",
-        "passthrough": false,
-        "keep_last_prompt": true
+        "prompt": ""
       },
-      "color": "#2f7fc0",
-      "bgcolor": "#26323b"
+      "color": "#6a3fcf",
+      "bgcolor": "#2f283e"
     },
     {
       "id": 253,
@@ -705,7 +694,7 @@
         220.77407256080824
       ],
       "flags": {},
-      "order": 15,
+      "order": 16,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -880,55 +869,11 @@
       "bgcolor": "#335"
     },
     {
-      "id": 272,
-      "type": "PixaromaShowText",
-      "pos": [
-        -880,
-        5660
-      ],
-      "size": [
-        647.800367569173,
-        559.4859068767191
-      ],
-      "flags": {},
-      "order": 17,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
-        "Node name for S&R": "PixaromaShowText",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
-      },
-      "inputs": [
-        {
-          "name": "source",
-          "type": "*",
-          "link": 565
-        }
-      ],
-      "outputs": [
-        {
-          "name": "text",
-          "type": "STRING",
-          "links": []
-        }
-      ],
-      "title": "Qwen Generated Prompt",
-      "widgets_values": [
-        "How the reference pictures align with the target video — Picture 1 (from [Shot 1]) aligns with the 0.00-second mark of the target video; Picture 2 (from [Shot 1]) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] A cinematic, low-angle close-up captures a woman with dark curly hair and a brown leather dress kneeling on a blue-lit carpeted floor, her eyes locked on the camera as she takes a man’s erect penis into her mouth. The man, seen from behind in a dark leather jacket, stands still as she begins to move her head slowly back and forth, her lips sealing around the glans and moving rhythmically down the shaft. Her right hand grips the base of the penis, fingers pressing into the skin, while her left hand strokes the shaft with slow, deliberate pressure. Saliva glistens on her lips and the tip of the penis as she deepens her intake, her tongue flicking against the sensitive underside. The camera slowly pushes in, tightening the frame around her face and the man’s lower torso, emphasizing the intimacy of the moment. Her breathing quickens, chest rising and falling with each motion, and her eyes remain fixed forward, unblinking. The man’s hand rests lightly on her shoulder, his fingers pressing into her skin as he watches her work. The lighting remains cool and moody, casting soft shadows across her face and highlighting the sheen of sweat on her skin. As the clip progresses, her movements become more fluid, her head bobbing in a steady, hypnotic rhythm, her lips parting slightly to reveal the tip of the penis before sealing around it again. The camera continues its slow push, bringing the viewer closer to the action, the focus sharpening on the contact between her lips and the penis. By the final second, she is fully immersed in the act, her body leaning forward slightly, her hand gripping tighter as she takes the penis deeper into her mouth. The man’s hand shifts slightly, his fingers tightening on her shoulder as he feels her movements intensify. The scene ends with her still in motion, her head tilted back, her eyes still locked on the camera, the camera now fully framed on her face and the man’s lower body, capturing the raw, unbroken intensity of the moment.\n\noverall_soundscape: The room is quiet except for the soft rustle of fabric as she moves, the wet slap of lips against skin, and the low, rhythmic sound of her breathing. A faint hum of distant traffic filters through the open window, blending with the subtle creak of the floor beneath her knees.\n\nnon_diegetic_music: N/A"
-      ],
-      "widgets_values_named": {
-        "text": "How the reference pictures align with the target video — Picture 1 (from [Shot 1]) aligns with the 0.00-second mark of the target video; Picture 2 (from [Shot 1]) aligns with the 5.00-second mark of the target video.\n\nintegrated_multimodal_description: [Shot 1] A cinematic, low-angle close-up captures a woman with dark curly hair and a brown leather dress kneeling on a blue-lit carpeted floor, her eyes locked on the camera as she takes a man’s erect penis into her mouth. The man, seen from behind in a dark leather jacket, stands still as she begins to move her head slowly back and forth, her lips sealing around the glans and moving rhythmically down the shaft. Her right hand grips the base of the penis, fingers pressing into the skin, while her left hand strokes the shaft with slow, deliberate pressure. Saliva glistens on her lips and the tip of the penis as she deepens her intake, her tongue flicking against the sensitive underside. The camera slowly pushes in, tightening the frame around her face and the man’s lower torso, emphasizing the intimacy of the moment. Her breathing quickens, chest rising and falling with each motion, and her eyes remain fixed forward, unblinking. The man’s hand rests lightly on her shoulder, his fingers pressing into her skin as he watches her work. The lighting remains cool and moody, casting soft shadows across her face and highlighting the sheen of sweat on her skin. As the clip progresses, her movements become more fluid, her head bobbing in a steady, hypnotic rhythm, her lips parting slightly to reveal the tip of the penis before sealing around it again. The camera continues its slow push, bringing the viewer closer to the action, the focus sharpening on the contact between her lips and the penis. By the final second, she is fully immersed in the act, her body leaning forward slightly, her hand gripping tighter as she takes the penis deeper into her mouth. The man’s hand shifts slightly, his fingers tightening on her shoulder as he feels her movements intensify. The scene ends with her still in motion, her head tilted back, her eyes still locked on the camera, the camera now fully framed on her face and the man’s lower body, capturing the raw, unbroken intensity of the moment.\n\noverall_soundscape: The room is quiet except for the soft rustle of fabric as she moves, the wet slap of lips against skin, and the low, rhythmic sound of her breathing. A faint hum of distant traffic filters through the open window, blending with the subtle creak of the floor beneath her knees.\n\nnon_diegetic_music: N/A"
-      },
-      "color": "#1f9eb2",
-      "bgcolor": "#233639"
-    },
-    {
       "id": 274,
       "type": "PixaromaSeed",
       "pos": [
-        -1185.8558859259022,
-        5360.873445886293
+        -1200,
+        5370
       ],
       "size": [
         270.0892968750002,
@@ -941,7 +886,7 @@
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSeed",
-        "seedState": "{\"seed\":8807723808544715,\"mode\":\"fixed\",\"compact\":false,\"digits\":16}"
+        "seedState": "{\"seed\":8807723808544715,\"mode\":\"random\",\"compact\":false,\"digits\":16}"
       },
       "inputs": [],
       "outputs": [
@@ -956,7 +901,7 @@
       "widgets_values": [
         {
           "seed": 8807723808544715,
-          "mode": "fixed",
+          "mode": "random",
           "compact": false,
           "digits": 16
         }
@@ -964,13 +909,13 @@
       "widgets_values_named": {
         "seed_ui": {
           "seed": 8807723808544715,
-          "mode": "fixed",
+          "mode": "random",
           "compact": false,
           "digits": 16
         }
       },
-      "color": "#2f7fc0",
-      "bgcolor": "#26323b"
+      "color": "#6a3fcf",
+      "bgcolor": "#2f283e"
     },
     {
       "id": 276,
@@ -984,7 +929,7 @@
         954.0538593749998
       ],
       "flags": {},
-      "order": 16,
+      "order": 17,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -992,15 +937,15 @@
         "Node name for S&R": "PixaromaSaveVideo",
         "saveVideoState": "{\"version\":1,\"folder\":\"MMH3\",\"pattern\":\"FL2VA_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
         "pixSvLastRun": {
-          "filename": "FL2VA_2026-12-04_010.mp4",
+          "filename": "FL2VA_2026-12-19_005.mp4",
           "subfolder": "MMH3",
           "type": "output",
           "token": "",
           "status": {
             "saved": 1,
             "folder": "/workspace/runpod-slim/ComfyUI/output/MMH3",
-            "w": 1344,
-            "h": 768,
+            "w": 832,
+            "h": 1216,
             "frames": 124,
             "fps": 24,
             "duration": 5.17,
@@ -1044,6 +989,95 @@
       },
       "color": "#1f9eb2",
       "bgcolor": "#233639"
+    },
+    {
+      "id": 284,
+      "type": "QwenVL_Unified",
+      "pos": [
+        -890,
+        4900
+      ],
+      "size": [
+        640,
+        578
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-QwenVL-Mod",
+        "ver": "4792f39b92b8179dfca1ad8b4ea59d57d178c40f",
+        "Node name for S&R": "QwenVL_Unified"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 597
+        },
+        {
+          "name": "image2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 599
+        },
+        {
+          "name": "image3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "video",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "PROMPT",
+          "type": "STRING",
+          "links": [
+            598
+          ]
+        }
+      ],
+      "widgets_values": [
+        "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
+        "MiniMax › NSFW FL2VA Loop",
+        "None",
+        "None",
+        "",
+        8192,
+        false,
+        2324968078,
+        "randomize",
+        false,
+        false,
+        16,
+        "5s",
+        ""
+      ],
+      "widgets_values_named": {
+        "model_name": "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
+        "preset_prompt": "MiniMax › NSFW FL2VA Loop",
+        "camera_tag": "None",
+        "style_tag": "None",
+        "prompt": "",
+        "max_tokens": 8192,
+        "keep_model_loaded": false,
+        "seed": 2324968078,
+        "control_after_generate": "randomize",
+        "keep_last_prompt": false,
+        "passthrough": false,
+        "frame_count": 16,
+        "duration": "5s",
+        "forge_face": ""
+      },
+      "color": "#181827",
+      "bgcolor": "#10101b"
     }
   ],
   "links": [
@@ -1072,12 +1106,12 @@
       "IMAGE"
     ],
     [
-      565,
+      532,
       105,
-      2,
-      272,
       0,
-      "*"
+      253,
+      0,
+      "IMAGE"
     ],
     [
       576,
@@ -1096,20 +1130,20 @@
       "IMAGE"
     ],
     [
-      549,
-      105,
-      1,
-      126,
-      2,
-      "AUDIO"
-    ],
-    [
       551,
       262,
       4,
       126,
       1,
       "STRING"
+    ],
+    [
+      549,
+      105,
+      1,
+      126,
+      2,
+      "AUDIO"
     ],
     [
       571,
@@ -1168,11 +1202,27 @@
       "INT"
     ],
     [
-      532,
+      598,
+      284,
+      0,
       105,
+      6,
+      "STRING"
+    ],
+    [
+      597,
+      261,
       0,
-      253,
+      284,
       0,
+      "IMAGE"
+    ],
+    [
+      599,
+      263,
+      0,
+      284,
+      1,
       "IMAGE"
     ]
   ],
@@ -1209,8 +1259,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 27,
-          "lastNodeId": 277,
-          "lastLinkId": 579,
+          "lastNodeId": 284,
+          "lastLinkId": 599,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1219,8 +1269,8 @@
         "inputNode": {
           "id": -10,
           "bounding": [
-            -2560,
-            4720,
+            -2666.6912385647047,
+            4742.217524920191,
             147.9609375,
             428
           ]
@@ -1240,12 +1290,11 @@
             "name": "first_frame",
             "type": "IMAGE",
             "linkIds": [
-              195,
-              540
+              195
             ],
             "pos": [
-              -2436.0390625,
-              5064
+              -2518.7302737339287,
+              4772.217538825323
             ]
           },
           {
@@ -1257,8 +1306,8 @@
               541
             ],
             "pos": [
-              -2436.0390625,
-              5084
+              -2518.7302737339287,
+              4792.217513891983
             ]
           },
           {
@@ -1269,8 +1318,8 @@
               200
             ],
             "pos": [
-              -2436.0390625,
-              4744
+              -2518.7302737339287,
+              4812.217540263785
             ]
           },
           {
@@ -1281,8 +1330,8 @@
               201
             ],
             "pos": [
-              -2436.0390625,
-              4764
+              -2518.7302737339287,
+              4832.217566635585
             ]
           },
           {
@@ -1293,20 +1342,8 @@
               566
             ],
             "pos": [
-              -2436.0390625,
-              4784
-            ]
-          },
-          {
-            "id": "d7302ca7-24ed-44c4-8ac9-736540dab7fb",
-            "name": "prompt",
-            "type": "STRING",
-            "linkIds": [
-              539
-            ],
-            "pos": [
-              -2436.0390625,
-              4804
+              -2518.7302737339287,
+              4852.217541702246
             ]
           },
           {
@@ -1318,8 +1355,8 @@
             ],
             "label": "duration",
             "pos": [
-              -2436.0390625,
-              4824
+              -2518.7302737339287,
+              4876.217573348407
             ]
           },
           {
@@ -1330,8 +1367,8 @@
               221
             ],
             "pos": [
-              -2436.0390625,
-              4844
+              -2518.7302737339287,
+              4904.217558963789
             ]
           },
           {
@@ -1342,8 +1379,8 @@
               277
             ],
             "pos": [
-              -2436.0390625,
-              4864
+              -2518.7302737339287,
+              4932.21754457917
             ]
           },
           {
@@ -1354,8 +1391,8 @@
               463
             ],
             "pos": [
-              -2436.0390625,
-              4884
+              -2518.7302737339287,
+              4960.217530194551
             ]
           },
           {
@@ -1366,8 +1403,8 @@
               466
             ],
             "pos": [
-              -2436.0390625,
-              4904
+              -2518.7302737339287,
+              4988.2175671150735
             ]
           },
           {
@@ -1378,8 +1415,8 @@
               467
             ],
             "pos": [
-              -2436.0390625,
-              4924
+              -2518.7302737339287,
+              5016.217604035594
             ]
           },
           {
@@ -1390,80 +1427,20 @@
               468
             ],
             "pos": [
-              -2436.0390625,
-              4944
+              -2518.7302737339287,
+              5044.217538345835
             ]
           },
           {
-            "id": "cff1d9d9-78d9-42db-a60c-91569edd8fbb",
-            "name": "model_name",
-            "type": "COMBO",
+            "id": "dd3b8827-3c71-4bd0-bf4e-b9a905aaab6a",
+            "name": "prompt",
+            "type": "STRING",
             "linkIds": [
-              544
+              592
             ],
             "pos": [
-              -2436.0390625,
-              4964
-            ]
-          },
-          {
-            "id": "6fdbf1c8-7491-406c-918e-ea44bdc3f93c",
-            "name": "preset_prompt",
-            "type": "COMBO",
-            "linkIds": [
-              545
-            ],
-            "pos": [
-              -2436.0390625,
-              4984
-            ]
-          },
-          {
-            "id": "c3127a7a-27b2-4859-8667-9531eb1f6fe8",
-            "name": "duration",
-            "type": "COMBO",
-            "linkIds": [
-              547
-            ],
-            "pos": [
-              -2436.0390625,
-              5004
-            ]
-          },
-          {
-            "id": "5e93fc28-736d-4296-ad8c-b49783687673",
-            "name": "camera_tag",
-            "type": "COMBO",
-            "linkIds": [
-              546
-            ],
-            "pos": [
-              -2436.0390625,
-              5024
-            ]
-          },
-          {
-            "id": "0cb95ef5-3a08-48bf-ab4e-c6db80ae8802",
-            "name": "passthrough",
-            "type": "BOOLEAN",
-            "linkIds": [
-              548
-            ],
-            "pos": [
-              -2436.0390625,
-              5044
-            ]
-          },
-          {
-            "id": "bc6d49f3-7223-4282-b4d0-90686959a7e9",
-            "name": "keep_last_prompt",
-            "type": "BOOLEAN",
-            "linkIds": [
-              568
-            ],
-            "pos": [
-              -2436.0390625,
-              5104
+              -2518.7302737339287,
+              5068.217518686856
             ]
           }
         ],
@@ -1476,8 +1453,8 @@
               464
             ],
             "pos": [
-              714,
-              4834
+              690,
+              4840.0000171017155
             ]
           },
           {
@@ -1488,21 +1465,8 @@
               240
             ],
             "pos": [
-              714,
-              4854
-            ]
-          },
-          {
-            "id": "bf2430c2-d99d-47e7-8c9c-43c333e30000",
-            "name": "output",
-            "type": "*",
-            "linkIds": [
-              543
-            ],
-            "label": "PROMPT",
-            "pos": [
-              714,
-              4874
+              690,
+              4859.999994299428
             ]
           }
         ],
@@ -1777,7 +1741,7 @@
                 "widget": {
                   "name": "prompt"
                 },
-                "link": 542
+                "link": 592
               },
               {
                 "localized_name": "larghezza",
@@ -2384,162 +2348,6 @@
             "bgcolor": "#335"
           },
           {
-            "id": 255,
-            "type": "QwenVL_Unified",
-            "pos": [
-              -2042.1527716588553,
-              4108.793615907644
-            ],
-            "size": [
-              400,
-              412
-            ],
-            "flags": {},
-            "order": 16,
-            "mode": 0,
-            "properties": {
-              "cnr_id": "ComfyUI-QwenVL-Mod",
-              "ver": "10fc389f110753e3bf112fe9b1ca7201719728da",
-              "Node name for S&R": "QwenVL_Unified",
-              "aux_id": "huchukato/ComfyUI-QwenVL-Mod"
-            },
-            "inputs": [
-              {
-                "localized_name": "model_name",
-                "name": "model_name",
-                "type": "COMBO",
-                "widget": {
-                  "name": "model_name"
-                },
-                "link": 544
-              },
-              {
-                "localized_name": "preset_prompt",
-                "name": "preset_prompt",
-                "type": "COMBO",
-                "widget": {
-                  "name": "preset_prompt"
-                },
-                "link": 545
-              },
-              {
-                "localized_name": "camera_tag",
-                "name": "camera_tag",
-                "type": "COMBO",
-                "widget": {
-                  "name": "camera_tag"
-                },
-                "link": 546
-              },
-              {
-                "localized_name": "prompt",
-                "name": "prompt",
-                "type": "STRING",
-                "widget": {
-                  "name": "prompt"
-                },
-                "link": 539
-              },
-              {
-                "localized_name": "keep_last_prompt",
-                "name": "keep_last_prompt",
-                "type": "BOOLEAN",
-                "widget": {
-                  "name": "keep_last_prompt"
-                },
-                "link": 568
-              },
-              {
-                "localized_name": "passthrough",
-                "name": "passthrough",
-                "type": "BOOLEAN",
-                "widget": {
-                  "name": "passthrough"
-                },
-                "link": 548
-              },
-              {
-                "localized_name": "image",
-                "name": "image",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": 540
-              },
-              {
-                "localized_name": "image2",
-                "name": "image2",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": 541
-              },
-              {
-                "localized_name": "image3",
-                "name": "image3",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "video",
-                "name": "video",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "duration",
-                "name": "duration",
-                "shape": 7,
-                "type": "COMBO",
-                "widget": {
-                  "name": "duration"
-                },
-                "link": 547
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "RESPONSE",
-                "name": "RESPONSE",
-                "type": "STRING",
-                "links": [
-                  542,
-                  543
-                ]
-              }
-            ],
-            "widgets_values": [
-              "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
-              "IMG › Detailed",
-              "None",
-              "",
-              8192,
-              false,
-              3022304167,
-              "randomize",
-              false,
-              false,
-              16,
-              "5s"
-            ],
-            "widgets_values_named": {
-              "model_name": "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
-              "preset_prompt": "IMG › Detailed",
-              "camera_tag": "None",
-              "prompt": "",
-              "max_tokens": 8192,
-              "keep_model_loaded": false,
-              "seed": 3022304167,
-              "control_after_generate": "randomize",
-              "keep_last_prompt": false,
-              "passthrough": false,
-              "frame_count": 16,
-              "duration": "5s"
-            },
-            "color": "#0d9489",
-            "bgcolor": "#134e4a"
-          },
-          {
             "id": 23,
             "type": "VAEDecodeAudio",
             "pos": [
@@ -2597,7 +2405,7 @@
               58
             ],
             "flags": {},
-            "order": 17,
+            "order": 16,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2852,12 +2660,12 @@
             "type": "AUDIO"
           },
           {
-            "id": 543,
-            "origin_id": 255,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 2,
-            "type": "STRING"
+            "id": 199,
+            "origin_id": 107,
+            "origin_slot": 1,
+            "target_id": 104,
+            "target_slot": 5,
+            "type": "INT"
           },
           {
             "id": 205,
@@ -2876,22 +2684,6 @@
             "type": "MODEL"
           },
           {
-            "id": 542,
-            "origin_id": 255,
-            "origin_slot": 0,
-            "target_id": 104,
-            "target_slot": 2,
-            "type": "STRING"
-          },
-          {
-            "id": 199,
-            "origin_id": 107,
-            "origin_slot": 1,
-            "target_id": 104,
-            "target_slot": 5,
-            "type": "INT"
-          },
-          {
             "id": 195,
             "origin_id": -10,
             "origin_slot": 0,
@@ -2900,26 +2692,10 @@
             "type": "IMAGE"
           },
           {
-            "id": 540,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 255,
-            "target_slot": 6,
-            "type": "IMAGE"
-          },
-          {
             "id": 196,
             "origin_id": -10,
             "origin_slot": 1,
             "target_id": 104,
-            "target_slot": 7,
-            "type": "IMAGE"
-          },
-          {
-            "id": 541,
-            "origin_id": -10,
-            "origin_slot": 1,
-            "target_id": 255,
             "target_slot": 7,
             "type": "IMAGE"
           },
@@ -2948,17 +2724,9 @@
             "type": "INT"
           },
           {
-            "id": 539,
-            "origin_id": -10,
-            "origin_slot": 5,
-            "target_id": 255,
-            "target_slot": 3,
-            "type": "STRING"
-          },
-          {
             "id": 206,
             "origin_id": -10,
-            "origin_slot": 6,
+            "origin_slot": 5,
             "target_id": 111,
             "target_slot": 0,
             "type": "FLOAT"
@@ -2966,7 +2734,7 @@
           {
             "id": 221,
             "origin_id": -10,
-            "origin_slot": 7,
+            "origin_slot": 6,
             "target_id": 6,
             "target_slot": 0,
             "type": "COMBO"
@@ -2974,7 +2742,7 @@
           {
             "id": 277,
             "origin_id": -10,
-            "origin_slot": 8,
+            "origin_slot": 7,
             "target_id": 9,
             "target_slot": 2,
             "type": "INT"
@@ -2982,7 +2750,7 @@
           {
             "id": 463,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 8,
             "target_id": 202,
             "target_slot": 0,
             "type": "COMBO"
@@ -2990,7 +2758,7 @@
           {
             "id": 466,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 9,
             "target_id": 9,
             "target_slot": 1,
             "type": "COMBO"
@@ -2998,7 +2766,7 @@
           {
             "id": 467,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 10,
             "target_id": 203,
             "target_slot": 1,
             "type": "FLOAT"
@@ -3006,58 +2774,18 @@
           {
             "id": 468,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 11,
             "target_id": 203,
             "target_slot": 2,
             "type": "FLOAT"
           },
           {
-            "id": 544,
+            "id": 592,
             "origin_id": -10,
-            "origin_slot": 13,
-            "target_id": 255,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 545,
-            "origin_id": -10,
-            "origin_slot": 14,
-            "target_id": 255,
-            "target_slot": 1,
-            "type": "COMBO"
-          },
-          {
-            "id": 547,
-            "origin_id": -10,
-            "origin_slot": 15,
-            "target_id": 255,
-            "target_slot": 10,
-            "type": "COMBO"
-          },
-          {
-            "id": 546,
-            "origin_id": -10,
-            "origin_slot": 16,
-            "target_id": 255,
+            "origin_slot": 12,
+            "target_id": 104,
             "target_slot": 2,
-            "type": "COMBO"
-          },
-          {
-            "id": 548,
-            "origin_id": -10,
-            "origin_slot": 17,
-            "target_id": 255,
-            "target_slot": 5,
-            "type": "BOOLEAN"
-          },
-          {
-            "id": 568,
-            "origin_id": -10,
-            "origin_slot": 18,
-            "target_id": 255,
-            "target_slot": 4,
-            "type": "BOOLEAN"
+            "type": "STRING"
           }
         ],
         "extra": {
@@ -3069,8 +2797,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 27,
-          "lastNodeId": 277,
-          "lastLinkId": 579,
+          "lastNodeId": 284,
+          "lastLinkId": 599,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3638,10 +3366,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 1,
+      "scale": 0.6830134553650706,
       "offset": [
-        1955.862580137261,
-        -4635.617393015257
+        2949.1003908864977,
+        -4390.991183200581
       ]
     }
   },
@@ -3655,6 +3383,7 @@
   "version": 0.4,
   "seed_widgets": {
     "105": 2,
-    "274": 1
+    "274": 1,
+    "284": 7
   }
 }

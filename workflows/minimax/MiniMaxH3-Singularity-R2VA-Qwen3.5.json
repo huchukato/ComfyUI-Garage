@@ -1,8 +1,8 @@
 {
   "id": "b25965af-2005-4e6d-b188-e9c5ea0224c8",
   "revision": 0,
-  "last_node_id": 286,
-  "last_link_id": 646,
+  "last_node_id": 287,
+  "last_link_id": 652,
   "nodes": [
     {
       "id": 126,
@@ -16,7 +16,7 @@
         334
       ],
       "flags": {},
-      "order": 23,
+      "order": 24,
       "mode": 4,
       "properties": {
         "cnr_id": "comfyui-videohelpersuite",
@@ -328,7 +328,7 @@
         224.75404880424503
       ],
       "flags": {},
-      "order": 24,
+      "order": 25,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -411,15 +411,15 @@
       "id": 105,
       "type": "4c314f31-ecda-4b08-ae98-faaba1bf613f",
       "pos": [
-        -870,
-        4830
+        -887.146463769227,
+        5617.240584932625
       ],
       "size": [
-        645.5906928897512,
-        811.6844322743646
+        663.3486764303079,
+        480
       ],
       "flags": {},
-      "order": 22,
+      "order": 23,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -510,6 +510,14 @@
             "name": "strength_model"
           },
           "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 648
         }
       ],
       "outputs": [
@@ -527,14 +535,6 @@
           "links": [
             242,
             626
-          ]
-        },
-        {
-          "label": "PROMPT",
-          "name": "output",
-          "type": "*",
-          "links": [
-            570
           ]
         },
         {
@@ -564,7 +564,6 @@
         "[SBJ1] apre il vestito di [SBJ2] e le afferra entrambi i seni. [KISS]",
         1344,
         662541240765331,
-        "[MATCHREF1] match the first reference picture's art style exactly — same illustration, linework and cel-shading; the remaining reference images contribute content only, not style, \n(S1) is Catwoman\n__pmp/rndm/lctns__, __mmh3/nsfw/act/breastplay__",
         5,
         "PRISM_DMAD_PDMD_int8.safetensors",
         8,
@@ -572,21 +571,15 @@
         "beta57",
         12,
         3,
-        "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
-        "MiniMax › NSFW R2VA",
-        "5s",
-        "None",
-        false,
-        false,
         1,
         "mmh3-cinematic-lora-v2.safetensors",
-        1
+        1,
+        ""
       ],
       "widgets_values_named": {
         "width": "[SBJ1] apre il vestito di [SBJ2] e le afferra entrambi i seni. [KISS]",
         "height": 1344,
         "noise_seed": 662541240765331,
-        "prompt": "[MATCHREF1] match the first reference picture's art style exactly — same illustration, linework and cel-shading; the remaining reference images contribute content only, not style, \n(S1) is Catwoman\n__pmp/rndm/lctns__, __mmh3/nsfw/act/breastplay__",
         "value_1": 5,
         "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
         "steps": 8,
@@ -594,18 +587,13 @@
         "scheduler": "beta57",
         "shift_video": 12,
         "shift_audio": 3,
-        "model_name": "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
-        "preset_prompt": "MiniMax › NSFW R2VA",
-        "duration": "5s",
-        "camera_tag": "None",
-        "passthrough": false,
-        "keep_last_prompt": false,
         "selection.tau": 1,
         "lora_name": "mmh3-cinematic-lora-v2.safetensors",
-        "strength_model": 1
+        "strength_model": 1,
+        "prompt": ""
       },
-      "color": "#2a363b",
-      "bgcolor": "#3f5159"
+      "color": "#6a5fd3",
+      "bgcolor": "#2f2d3e"
     },
     {
       "id": 220,
@@ -794,7 +782,8 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            560
+            560,
+            650
           ]
         },
         {
@@ -843,7 +832,8 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            630
+            630,
+            649
           ]
         },
         {
@@ -856,12 +846,12 @@
       ],
       "title": "Reference 1",
       "widgets_values": [
-        "Qwen21_2026-12-12_001_.jpg",
+        "Qwen21_2026-10-24_008%.jpg",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "Qwen21_2026-12-12_001_.jpg",
+        "image": "Qwen21_2026-10-24_008%.jpg",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -894,7 +884,8 @@
           "name": "video_frames",
           "type": "IMAGE",
           "links": [
-            589
+            589,
+            652
           ]
         },
         {
@@ -962,8 +953,8 @@
         5600
       ],
       "size": [
-        251.83801423231216,
-        165
+        247,
+        182.1489103829481
       ],
       "flags": {},
       "order": 12,
@@ -984,7 +975,9 @@
             "ng:32"
           ],
           "sort": "color",
-          "restriction": "any"
+          "restriction": "any",
+          "nested": "follow",
+          "height": 182
         }
       },
       "inputs": [],
@@ -1003,7 +996,8 @@
           ],
           "sort": "color",
           "restriction": "any",
-          "nested": "follow"
+          "nested": "follow",
+          "height": 182
         }
       ],
       "widgets_values_named": {
@@ -1019,55 +1013,12 @@
           ],
           "sort": "color",
           "restriction": "any",
-          "nested": "follow"
+          "nested": "follow",
+          "height": 182
         }
       },
       "color": "#1f9e6a",
       "bgcolor": "#23362f"
-    },
-    {
-      "id": 265,
-      "type": "PixaromaShowText",
-      "pos": [
-        -864.4099929153379,
-        5695.021788999975
-      ],
-      "size": [
-        645.900469053548,
-        505.64076980640675
-      ],
-      "flags": {},
-      "order": 25,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
-        "Node name for S&R": "PixaromaShowText",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
-      },
-      "inputs": [
-        {
-          "name": "source",
-          "type": "*",
-          "link": 570
-        }
-      ],
-      "outputs": [
-        {
-          "name": "text",
-          "type": "STRING",
-          "links": null
-        }
-      ],
-      "title": "Qwen Generated Prompt",
-      "widgets_values": [
-        "subject_definitions:\n<Subject 1> is a voluptuous woman with short black hair, piercing blue eyes, and a confident, alluring expression, wearing a tight black latex bodysuit with a high collar and zipper, cat-ear headpiece, and orange-tinted goggles resting on her forehead.\n<Picture 1> is a character sheet displaying front, side, and back views alongside three facial expressions, rendered in a clean, polished anime-manga illustration style with smooth cel-shading and glossy highlights.\n<Video 1> is a close-up, intimate shot of the woman in a dimly lit bookstore, focusing on her upper body and face as she interacts with her own body.\n<Environment>: A quiet, atmospheric bookstore aisle lined with tall shelves of leather-bound books; warm, low-key lighting filters through a nearby window, casting soft shadows and highlighting the texture of the leather and the woman’s skin.\n<Prop or VFX>: None.\n\nsummary:\nreference generation — a continuous, intimate 10-second scene where the woman, now alone in a dimly lit bookstore aisle, cups and squeezes her breasts, rolling her nipples between her fingers while tilting her head back and emitting soft, contented sighs.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved — her short black hair, blue eyes, black latex bodysuit with high collar and zipper, cat-ear headpiece, orange-tinted goggles, voluptuous figure, and confident expression are all retained with cinematic fidelity.\n\ndetailed_description:\nThe target video uses a soft-focus, intimate anime-manga illustration style with smooth cel-shading and glossy highlights, matching the reference’s polished aesthetic.\n[Shot 1] At 00:00.000, the woman stands in a quiet bookstore aisle, bathed in warm, low-key light filtering through a nearby window. She tilts her head back slightly, eyes half-lidded in pleasure, and brings both gloved hands up to cup her breasts. Her fingers gently squeeze and roll her nipples, causing her to emit a soft, contented sigh. The camera holds a medium close-up, emphasizing the texture of the latex and the sheen on her skin.\n[Shot 2] At 00:04.000, the camera pushes in slightly as she continues to manipulate her breasts with deliberate, sensual motions. Her expression shifts to one of quiet ecstasy, lips parted, breath hitching. The background shelves blur softly into bokeh, keeping focus entirely on her upper body and the subtle play of light across her skin and suit.\n[Shot 3] At 00:08.000, she lets out a longer, deeper sigh, her head tilting further back as her fingers trace slow circles around her nipples. Her blue eyes flutter shut for a moment before opening again, gazing upward with dreamy intensity. The shot lingers on her face and chest, capturing the intimate, private nature of the moment before fading gently.\n\noverall_soundscape:\nSoft ambient bookstore sounds — distant page turns, a faint hum of overhead lights, and the occasional rustle of fabric. Her breathing is audible: slow, rhythmic inhales and soft exhales that grow slightly more labored as she continues. The sighs are warm and intimate, synchronized with her hand movements.\n\nnon_diegetic_music:\n[MUSIC] A gentle, dreamy lo-fi piano track with soft ambient pads, playing at a low volume to underscore the intimacy without overpowering the scene."
-      ],
-      "widgets_values_named": {
-        "text": "subject_definitions:\n<Subject 1> is a voluptuous woman with short black hair, piercing blue eyes, and a confident, alluring expression, wearing a tight black latex bodysuit with a high collar and zipper, cat-ear headpiece, and orange-tinted goggles resting on her forehead.\n<Picture 1> is a character sheet displaying front, side, and back views alongside three facial expressions, rendered in a clean, polished anime-manga illustration style with smooth cel-shading and glossy highlights.\n<Video 1> is a close-up, intimate shot of the woman in a dimly lit bookstore, focusing on her upper body and face as she interacts with her own body.\n<Environment>: A quiet, atmospheric bookstore aisle lined with tall shelves of leather-bound books; warm, low-key lighting filters through a nearby window, casting soft shadows and highlighting the texture of the leather and the woman’s skin.\n<Prop or VFX>: None.\n\nsummary:\nreference generation — a continuous, intimate 10-second scene where the woman, now alone in a dimly lit bookstore aisle, cups and squeezes her breasts, rolling her nipples between her fingers while tilting her head back and emitting soft, contented sighs.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved — her short black hair, blue eyes, black latex bodysuit with high collar and zipper, cat-ear headpiece, orange-tinted goggles, voluptuous figure, and confident expression are all retained with cinematic fidelity.\n\ndetailed_description:\nThe target video uses a soft-focus, intimate anime-manga illustration style with smooth cel-shading and glossy highlights, matching the reference’s polished aesthetic.\n[Shot 1] At 00:00.000, the woman stands in a quiet bookstore aisle, bathed in warm, low-key light filtering through a nearby window. She tilts her head back slightly, eyes half-lidded in pleasure, and brings both gloved hands up to cup her breasts. Her fingers gently squeeze and roll her nipples, causing her to emit a soft, contented sigh. The camera holds a medium close-up, emphasizing the texture of the latex and the sheen on her skin.\n[Shot 2] At 00:04.000, the camera pushes in slightly as she continues to manipulate her breasts with deliberate, sensual motions. Her expression shifts to one of quiet ecstasy, lips parted, breath hitching. The background shelves blur softly into bokeh, keeping focus entirely on her upper body and the subtle play of light across her skin and suit.\n[Shot 3] At 00:08.000, she lets out a longer, deeper sigh, her head tilting further back as her fingers trace slow circles around her nipples. Her blue eyes flutter shut for a moment before opening again, gazing upward with dreamy intensity. The shot lingers on her face and chest, capturing the intimate, private nature of the moment before fading gently.\n\noverall_soundscape:\nSoft ambient bookstore sounds — distant page turns, a faint hum of overhead lights, and the occasional rustle of fabric. Her breathing is audible: slow, rhythmic inhales and soft exhales that grow slightly more labored as she continues. The sighs are warm and intimate, synchronized with her hand movements.\n\nnon_diegetic_music:\n[MUSIC] A gentle, dreamy lo-fi piano track with soft ambient pads, playing at a low volume to underscore the intimacy without overpowering the scene."
-      },
-      "color": "#1f9eb2",
-      "bgcolor": "#233639"
     },
     {
       "id": 266,
@@ -1094,12 +1045,10 @@
       "inputs": [],
       "outputs": [],
       "widgets_values": [
-        "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#3bd172\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}",
-        ""
+        "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#3bd172\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
       "widgets_values_named": {
-        "label_json": "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#3bd172\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}",
-        "label_dom": ""
+        "label_json": "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#3bd172\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       },
       "color": "rgba(0,0,0,0)",
       "bgcolor": "rgba(0,0,0,0)"
@@ -1129,12 +1078,10 @@
       "inputs": [],
       "outputs": [],
       "widgets_values": [
-        "{\"text\":\"T2V+I2V+R2V+V2V + Qwen3.x Prompting + RIFE + Upscale\",\"fontSize\":17,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#818cf8\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.7,\"fontWeight\":\"bold\",\"lineHeight\":1}",
-        ""
+        "{\"text\":\"T2V+I2V+R2V+V2V + Qwen3.x Prompting + RIFE + Upscale\",\"fontSize\":17,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#818cf8\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.7,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
       "widgets_values_named": {
-        "label_json": "{\"text\":\"T2V+I2V+R2V+V2V + Qwen3.x Prompting + RIFE + Upscale\",\"fontSize\":17,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#818cf8\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.7,\"fontWeight\":\"bold\",\"lineHeight\":1}",
-        "label_dom": ""
+        "label_json": "{\"text\":\"T2V+I2V+R2V+V2V + Qwen3.x Prompting + RIFE + Upscale\",\"fontSize\":17,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#818cf8\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.7,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       },
       "color": "rgba(0,0,0,0)",
       "bgcolor": "rgba(0,0,0,0)"
@@ -1234,12 +1181,10 @@
       "inputs": [],
       "outputs": [],
       "widgets_values": [
-        "{\"text\":\"SINGULARITY\",\"fontSize\":44,\"fontFamily\":\"Impact\",\"fontColor\":\"#4ade80\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}",
-        ""
+        "{\"text\":\"SINGULARITY\",\"fontSize\":44,\"fontFamily\":\"Impact\",\"fontColor\":\"#4ade80\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
       "widgets_values_named": {
-        "label_json": "{\"text\":\"SINGULARITY\",\"fontSize\":44,\"fontFamily\":\"Impact\",\"fontColor\":\"#4ade80\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}",
-        "label_dom": ""
+        "label_json": "{\"text\":\"SINGULARITY\",\"fontSize\":44,\"fontFamily\":\"Impact\",\"fontColor\":\"#4ade80\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       },
       "color": "rgba(0,0,0,0)",
       "bgcolor": "rgba(0,0,0,0)"
@@ -1270,7 +1215,8 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            588
+            588,
+            651
           ]
         },
         {
@@ -1386,12 +1332,10 @@
       "inputs": [],
       "outputs": [],
       "widgets_values": [
-        "{\"text\":\"ONE MODEL TO RULE THEM ALL\",\"fontSize\":18,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.9,\"fontWeight\":\"bold\",\"lineHeight\":1}",
-        ""
+        "{\"text\":\"ONE MODEL TO RULE THEM ALL\",\"fontSize\":18,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.9,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
       "widgets_values_named": {
-        "label_json": "{\"text\":\"ONE MODEL TO RULE THEM ALL\",\"fontSize\":18,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.9,\"fontWeight\":\"bold\",\"lineHeight\":1}",
-        "label_dom": ""
+        "label_json": "{\"text\":\"ONE MODEL TO RULE THEM ALL\",\"fontSize\":18,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":6,\"opacity\":0.9,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       },
       "color": "rgba(0,0,0,0)",
       "bgcolor": "rgba(0,0,0,0)"
@@ -1522,7 +1466,7 @@
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSeed",
-        "seedState": "{\"seed\":4326511956632660,\"mode\":\"fixed\",\"compact\":false,\"digits\":16}"
+        "seedState": "{\"seed\":4326511956632660,\"mode\":\"random\",\"compact\":false,\"digits\":16}"
       },
       "inputs": [],
       "outputs": [
@@ -1537,7 +1481,7 @@
       "widgets_values": [
         {
           "seed": 4326511956632660,
-          "mode": "fixed",
+          "mode": "random",
           "compact": false,
           "digits": 16
         }
@@ -1545,13 +1489,105 @@
       "widgets_values_named": {
         "seed_ui": {
           "seed": 4326511956632660,
-          "mode": "fixed",
+          "mode": "random",
           "compact": false,
           "digits": 16
         }
       },
-      "color": "#2f7fc0",
-      "bgcolor": "#26323b"
+      "color": "#6a3fcf",
+      "bgcolor": "#2f283e"
+    },
+    {
+      "id": 287,
+      "type": "QwenVL_Unified",
+      "pos": [
+        -869.6950422509406,
+        4838.461597237159
+      ],
+      "size": [
+        640,
+        598
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-QwenVL-Mod",
+        "ver": "86d200a90e098e73f02c3550240820e4f4fabd39",
+        "Node name for S&R": "QwenVL_Unified"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 649
+        },
+        {
+          "name": "image2",
+          "type": "IMAGE",
+          "link": 650
+        },
+        {
+          "name": "image3",
+          "type": "IMAGE",
+          "link": 651
+        },
+        {
+          "name": "image4",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "video",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 652
+        }
+      ],
+      "outputs": [
+        {
+          "name": "PROMPT",
+          "type": "STRING",
+          "links": [
+            648
+          ]
+        }
+      ],
+      "widgets_values": [
+        "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
+        "MiniMax › NSFW R2VA",
+        "None",
+        "None",
+        "__mmh3/nsf",
+        8192,
+        false,
+        1661609702,
+        "randomize",
+        false,
+        false,
+        16,
+        "5s",
+        ""
+      ],
+      "widgets_values_named": {
+        "model_name": "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
+        "preset_prompt": "MiniMax › NSFW R2VA",
+        "camera_tag": "None",
+        "style_tag": "None",
+        "prompt": "__mmh3/nsf",
+        "max_tokens": 8192,
+        "keep_model_loaded": false,
+        "seed": 1661609702,
+        "control_after_generate": "randomize",
+        "keep_last_prompt": false,
+        "passthrough": false,
+        "frame_count": 16,
+        "duration": "5s",
+        "forge_face": ""
+      },
+      "color": "#181827",
+      "bgcolor": "#10101b"
     }
   ],
   "links": [
@@ -1572,22 +1608,6 @@
       "PIX_IMAGE_INFO"
     ],
     [
-      570,
-      105,
-      2,
-      265,
-      0,
-      "*"
-    ],
-    [
-      576,
-      105,
-      3,
-      268,
-      0,
-      "MODEL"
-    ],
-    [
       625,
       105,
       0,
@@ -1596,12 +1616,12 @@
       "IMAGE"
     ],
     [
-      242,
+      534,
       105,
-      1,
-      126,
-      2,
-      "AUDIO"
+      0,
+      254,
+      0,
+      "IMAGE"
     ],
     [
       561,
@@ -1612,20 +1632,12 @@
       "STRING"
     ],
     [
-      577,
+      242,
       105,
-      4,
-      268,
       1,
-      "VAE"
-    ],
-    [
-      578,
-      105,
-      5,
-      268,
+      126,
       2,
-      "VAE"
+      "AUDIO"
     ],
     [
       626,
@@ -1642,6 +1654,30 @@
       284,
       2,
       "STRING"
+    ],
+    [
+      576,
+      105,
+      2,
+      268,
+      0,
+      "MODEL"
+    ],
+    [
+      577,
+      105,
+      3,
+      268,
+      1,
+      "VAE"
+    ],
+    [
+      578,
+      105,
+      4,
+      268,
+      2,
+      "VAE"
     ],
     [
       630,
@@ -1708,11 +1744,43 @@
       "INT"
     ],
     [
-      534,
+      648,
+      287,
+      0,
       105,
+      11,
+      "STRING"
+    ],
+    [
+      649,
+      259,
       0,
-      254,
+      287,
       0,
+      "IMAGE"
+    ],
+    [
+      650,
+      260,
+      0,
+      287,
+      1,
+      "IMAGE"
+    ],
+    [
+      651,
+      272,
+      0,
+      287,
+      2,
+      "IMAGE"
+    ],
+    [
+      652,
+      263,
+      0,
+      287,
+      4,
       "IMAGE"
     ]
   ],
@@ -1809,8 +1877,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 34,
-          "lastNodeId": 286,
-          "lastLinkId": 646,
+          "lastNodeId": 287,
+          "lastLinkId": 652,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1840,13 +1908,12 @@
             "name": "image",
             "type": "IMAGE",
             "linkIds": [
-              484,
-              597
+              484
             ],
             "label": "ref1",
             "pos": [
-              -2412.0390672139583,
-              4750.000009856459
+              -2412.039076436351,
+              4750.000000520985
             ]
           },
           {
@@ -1854,13 +1921,12 @@
             "name": "image2",
             "type": "IMAGE",
             "linkIds": [
-              485,
-              598
+              485
             ],
             "label": "ref2",
             "pos": [
-              -2412.0390672139583,
-              4770.000016427432
+              -2412.039076436351,
+              4770.000012764135
             ]
           },
           {
@@ -1868,13 +1934,12 @@
             "name": "ref_images.ref_image_2",
             "type": "IMAGE",
             "linkIds": [
-              586,
-              599
+              586
             ],
             "label": "ref3",
             "pos": [
-              -2412.0390672139583,
-              4790.000022998403
+              -2412.039076436351,
+              4789.999989319806
             ]
           },
           {
@@ -1882,13 +1947,12 @@
             "name": "ref_videos.ref_video_0",
             "type": "IMAGE",
             "linkIds": [
-              587,
-              600
+              587
             ],
             "label": "ref4_video",
             "pos": [
-              -2412.0390672139583,
-              4810.000029569376
+              -2412.039076436351,
+              4810.000001562955
             ]
           },
           {
@@ -1900,8 +1964,8 @@
               591
             ],
             "pos": [
-              -2412.0390672139583,
-              4829.999983715416
+              -2412.039076436351,
+              4830.000013806105
             ]
           },
           {
@@ -1912,8 +1976,8 @@
               486
             ],
             "pos": [
-              -2412.0390672139583,
-              4849.999990286389
+              -2412.039076436351,
+              4849.999990361776
             ]
           },
           {
@@ -1924,8 +1988,8 @@
               487
             ],
             "pos": [
-              -2412.0390672139583,
-              4869.999996857361
+              -2412.039076436351,
+              4869.999966917448
             ]
           },
           {
@@ -1936,20 +2000,8 @@
               627
             ],
             "pos": [
-              -2412.0390672139583,
-              4889.999951003402
-            ]
-          },
-          {
-            "id": "d7302ca7-24ed-44c4-8ac9-736540dab7fb",
-            "name": "prompt",
-            "type": "STRING",
-            "linkIds": [
-              596
-            ],
-            "pos": [
-              -2412.0390672139583,
-              4933.000033283403
+              -2412.039076436351,
+              4889.999979160597
             ]
           },
           {
@@ -1961,8 +2013,8 @@
             ],
             "label": "duration",
             "pos": [
-              -2412.0390672139583,
-              4980.000032997709
+              -2412.039076436351,
+              4913.999986714881
             ]
           },
           {
@@ -1973,8 +2025,8 @@
               221
             ],
             "pos": [
-              -2412.0390672139583,
-              5007.999979287152
+              -2412.039076436351,
+              4941.9999895802985
             ]
           },
           {
@@ -1985,8 +2037,8 @@
               273
             ],
             "pos": [
-              -2412.0390672139583,
-              5035.999978001528
+              -2412.039076436351,
+              4969.999992445716
             ]
           },
           {
@@ -1997,8 +2049,8 @@
               462
             ],
             "pos": [
-              -2412.0390672139583,
-              5063.999976715902
+              -2412.039076436351,
+              4997.999959623657
             ]
           },
           {
@@ -2009,8 +2061,8 @@
               463
             ],
             "pos": [
-              -2412.0390672139583,
-              5092.000027855209
+              -2412.039076436351,
+              5025.999962489074
             ]
           },
           {
@@ -2021,8 +2073,8 @@
               464
             ],
             "pos": [
-              -2412.0390672139583,
-              5119.999974144653
+              -2412.039076436351,
+              5054.00000104197
             ]
           },
           {
@@ -2033,80 +2085,8 @@
               465
             ],
             "pos": [
-              -2412.0390672139583,
-              5147.999972859027
-            ]
-          },
-          {
-            "id": "5380e1f6-7ce6-4f04-894e-9d8bca57ae52",
-            "name": "model_name",
-            "type": "COMBO",
-            "linkIds": [
-              603
-            ],
-            "pos": [
-              -2412.0390672139583,
-              5175.999971573402
-            ]
-          },
-          {
-            "id": "d9306969-7855-4374-a61a-2a9e792d8432",
-            "name": "preset_prompt",
-            "type": "COMBO",
-            "linkIds": [
-              604
-            ],
-            "pos": [
-              -2412.0390672139583,
-              5203.999970287778
-            ]
-          },
-          {
-            "id": "72cb8d9e-76d5-4939-91e0-55d0e8fc64e4",
-            "name": "duration",
-            "type": "COMBO",
-            "linkIds": [
-              605
-            ],
-            "pos": [
-              -2412.0390672139583,
-              5231.999969002152
-            ]
-          },
-          {
-            "id": "06c76c6d-acde-4e50-8007-72850e02bebc",
-            "name": "camera_tag",
-            "type": "COMBO",
-            "linkIds": [
-              606
-            ],
-            "pos": [
-              -2412.0390672139583,
-              5259.999967716527
-            ]
-          },
-          {
-            "id": "78f3c1bb-e68d-4fa4-8834-8f699d4a4537",
-            "name": "passthrough",
-            "type": "BOOLEAN",
-            "linkIds": [
-              607
-            ],
-            "pos": [
-              -2412.0390672139583,
-              5287.9999664309025
-            ]
-          },
-          {
-            "id": "6895be7c-12f7-4f47-9989-55502164f178",
-            "name": "keep_last_prompt",
-            "type": "BOOLEAN",
-            "linkIds": [
-              623
-            ],
-            "pos": [
-              -2412.0390672139583,
-              5315.999965145277
+              -2412.039076436351,
+              5082.000003907388
             ]
           },
           {
@@ -2118,8 +2098,8 @@
             ],
             "label": "solattn_tau",
             "pos": [
-              -2412.0390672139583,
-              5343.999963859652
+              -2412.039076436351,
+              5109.999971085328
             ]
           },
           {
@@ -2130,8 +2110,8 @@
               608
             ],
             "pos": [
-              -2412.0390672139583,
-              5371.999962574027
+              -2412.039076436351,
+              5137.999938263268
             ]
           },
           {
@@ -2143,8 +2123,20 @@
             ],
             "label": "strength_lora",
             "pos": [
-              -2412.0390672139583,
-              5399.999961288402
+              -2412.039076436351,
+              5165.999976816164
+            ]
+          },
+          {
+            "id": "5ba11838-69f9-43e0-951f-4f27491a9693",
+            "name": "prompt",
+            "type": "STRING",
+            "linkIds": [
+              647
+            ],
+            "pos": [
+              -2412.039076436351,
+              5189.999984370447
             ]
           }
         ],
@@ -2158,7 +2150,7 @@
             ],
             "pos": [
               690,
-              4840.000017474982
+              4840.000010196425
             ]
           },
           {
@@ -2170,20 +2162,7 @@
             ],
             "pos": [
               690,
-              4860.00002912497
-            ]
-          },
-          {
-            "id": "bf2430c2-d99d-47e7-8c9c-43c333e30000",
-            "name": "output",
-            "type": "*",
-            "linkIds": [
-              602
-            ],
-            "label": "PROMPT",
-            "pos": [
-              690,
-              4880.000040774958
+              4860.000028889872
             ]
           },
           {
@@ -2195,7 +2174,7 @@
             ],
             "pos": [
               690,
-              4900.000052424945
+              4880.00001189583
             ]
           },
           {
@@ -2207,7 +2186,7 @@
             ],
             "pos": [
               690,
-              4920.000011649988
+              4900.000030589276
             ]
           },
           {
@@ -2220,7 +2199,7 @@
             "label": "VAE_A",
             "pos": [
               690,
-              4940.0000232999755
+              4920.000013595234
             ]
           }
         ],
@@ -2936,7 +2915,7 @@
             ],
             "size": [
               422.35943409716697,
-              444
+              464
             ],
             "flags": {},
             "order": 14,
@@ -2960,7 +2939,7 @@
                 "widget": {
                   "name": "prompt"
                 },
-                "link": 601
+                "link": 647
               },
               {
                 "localized_name": "larghezza",
@@ -3345,162 +3324,6 @@
             },
             "color": "#223",
             "bgcolor": "#335"
-          },
-          {
-            "id": 276,
-            "type": "QwenVL_Unified",
-            "pos": [
-              -2029.1814057896645,
-              4080.3677112913606
-            ],
-            "size": [
-              400,
-              412
-            ],
-            "flags": {},
-            "order": 18,
-            "mode": 0,
-            "properties": {
-              "cnr_id": "ComfyUI-QwenVL-Mod",
-              "ver": "10fc389f110753e3bf112fe9b1ca7201719728da",
-              "Node name for S&R": "QwenVL_Unified",
-              "aux_id": "huchukato/ComfyUI-QwenVL-Mod"
-            },
-            "inputs": [
-              {
-                "localized_name": "model_name",
-                "name": "model_name",
-                "type": "COMBO",
-                "widget": {
-                  "name": "model_name"
-                },
-                "link": 603
-              },
-              {
-                "localized_name": "preset_prompt",
-                "name": "preset_prompt",
-                "type": "COMBO",
-                "widget": {
-                  "name": "preset_prompt"
-                },
-                "link": 604
-              },
-              {
-                "localized_name": "camera_tag",
-                "name": "camera_tag",
-                "type": "COMBO",
-                "widget": {
-                  "name": "camera_tag"
-                },
-                "link": 606
-              },
-              {
-                "localized_name": "prompt",
-                "name": "prompt",
-                "type": "STRING",
-                "widget": {
-                  "name": "prompt"
-                },
-                "link": 596
-              },
-              {
-                "localized_name": "keep_last_prompt",
-                "name": "keep_last_prompt",
-                "type": "BOOLEAN",
-                "widget": {
-                  "name": "keep_last_prompt"
-                },
-                "link": 623
-              },
-              {
-                "localized_name": "passthrough",
-                "name": "passthrough",
-                "type": "BOOLEAN",
-                "widget": {
-                  "name": "passthrough"
-                },
-                "link": 607
-              },
-              {
-                "localized_name": "image",
-                "name": "image",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": 597
-              },
-              {
-                "localized_name": "image2",
-                "name": "image2",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": 598
-              },
-              {
-                "localized_name": "image3",
-                "name": "image3",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": 599
-              },
-              {
-                "localized_name": "video",
-                "name": "video",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": 600
-              },
-              {
-                "localized_name": "duration",
-                "name": "duration",
-                "shape": 7,
-                "type": "COMBO",
-                "widget": {
-                  "name": "duration"
-                },
-                "link": 605
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "RESPONSE",
-                "name": "RESPONSE",
-                "type": "STRING",
-                "links": [
-                  601,
-                  602
-                ]
-              }
-            ],
-            "widgets_values": [
-              "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
-              "MiniMax › NSFW R2VA",
-              "None",
-              "",
-              8192,
-              false,
-              948597796,
-              "randomize",
-              false,
-              false,
-              16,
-              "5s"
-            ],
-            "widgets_values_named": {
-              "model_name": "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
-              "preset_prompt": "MiniMax › NSFW R2VA",
-              "camera_tag": "None",
-              "prompt": "",
-              "max_tokens": 8192,
-              "keep_model_loaded": false,
-              "seed": 948597796,
-              "control_after_generate": "randomize",
-              "keep_last_prompt": false,
-              "passthrough": false,
-              "frame_count": 16,
-              "duration": "5s"
-            },
-            "color": "#0d9489",
-            "bgcolor": "#134e4a"
           }
         ],
         "groups": [
@@ -3711,38 +3534,6 @@
             "type": "AUDIO"
           },
           {
-            "id": 602,
-            "origin_id": 276,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 2,
-            "type": "STRING"
-          },
-          {
-            "id": 573,
-            "origin_id": 170,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 3,
-            "type": "MODEL"
-          },
-          {
-            "id": 574,
-            "origin_id": 11,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 4,
-            "type": "VAE"
-          },
-          {
-            "id": 575,
-            "origin_id": 24,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 5,
-            "type": "VAE"
-          },
-          {
             "id": 205,
             "origin_id": 111,
             "origin_slot": 0,
@@ -3757,14 +3548,6 @@
             "target_id": 224,
             "target_slot": 0,
             "type": "CLIP"
-          },
-          {
-            "id": 601,
-            "origin_id": 276,
-            "origin_slot": 0,
-            "target_id": 224,
-            "target_slot": 1,
-            "type": "STRING"
           },
           {
             "id": 488,
@@ -3799,19 +3582,35 @@
             "type": "MODEL"
           },
           {
+            "id": 573,
+            "origin_id": 170,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "MODEL"
+          },
+          {
+            "id": 574,
+            "origin_id": 11,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 3,
+            "type": "VAE"
+          },
+          {
+            "id": 575,
+            "origin_id": 24,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 4,
+            "type": "VAE"
+          },
+          {
             "id": 484,
             "origin_id": -10,
             "origin_slot": 0,
             "target_id": 224,
             "target_slot": 8,
-            "type": "IMAGE"
-          },
-          {
-            "id": 597,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 276,
-            "target_slot": 6,
             "type": "IMAGE"
           },
           {
@@ -3823,14 +3622,6 @@
             "type": "IMAGE"
           },
           {
-            "id": 598,
-            "origin_id": -10,
-            "origin_slot": 1,
-            "target_id": 276,
-            "target_slot": 7,
-            "type": "IMAGE"
-          },
-          {
             "id": 586,
             "origin_id": -10,
             "origin_slot": 2,
@@ -3839,27 +3630,11 @@
             "type": "IMAGE"
           },
           {
-            "id": 599,
-            "origin_id": -10,
-            "origin_slot": 2,
-            "target_id": 276,
-            "target_slot": 8,
-            "type": "IMAGE"
-          },
-          {
             "id": 587,
             "origin_id": -10,
             "origin_slot": 3,
             "target_id": 224,
             "target_slot": 13,
-            "type": "IMAGE"
-          },
-          {
-            "id": 600,
-            "origin_id": -10,
-            "origin_slot": 3,
-            "target_id": 276,
-            "target_slot": 9,
             "type": "IMAGE"
           },
           {
@@ -3903,17 +3678,9 @@
             "type": "INT"
           },
           {
-            "id": 596,
-            "origin_id": -10,
-            "origin_slot": 8,
-            "target_id": 276,
-            "target_slot": 3,
-            "type": "STRING"
-          },
-          {
             "id": 206,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 8,
             "target_id": 111,
             "target_slot": 0,
             "type": "FLOAT"
@@ -3921,7 +3688,7 @@
           {
             "id": 221,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 9,
             "target_id": 6,
             "target_slot": 0,
             "type": "COMBO"
@@ -3929,7 +3696,7 @@
           {
             "id": 273,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 10,
             "target_id": 9,
             "target_slot": 2,
             "type": "INT"
@@ -3937,7 +3704,7 @@
           {
             "id": 462,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 11,
             "target_id": 156,
             "target_slot": 0,
             "type": "COMBO"
@@ -3945,7 +3712,7 @@
           {
             "id": 463,
             "origin_id": -10,
-            "origin_slot": 13,
+            "origin_slot": 12,
             "target_id": 9,
             "target_slot": 1,
             "type": "COMBO"
@@ -3953,7 +3720,7 @@
           {
             "id": 464,
             "origin_id": -10,
-            "origin_slot": 14,
+            "origin_slot": 13,
             "target_id": 170,
             "target_slot": 1,
             "type": "FLOAT"
@@ -3961,63 +3728,15 @@
           {
             "id": 465,
             "origin_id": -10,
-            "origin_slot": 15,
+            "origin_slot": 14,
             "target_id": 170,
             "target_slot": 2,
             "type": "FLOAT"
           },
           {
-            "id": 603,
-            "origin_id": -10,
-            "origin_slot": 16,
-            "target_id": 276,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
-            "id": 604,
-            "origin_id": -10,
-            "origin_slot": 17,
-            "target_id": 276,
-            "target_slot": 1,
-            "type": "COMBO"
-          },
-          {
-            "id": 605,
-            "origin_id": -10,
-            "origin_slot": 18,
-            "target_id": 276,
-            "target_slot": 10,
-            "type": "COMBO"
-          },
-          {
-            "id": 606,
-            "origin_id": -10,
-            "origin_slot": 19,
-            "target_id": 276,
-            "target_slot": 2,
-            "type": "COMBO"
-          },
-          {
-            "id": 607,
-            "origin_id": -10,
-            "origin_slot": 20,
-            "target_id": 276,
-            "target_slot": 5,
-            "type": "BOOLEAN"
-          },
-          {
-            "id": 623,
-            "origin_id": -10,
-            "origin_slot": 21,
-            "target_id": 276,
-            "target_slot": 4,
-            "type": "BOOLEAN"
-          },
-          {
             "id": 594,
             "origin_id": -10,
-            "origin_slot": 22,
+            "origin_slot": 15,
             "target_id": 255,
             "target_slot": 1,
             "type": "FLOAT"
@@ -4025,7 +3744,7 @@
           {
             "id": 608,
             "origin_id": -10,
-            "origin_slot": 23,
+            "origin_slot": 16,
             "target_id": 269,
             "target_slot": 1,
             "type": "COMBO"
@@ -4033,10 +3752,18 @@
           {
             "id": 622,
             "origin_id": -10,
-            "origin_slot": 24,
+            "origin_slot": 17,
             "target_id": 269,
             "target_slot": 2,
             "type": "FLOAT"
+          },
+          {
+            "id": 647,
+            "origin_id": -10,
+            "origin_slot": 18,
+            "target_id": 224,
+            "target_slot": 1,
+            "type": "STRING"
           }
         ],
         "extra": {
@@ -4048,8 +3775,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 34,
-          "lastNodeId": 286,
-          "lastLinkId": 646,
+          "lastNodeId": 287,
+          "lastLinkId": 652,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4617,10 +4344,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.775839425604537,
+      "scale": 0.6411896079376338,
       "offset": [
-        2575.4880943087664,
-        -4290.747640286688
+        2898.905788442258,
+        -4412.988933670094
       ]
     }
   },
@@ -4634,6 +4361,7 @@
   "version": 0.4,
   "seed_widgets": {
     "105": 2,
-    "285": 1
+    "285": 1,
+    "287": 7
   }
 }
