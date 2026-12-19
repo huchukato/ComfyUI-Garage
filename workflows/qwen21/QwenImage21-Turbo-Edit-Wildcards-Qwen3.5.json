@@ -1,15 +1,15 @@
 {
   "id": "8b552134-b86b-4b8f-a441-ddaed5d8ad7d",
   "revision": 0,
-  "last_node_id": 584,
-  "last_link_id": 926,
+  "last_node_id": 585,
+  "last_link_id": 930,
   "nodes": [
     {
       "id": 526,
       "type": "PixaromaSaveImage",
       "pos": [
-        1181.4308615862521,
-        2448.225243785176
+        721.1617092632326,
+        2450
       ],
       "size": [
         773.1635346926168,
@@ -18,6 +18,32 @@
       "flags": {},
       "order": 14,
       "mode": 0,
+      "properties": {
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
+        "Node name for S&R": "PixaromaSaveImage",
+        "cnr_id": "ComfyUI-Pixaroma",
+        "saveImageState": "{\"version\":1,\"folder\":\"\",\"pattern\":\"Qwen21_%date:yyyy-MM-dd%_%counter%%\",\"format\":\"jpg\",\"quality\":100,\"embedWorkflow\":true,\"civitaiMeta\":false,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"webpLossless\":false,\"inputSubfolders\":false,\"showOpen\":true,\"showCopy\":true,\"showFolder\":true,\"showPng\":true,\"showJpg\":true,\"showWebp\":true}",
+        "pixAccent": "#0d9488",
+        "pixSiLastRun": {
+          "ok": true,
+          "sum": "saved 1 image",
+          "folder": "/workspace/runpod-slim/ComfyUI/output",
+          "entries": [
+            {
+              "filename": "Qwen21_2026-12-19_001%.jpg",
+              "subfolder": "",
+              "type": "output",
+              "token": "",
+              "path": "",
+              "bust": "1797687884179"
+            }
+          ],
+          "n": 1,
+          "w": 2752,
+          "h": 1536
+        }
+      },
       "inputs": [
         {
           "name": "images",
@@ -32,99 +58,53 @@
         }
       ],
       "outputs": [],
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
-        "Node name for S&R": "PixaromaSaveImage",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "saveImageState": "{\"version\":1,\"folder\":\"\",\"pattern\":\"Qwen21_%date:yyyy-MM-dd%_%counter%%\",\"format\":\"jpg\",\"quality\":100,\"embedWorkflow\":true,\"civitaiMeta\":false,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"webpLossless\":false,\"inputSubfolders\":false,\"showOpen\":true,\"showCopy\":true,\"showFolder\":true,\"showPng\":true,\"showJpg\":true,\"showWebp\":true}",
-        "pixAccent": "#0d9488",
-        "pixSiLastRun": {
-          "ok": true,
-          "sum": "saved 1 image",
-          "folder": "/workspace/ComfyUI/output",
-          "entries": [
-            {
-              "filename": "Qwen21_2026-11-07_002%.jpg",
-              "subfolder": "",
-              "type": "output",
-              "token": "",
-              "path": "",
-              "bust": "1794045043718"
-            }
-          ],
-          "n": 1,
-          "w": 1024,
-          "h": 1024
-        }
-      },
       "widgets_values": [
         ""
       ],
       "widgets_values_named": {
         "pixaroma_save_image": ""
       },
-      "color": "#2f7fc0",
-      "bgcolor": "#26323b"
-    },
-    {
-      "id": 513,
-      "type": "PixaromaShowText",
-      "pos": [
-        648.610000102852,
-        3032.420756009371
-      ],
-      "size": [
-        500.1663475180835,
-        266.3661812167952
-      ],
-      "flags": {},
-      "order": 16,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "source",
-          "type": "*",
-          "link": 864
-        }
-      ],
-      "outputs": [
-        {
-          "name": "text",
-          "type": "STRING",
-          "links": []
-        }
-      ],
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
-        "Node name for S&R": "PixaromaShowText",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
-      },
-      "widgets_values": [
-        "Create a professional character reference sheet based strictly on <image1>.\n\nThe character is the same person shown in <image2>. Use <image2> as an additional reference to capture more accurate facial features, proportions, hairstyle, clothing details, accessories, and other fine details.\n\nCharacter consistency:\n* Preserve the character's exact face, facial structure, hairstyle, proportions, clothing, colors, accessories, and identifiable details from the references.\n* Do not redesign, reinterpret, beautify, or alter the face.\n* Maintain the exact same person and identity across every panel.\n* Capture all fine details from both reference images.\n* Use <image2> whenever it provides additional information or details not clearly visible in <image1>.\n\nTop section — full-body turnaround:\nPlace three full-body character views across the top:\n1. Front view\n2. Side/profile view\n3. Back view\n* Same outfit and identical character proportions in all three views.\n* Use the same neutral standing pose for every view.\n* Arms slightly separated from the torso so the silhouette and clothing are clearly visible.\n* Hands relaxed and naturally posed.\n* Keep the camera height, framing, scale, and perspective consistent between all three views.\n* No pose drift, proportion drift, outfit changes, or character redesign.\n* The back view must accurately match the front and side views.\n\nBottom section — expressions and props:\nUse the bottom area for a clean collection of smaller reference panels.\nInclude three facial expression close-ups:\n* Open mouth\n* Smiling with teeth visible\n* Surprised expression\n\nRight side — large portrait:\nPlace one large, highly detailed shoulder-up portrait of the same person on the right side.\n* Preserve the exact face and identity from <image1> and <image2>.\n* Use <image2> to improve facial accuracy and capture details that may be missing from <image1>.\n* High facial detail and accurate proportions.\n* Clean, centered composition.\n* Professional character-sheet presentation.\n* The portrait must clearly match the face shown in all turnaround views and expression panels.\n\nLayout and quality:\n* Clean, professional character-sheet layout.\n* Clearly separated panels with consistent spacing.\n* Nothing may overlap, collide, merge, or bleed into another panel.\n* No element should cross into another frame.\n* Keep every character, expression, prop, and portrait completely contained within its designated area.\n* No cropped heads, hands, feet, props, or important clothing details.\n* Balanced spacing and clear visual hierarchy.\n* High resolution and highly detailed.\n* Maintain absolute character consistency across the entire sheet.\n* Zero identity drift, zero outfit drift, zero proportion drift, and zero visual inconsistency."
-      ],
-      "widgets_values_named": {
-        "text": "Create a professional character reference sheet based strictly on <image1>.\n\nThe character is the same person shown in <image2>. Use <image2> as an additional reference to capture more accurate facial features, proportions, hairstyle, clothing details, accessories, and other fine details.\n\nCharacter consistency:\n* Preserve the character's exact face, facial structure, hairstyle, proportions, clothing, colors, accessories, and identifiable details from the references.\n* Do not redesign, reinterpret, beautify, or alter the face.\n* Maintain the exact same person and identity across every panel.\n* Capture all fine details from both reference images.\n* Use <image2> whenever it provides additional information or details not clearly visible in <image1>.\n\nTop section — full-body turnaround:\nPlace three full-body character views across the top:\n1. Front view\n2. Side/profile view\n3. Back view\n* Same outfit and identical character proportions in all three views.\n* Use the same neutral standing pose for every view.\n* Arms slightly separated from the torso so the silhouette and clothing are clearly visible.\n* Hands relaxed and naturally posed.\n* Keep the camera height, framing, scale, and perspective consistent between all three views.\n* No pose drift, proportion drift, outfit changes, or character redesign.\n* The back view must accurately match the front and side views.\n\nBottom section — expressions and props:\nUse the bottom area for a clean collection of smaller reference panels.\nInclude three facial expression close-ups:\n* Open mouth\n* Smiling with teeth visible\n* Surprised expression\n\nRight side — large portrait:\nPlace one large, highly detailed shoulder-up portrait of the same person on the right side.\n* Preserve the exact face and identity from <image1> and <image2>.\n* Use <image2> to improve facial accuracy and capture details that may be missing from <image1>.\n* High facial detail and accurate proportions.\n* Clean, centered composition.\n* Professional character-sheet presentation.\n* The portrait must clearly match the face shown in all turnaround views and expression panels.\n\nLayout and quality:\n* Clean, professional character-sheet layout.\n* Clearly separated panels with consistent spacing.\n* Nothing may overlap, collide, merge, or bleed into another panel.\n* No element should cross into another frame.\n* Keep every character, expression, prop, and portrait completely contained within its designated area.\n* No cropped heads, hands, feet, props, or important clothing details.\n* Balanced spacing and clear visual hierarchy.\n* High resolution and highly detailed.\n* Maintain absolute character consistency across the entire sheet.\n* Zero identity drift, zero outfit drift, zero proportion drift, and zero visual inconsistency."
-      },
-      "color": "#2a363b",
-      "bgcolor": "#3f5159"
+      "color": "#9b8ad5",
+      "bgcolor": "#36333f"
     },
     {
       "id": 515,
       "type": "b43f498b-bbc0-405a-9fe3-239c8f18e9f1",
       "pos": [
-        649.2154194017843,
-        2446.483525109667
+        148.59913257142722,
+        3264.123348290517
       ],
       "size": [
-        496.48392383712485,
-        546
+        533.7245340034158,
+        324
       ],
       "flags": {},
       "order": 13,
       "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.37.1",
+        "previewExposures": [
+          {
+            "name": "$$canvas-image-preview",
+            "sourceNodeId": "509",
+            "sourcePreviewName": "$$canvas-image-preview"
+          }
+        ]
+      },
       "inputs": [
+        {
+          "name": "images.image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 886
+        },
+        {
+          "name": "images.image_2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 887
+        },
         {
           "name": "width",
           "type": "INT",
@@ -163,36 +143,7 @@
           "widget": {
             "name": "prompt"
           },
-          "link": 897
-        },
-        {
-          "name": "negative_prompt",
-          "type": "STRING",
-          "widget": {
-            "name": "negative_prompt"
-          },
-          "link": 898
-        },
-        {
-          "label": "skip_autoprompt",
-          "name": "passthrough",
-          "type": "BOOLEAN",
-          "widget": {
-            "name": "passthrough"
-          },
-          "link": null
-        },
-        {
-          "name": "images.image_1",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 886
-        },
-        {
-          "name": "images.image_2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 887
+          "link": 928
         }
       ],
       "outputs": [
@@ -203,41 +154,19 @@
             824,
             894
           ]
-        },
-        {
-          "name": "RESPONSE",
-          "type": "STRING",
-          "links": [
-            864
-          ]
         }
       ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.37.1",
-        "previewExposures": [
-          {
-            "name": "$$canvas-image-preview",
-            "sourceNodeId": "509",
-            "sourcePreviewName": "$$canvas-image-preview"
-          }
-        ]
-      },
       "widgets_values": [
         1024,
         1024,
         985353593492084,
         1024,
         "",
-        "",
         "qwen_image_2.1_turbo_int8_convrot.safetensors",
         "qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors",
         "qwen_image_2.1_vae_bf16.safetensors",
         "elusarcas-qwen2-1-detailer-v1.safetensors",
-        0.7,
-        "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
-        "QWEN › Edit",
-        true
+        0.5999999999999999
       ],
       "widgets_values_named": {
         "width": 1024,
@@ -245,80 +174,14 @@
         "noise_seed": 985353593492084,
         "resolution": 1024,
         "prompt": "",
-        "negative_prompt": "",
         "unet_name": "qwen_image_2.1_turbo_int8_convrot.safetensors",
         "clip_name": "qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors",
         "vae_name": "qwen_image_2.1_vae_bf16.safetensors",
         "lora_name": "elusarcas-qwen2-1-detailer-v1.safetensors",
-        "strength_model": 0.7,
-        "model_name": "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
-        "preset_prompt": "QWEN › Edit",
-        "passthrough": true
+        "strength_model": 0.5999999999999999
       },
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 512,
-      "type": "WildcardProcessor",
-      "pos": [
-        -139.0670444879816,
-        2436.980399385613
-      ],
-      "size": [
-        497.4357956033082,
-        725.7551879054481
-      ],
-      "flags": {},
-      "order": 0,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "processed_text",
-          "type": "STRING",
-          "links": [
-            897
-          ]
-        },
-        {
-          "name": "negative",
-          "type": "STRING",
-          "links": [
-            898
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "ComfyUI-TagForge",
-        "ver": "7e4465489d176225f35882399dafe6ead5b21cd8",
-        "Node name for S&R": "WildcardProcessor",
-        "aux_id": "huchukato/ComfyUI-TagForge",
-        "tagforge_reproduce_seed": 543274943133878,
-        "tagforge_wildcard_mode": "populate"
-      },
-      "widgets_values": [
-        "__qwen21/edit/prosheet__",
-        217085555405021,
-        "randomize",
-        "Create a professional character reference sheet based strictly on <image1>.\n\nThe character is the same person shown in <image2>. Use <image2> as an additional reference to capture more accurate facial features, proportions, hairstyle, clothing details, accessories, and other fine details.\n\nCharacter consistency:\n* Preserve the character's exact face, facial structure, hairstyle, proportions, clothing, colors, accessories, and identifiable details from the references.\n* Do not redesign, reinterpret, beautify, or alter the face.\n* Maintain the exact same person and identity across every panel.\n* Capture all fine details from both reference images.\n* Use <image2> whenever it provides additional information or details not clearly visible in <image1>.\n\nTop section — full-body turnaround:\nPlace three full-body character views across the top:\n1. Front view\n2. Side/profile view\n3. Back view\n* Same outfit and identical character proportions in all three views.\n* Use the same neutral standing pose for every view.\n* Arms slightly separated from the torso so the silhouette and clothing are clearly visible.\n* Hands relaxed and naturally posed.\n* Keep the camera height, framing, scale, and perspective consistent between all three views.\n* No pose drift, proportion drift, outfit changes, or character redesign.\n* The back view must accurately match the front and side views.\n\nBottom section — expressions and props:\nUse the bottom area for a clean collection of smaller reference panels.\nInclude three facial expression close-ups:\n* Open mouth\n* Smiling with teeth visible\n* Surprised expression\n\nRight side — large portrait:\nPlace one large, highly detailed shoulder-up portrait of the same person on the right side.\n* Preserve the exact face and identity from <image1> and <image2>.\n* Use <image2> to improve facial accuracy and capture details that may be missing from <image1>.\n* High facial detail and accurate proportions.\n* Clean, centered composition.\n* Professional character-sheet presentation.\n* The portrait must clearly match the face shown in all turnaround views and expression panels.\n\nLayout and quality:\n* Clean, professional character-sheet layout.\n* Clearly separated panels with consistent spacing.\n* Nothing may overlap, collide, merge, or bleed into another panel.\n* No element should cross into another frame.\n* Keep every character, expression, prop, and portrait completely contained within its designated area.\n* No cropped heads, hands, feet, props, or important clothing details.\n* Balanced spacing and clear visual hierarchy.\n* High resolution and highly detailed.\n* Maintain absolute character consistency across the entire sheet.\n* Zero identity drift, zero outfit drift, zero proportion drift, and zero visual inconsistency.",
-        "populate",
-        true,
-        0.5,
-        "None"
-      ],
-      "widgets_values_named": {
-        "text": "__qwen21/edit/prosheet__",
-        "seed": 217085555405021,
-        "control_after_generate": "randomize",
-        "populated_text": "Create a professional character reference sheet based strictly on <image1>.\n\nThe character is the same person shown in <image2>. Use <image2> as an additional reference to capture more accurate facial features, proportions, hairstyle, clothing details, accessories, and other fine details.\n\nCharacter consistency:\n* Preserve the character's exact face, facial structure, hairstyle, proportions, clothing, colors, accessories, and identifiable details from the references.\n* Do not redesign, reinterpret, beautify, or alter the face.\n* Maintain the exact same person and identity across every panel.\n* Capture all fine details from both reference images.\n* Use <image2> whenever it provides additional information or details not clearly visible in <image1>.\n\nTop section — full-body turnaround:\nPlace three full-body character views across the top:\n1. Front view\n2. Side/profile view\n3. Back view\n* Same outfit and identical character proportions in all three views.\n* Use the same neutral standing pose for every view.\n* Arms slightly separated from the torso so the silhouette and clothing are clearly visible.\n* Hands relaxed and naturally posed.\n* Keep the camera height, framing, scale, and perspective consistent between all three views.\n* No pose drift, proportion drift, outfit changes, or character redesign.\n* The back view must accurately match the front and side views.\n\nBottom section — expressions and props:\nUse the bottom area for a clean collection of smaller reference panels.\nInclude three facial expression close-ups:\n* Open mouth\n* Smiling with teeth visible\n* Surprised expression\n\nRight side — large portrait:\nPlace one large, highly detailed shoulder-up portrait of the same person on the right side.\n* Preserve the exact face and identity from <image1> and <image2>.\n* Use <image2> to improve facial accuracy and capture details that may be missing from <image1>.\n* High facial detail and accurate proportions.\n* Clean, centered composition.\n* Professional character-sheet presentation.\n* The portrait must clearly match the face shown in all turnaround views and expression panels.\n\nLayout and quality:\n* Clean, professional character-sheet layout.\n* Clearly separated panels with consistent spacing.\n* Nothing may overlap, collide, merge, or bleed into another panel.\n* No element should cross into another frame.\n* Keep every character, expression, prop, and portrait completely contained within its designated area.\n* No cropped heads, hands, feet, props, or important clothing details.\n* Balanced spacing and clear visual hierarchy.\n* High resolution and highly detailed.\n* Maintain absolute character consistency across the entire sheet.\n* Zero identity drift, zero outfit drift, zero proportion drift, and zero visual inconsistency.",
-        "mode": "populate",
-        "deduplicate": true,
-        "downvote_factor": 0.5,
-        "base_model": "None"
-      },
-      "color": "#2a363b",
-      "bgcolor": "#3f5159"
+      "color": "#6a5fd3",
+      "bgcolor": "#2f2d3e"
     },
     {
       "id": 541,
@@ -332,16 +195,17 @@
         953.5405976794505
       ],
       "flags": {},
-      "order": 1,
+      "order": 0,
       "mode": 0,
+      "properties": {
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "ver": "384d296da4a3805865c39e60b0700c2d0eb674fb",
+        "Node name for S&R": "PixaromaNote",
+        "cnr_id": "ComfyUI-Pixaroma"
+      },
       "inputs": [],
       "outputs": [],
       "title": "Wildcard Guide",
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "384d296da4a3805865c39e60b0700c2d0eb674fb",
-        "Node name for S&R": "PixaromaNote"
-      },
       "widgets_values": [
         "{\"version\": 1, \"content\": \"<p><br></p><h2>Qwen Image Edit 2.1 \\u2014 Wildcard Guide</h2><p>\\n</p><p>Wildcards expand into detailed editing prompts. Type <code>__qwen21/&lt;name&gt;__</code> for a specific edit, or <code>__qwen21/*__</code> for a random one. You can mix wildcards with your own text \\u2014 the wildcard is replaced inline before the prompt is sent.</p><p>\\n</p><p><code>&lt;image1&gt;</code>, <code>&lt;image2&gt;</code>, <code>&lt;image3&gt;</code> inside a wildcard refer to the reference images connected to the node, in order.</p><p>\\n\\n</p><h3>Available edits</h3><p>\\n</p><table class=\\\"pix-note-grid\\\">\\n  <thead>\\n    <tr><th>Wildcard</th><th>Imgs</th><th>What it does</th></tr>\\n  </thead>\\n  <tbody>\\n    <tr><td><code>__qwen21/edit/sheet__</code></td><td>1</td><td>Quick character sheet: front, side, back + headshot</td></tr>\\n    <tr><td><code>__qwen21/edit/prosheet__</code></td><td>1</td><td>Pro reference sheet, image2 as extra ref</td></tr>\\n    <tr><td><code>__qwen21/edit/newscene__</code></td><td>1</td><td>Subject into a new random scene (location wildcard)</td></tr>\\n    <tr><td><code>__qwen21/edit/backgroundswap__</code></td><td>2</td><td>Subject of image1 onto background of image2</td></tr>\\n    <tr><td><code>__qwen21/edit/enhance__</code></td><td>1</td><td>Detail enhance, restore, creative upscale (pairs with detailer LoRA)</td></tr>\\n    <tr><td><code>__qwen21/edit/faceswap__</code></td><td>2</td><td>Face of image1 \\u2190 identity from image2</td></tr>\\n    <tr><td><code>__qwen21/edit/headswap__</code></td><td>2</td><td>Head+hair of image1 \\u2190 head from image2</td></tr>\\n    <tr><td><code>__qwen21/edit/eyeswap__</code></td><td>2</td><td>Eyes of image1 \\u2190 eyes from image2</td></tr>\\n    <tr><td><code>__qwen21/edit/makeupswap__</code></td><td>2</td><td>Makeup, contacts &amp; lipstick of image2 onto image1 \\u2014 identity kept</td></tr>\\n    <tr><td><code>__qwen21/edit/hairswap__</code></td><td>2</td><td>Hair of image1 \\u2190 hair from image2</td></tr>\\n    <tr><td><code>__qwen21/edit/outfitswap__</code></td><td>2</td><td>Dresses subject of image1 with outfit from image2</td></tr>\\n    <tr><td><code>__qwen21/edit/poseswap__</code></td><td>2</td><td>Subject of image1 into body pose from image2</td></tr>\\n    <tr><td><code>__qwen21/edit/expressionswap__</code></td><td>2</td><td>Expression of image2 onto image1</td></tr>\\n    <tr><td><code>__qwen21/edit/multiref__</code></td><td>3</td><td>Scene combining image1 + image2 inside image3</td></tr>\\n    <tr><td><code>__qwen21/edit/multiedit__</code></td><td>1</td><td>Applies every edit you describe at once</td></tr>\\n    <tr><td><code>__qwen21/edit/timeweather__</code></td><td>1</td><td>Change time/weather to what you describe</td></tr>\\n    <tr><td><code>__qwen21/edit/removeobject__</code></td><td>1</td><td>Removes the object you name + inpaint</td></tr>\\n    <tr><td><code>__qwen21/edit/insertobject__</code></td><td>1</td><td>Inserts the object you describe</td></tr>\\n    <tr><td><code>__qwen21/edit/textedit__</code></td><td>1</td><td>Replaces visible text with yours</td></tr>\\n    <tr><td><code>__qwen21/edit/novelview__</code></td><td>1</td><td>Camera angle you describe</td></tr>\\n    <tr><td><code>__qwen21/edit/anime2real__</code></td><td>1</td><td>Anime \\u2192 photorealistic human</td></tr>\\n    <tr><td><code>__qwen21/edit/real2anime__</code></td><td>1</td><td>Photo \\u2192 manhwa/webtoon illustration</td></tr>\\n  </tbody>\\n</table><p>\\n\\n</p><h3>\\u26a0\\ufe0f Important: QwenVL bypass</h3><p>\\n</p><p>The <code>__qwen21/*__</code> editing wildcards are already complete edit instructions (they contain <code>&lt;image1&gt;</code>/<code>&lt;image2&gt;</code> bindings). The <b>QwenVL Unified</b> node is <b>bypassed</b> in this workflow so the expanded text reaches the encoder untouched \\u2014 if the LLM rewrote it, the image bindings would break and the edit would fail. When <b>generating</b> images instead of editing, un-bypass it with <b>Ctrl+B</b>: the LLM then expands your text and content wildcards (<code>__pmp/...__</code>) into a full prompt via the selected preset (e.g. Pony\\u2192Natural). Keep it bypassed (or set <b>passthrough = true</b>) whenever an edit wildcard is in the prompt.</p><p>\\n\\n</p><h3>Tips</h3><p>\\n</p><ul>\\n  <li><b>Mind the image count</b> \\u2014 edits marked 2 or 3 need that many references, in the right order (e.g. faceswap: image1 = photo to modify, image2 = identity donor).</li>\\n  <li><b>Edits that need a target</b> \\u2014 for <code>removeobject</code>, <code>insertobject</code>, <code>textedit</code>, <code>novelview</code>, <code>timeweather</code> and <code>multiedit</code>, describe what to change in your own words next to the wildcard: <code>a red parked car, __qwen21/edit/removeobject__</code>.</li>\\n  <li><b>Combine with text</b> \\u2014 <code>__qwen21/edit/backgroundswap__, dramatic mood</code> works fine.</li>\\n  <li><b>Add your own</b> \\u2014 drop a <code>.txt</code> in <code>ComfyUI/models/wildcards/</code>, one prompt per line \\u2192 becomes <code>__filename__</code>. YAML supports nested keys like <code>__name/subkey__</code>.</li>\\n  <li><b>Random pick</b> \\u2014 <code>__qwen21/*__</code> chooses a random edit, fun for batch runs.</li>\\n</ul>\", \"buttonColor\": \"#f66744\", \"lineColor\": \"#f66744\", \"width\": 400, \"height\": 200}",
         ""
@@ -367,16 +231,16 @@
       "flags": {
         "no_title": true
       },
-      "order": 2,
+      "order": 1,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
+      "inputs": [],
+      "outputs": [],
       "widgets_values": [
         "{\"text\":\"QwenImageEdit21 // Turbo\",\"fontSize\":54,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#ff5555\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
@@ -400,15 +264,13 @@
       "flags": {
         "no_title": true
       },
-      "order": 3,
+      "order": 2,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
         "Node name for S&R": "PixaromaMonitor",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "monitorState": {
           "version": 1,
           "layout": "bars",
@@ -438,6 +300,8 @@
           "showTitle": true
         }
       },
+      "inputs": [],
+      "outputs": [],
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
     },
@@ -455,17 +319,17 @@
       "flags": {
         "no_title": true
       },
-      "order": 4,
+      "order": 3,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
         "Node name for S&R": "PixaromaRunTimer",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 10550.800000011921
+        "cnr_id": "ComfyUI-Pixaroma",
+        "runTimerLastMs": 22478.100000023842
       },
+      "inputs": [],
+      "outputs": [],
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
     },
@@ -473,20 +337,20 @@
       "id": 552,
       "type": "MarkdownNote",
       "pos": [
-        1981.6946567332411,
-        2439.3924607178337
+        1533.1632866442392,
+        2450
       ],
       "size": [
         398.6020539526812,
         839.1642831384247
       ],
       "flags": {},
-      "order": 5,
+      "order": 4,
       "mode": 0,
+      "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "Note: Model links",
-      "properties": {},
       "widgets_values": [
         "\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 diffusion_models/\n│   │   └── qwen_image_2.1_turbo_int8_convrot.safetensors\n│   ├── 📂 loras/\n│   │   ├── elusarcas-qwen2-1-detailer-v1.safetensors  \n│   ├── 📂 text_encoders/\n│   │   └── qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors\n│   └── 📂 vae/\n│       └── qwen_image_2.1_vae_bf16.safetensors\n```\n\nGuide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)\n\n## Input Assets\n\n- [portrait_model_denim.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/portrait_model_denim.png)\n- [clothing_light_blue_denim_shirt.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/clothing_light_blue_denim_shirt.png)\n\n\n## Model Links\n\n- [Hugging Face:Comfy-Org/Qwen-Image-2.1](https://huggingface.co/Comfy-Org/Qwen-Image-2.1)\n\n- [ModelScope:Comfy-Org/Qwen-Image-2.1](https://modelscope.cn/models/Comfy-Org/Qwen-Image-2.1)\n\n**diffusion_models**\n\n- [qwen_image_2.1_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_bf16.safetensors)\n- [qwen_image_2.1_turbo_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors)\n\n## FOR GGUF\n- [Hugging Face:Abiray/Qwen-Image-2.1-GGUF](https://huggingface.co/Abiray/Qwen-Image-2.1-GGUF)\n\n**diffusion_models (GGUF quants)**\n\n- [qwen_image_2.1_Q8_0.gguf](https://huggingface.co/Abiray/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q8_0.gguf)\n- [qwen_image_2.1_Q6_K.gguf](https://huggingface.co/Abiray/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q6_K.gguf)\n- [qwen_image_2.1_Q5_K_M.gguf](https://huggingface.co/Abiray/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q5_K_M.gguf)\n- [qwen_image_2.1_Q4_K_M.gguf](https://huggingface.co/Abiray/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q4_K_M.gguf)\n- [qwen_image_2.1_Q4_K_S.gguf](https://huggingface.co/Abiray/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q4_K_S.gguf)\n- [qwen_image_2.1_Q3_K_M.gguf](https://huggingface.co/Abiray/Qwen-Image-2.1-GGUF/resolve/main/qwen_image_2.1_Q3_K_M.gguf)\n\n**lora**\n\n- [elusarcas-qwen2-1-detailer-v1.safetensors](https://huggingface.co/reverentelusarca/elusarcas-qwen-2.1-detail-enhancer-lora/blob/main/elusarcas-qwen2-1-detailer-v1.safetensors)\n\n\n**text_encoders**\n\n- [qwen3vl_8b_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3vl_8b_bf16.safetensors)\n- [qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors](https://huggingface.co/craftingmod/Qwen3-VL-8B-Heretic-INT8/resolve/main/qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors) \n\n**vae**\n\n- [qwen_image_2.1_vae_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors)\n"
       ],
@@ -500,22 +364,21 @@
       "id": 556,
       "type": "PixaromaGroupSwitch",
       "pos": [
-        -139.0489338908559,
-        3228.8155223404565
+        -132.44030256213966,
+        3264.123348290517
       ],
       "size": [
         250,
         134
       ],
       "flags": {},
-      "order": 6,
+      "order": 5,
       "mode": 0,
-      "inputs": [],
-      "outputs": [],
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "19834fb532529c5d85cda0fc8da18cdd59fcd930",
         "Node name for S&R": "PixaromaGroupSwitch",
+        "cnr_id": "ComfyUI-Pixaroma",
         "groupSwitchState": {
           "version": 1,
           "action": "bypass",
@@ -529,6 +392,8 @@
           "restriction": "any"
         }
       },
+      "inputs": [],
+      "outputs": [],
       "widgets_values": [
         {
           "version": 1,
@@ -566,35 +431,21 @@
       "id": 557,
       "type": "PixaromaCompare",
       "pos": [
-        658.7339542876236,
-        3386.3727449840803
+        731.1617092632326,
+        3389.6926154453013
       ],
       "size": [
-        1288.1755507033008,
-        665.4739482244945
+        1177.528091838909,
+        648.2509808084656
       ],
       "flags": {},
       "order": 15,
       "mode": 4,
-      "inputs": [
-        {
-          "name": "image1",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 895
-        },
-        {
-          "name": "image2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 894
-        }
-      ],
-      "outputs": [],
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "19834fb532529c5d85cda0fc8da18cdd59fcd930",
         "Node name for S&R": "PixaromaCompare",
+        "cnr_id": "ComfyUI-Pixaroma",
         "compareState": {
           "mode": 0,
           "showWhich": 0,
@@ -613,6 +464,21 @@
           ]
         }
       },
+      "inputs": [
+        {
+          "name": "image1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 895
+        },
+        {
+          "name": "image2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 894
+        }
+      ],
+      "outputs": [],
       "color": "#1f9e6a",
       "bgcolor": "#23362f"
     },
@@ -620,16 +486,23 @@
       "id": 560,
       "type": "PixaromaSeed",
       "pos": [
-        381.51497081112865,
-        3066.2965462496095
+        -127.44030256213964,
+        3081.2812246681374
       ],
       "size": [
         243.30419673486745,
         86
       ],
       "flags": {},
-      "order": 7,
+      "order": 6,
       "mode": 0,
+      "properties": {
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
+        "Node name for S&R": "PixaromaSeed",
+        "cnr_id": "ComfyUI-Pixaroma",
+        "seedState": "{\"seed\":4110397380042141,\"mode\":\"random\",\"compact\":true,\"digits\":16}"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -641,12 +514,6 @@
         }
       ],
       "title": "3. Seed Random/Fixed?",
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
-        "Node name for S&R": "PixaromaSeed",
-        "seedState": "{\"seed\":4110397380042141,\"mode\":\"random\",\"compact\":true,\"digits\":16}"
-      },
       "widgets_values": [
         {
           "seed": 4110397380042141,
@@ -670,16 +537,23 @@
       "id": 561,
       "type": "PixaromaSizes",
       "pos": [
-        379.03189657279376,
-        2545.3348166900482
+        -127.44030256213966,
+        2555.7469269958183
       ],
       "size": [
         240,
         464
       ],
       "flags": {},
-      "order": 8,
+      "order": 7,
       "mode": 0,
+      "properties": {
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
+        "Node name for S&R": "PixaromaSizes",
+        "cnr_id": "ComfyUI-Pixaroma",
+        "sizesState": "{\"version\":1,\"sizes\":[[1024,1024],[1152,864],[1248,832],[1376,768],[1920,1088],[1536,1536],[2560,1440],[2048,2048],[2400,1792],[2528,1696],[2752,1536]],\"selected\":10,\"orientation\":\"landscape\",\"snap\":32,\"accent\":null,\"collapsed\":false,\"starred\":[\"2048x2048\",\"1792x2400\",\"1696x2528\",\"1536x2752\"],\"w\":2752,\"h\":1536}"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -703,12 +577,6 @@
         }
       ],
       "title": "1. Pick Orientation and Size",
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
-        "Node name for S&R": "PixaromaSizes",
-        "sizesState": "{\"version\":1,\"sizes\":[[1024,1024],[1152,864],[1248,832],[1376,768],[1920,1088],[1536,1536],[2560,1440],[2048,2048],[2400,1792],[2528,1696],[2752,1536]],\"selected\":10,\"orientation\":\"landscape\",\"snap\":32,\"accent\":null,\"collapsed\":false,\"starred\":[\"2048x2048\",\"1792x2400\",\"1696x2528\",\"1536x2752\"],\"w\":2752,\"h\":1536}"
-      },
       "widgets_values": [
         {
           "version": 1,
@@ -854,8 +722,14 @@
         648.2509808084656
       ],
       "flags": {},
-      "order": 9,
+      "order": 8,
       "mode": 0,
+      "properties": {
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
+        "Node name for S&R": "PixaromaLoadImageMini",
+        "cnr_id": "ComfyUI-Pixaroma"
+      },
       "inputs": [],
       "outputs": [
         {
@@ -863,7 +737,8 @@
           "type": "IMAGE",
           "links": [
             886,
-            895
+            895,
+            929
           ]
         },
         {
@@ -875,18 +750,13 @@
         }
       ],
       "title": "1. Load Image",
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
-        "Node name for S&R": "PixaromaLoadImageMini"
-      },
       "widgets_values": [
-        "FD_2026-11-07_062.jpg",
+        "FD_2026-10-15_001.jpg",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "FD_2026-11-07_062.jpg",
+        "image": "FD_2026-10-15_001.jpg",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -905,15 +775,22 @@
         639.0958947556692
       ],
       "flags": {},
-      "order": 10,
+      "order": 9,
       "mode": 4,
+      "properties": {
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
+        "Node name for S&R": "PixaromaLoadImageMini",
+        "cnr_id": "ComfyUI-Pixaroma"
+      },
       "inputs": [],
       "outputs": [
         {
           "name": "image",
           "type": "IMAGE",
           "links": [
-            887
+            887,
+            930
           ]
         },
         {
@@ -923,11 +800,6 @@
         }
       ],
       "title": "2. Load Image",
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
-        "Node name for S&R": "PixaromaLoadImageMini"
-      },
       "widgets_values": [
         "PMP/FD_2026-10-09_003.jpg [output]",
         "image",
@@ -945,16 +817,22 @@
       "id": 567,
       "type": "PixaromaImageInfo",
       "pos": [
-        -51.471829691151044,
-        2913.7469269958183
+        258.762139901233,
+        2658.188043024792
       ],
       "size": [
-        228.27219365866517,
+        198.83667893699726,
         106
       ],
       "flags": {},
-      "order": 12,
+      "order": 11,
       "mode": 0,
+      "properties": {
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "ver": "dfd97a970f89d065bffd7157c77b2cb7fc59c33a",
+        "Node name for S&R": "PixaromaImageInfo",
+        "cnr_id": "ComfyUI-Pixaroma"
+      },
       "inputs": [
         {
           "name": "image_info",
@@ -991,11 +869,6 @@
           ]
         }
       ],
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "dfd97a970f89d065bffd7157c77b2cb7fc59c33a",
-        "Node name for S&R": "PixaromaImageInfo"
-      },
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
     },
@@ -1003,32 +876,21 @@
       "id": 568,
       "type": "PixaromaDropdown",
       "pos": [
-        384.98462823115466,
-        2440.1758270163837
+        -127.44030256213964,
+        2444.212629323499
       ],
       "size": [
-        250,
+        235.72599411738202,
         50
       ],
       "flags": {},
-      "order": 11,
+      "order": 10,
       "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "label": "​",
-          "name": "value",
-          "type": "INT",
-          "links": [
-            892
-          ]
-        }
-      ],
-      "title": "Resolution",
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "dfd97a970f89d065bffd7157c77b2cb7fc59c33a",
         "Node name for S&R": "PixaromaDropdown",
+        "cnr_id": "ComfyUI-Pixaroma",
         "dropdownState": {
           "version": 1,
           "type": "int",
@@ -1050,10 +912,111 @@
           ]
         }
       },
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "​",
+          "name": "value",
+          "type": "INT",
+          "links": [
+            892
+          ]
+        }
+      ],
+      "title": "Resolution",
       "widgets_values": [],
       "widgets_values_named": {},
       "color": "#2f7fc0",
       "bgcolor": "#26323b"
+    },
+    {
+      "id": 585,
+      "type": "QwenVL_Unified",
+      "pos": [
+        130,
+        2450
+      ],
+      "size": [
+        552.3236665748432,
+        741
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "aux_id": "huchukato/ComfyUI-QwenVL-Mod",
+        "ver": "0285a9f2d04b7b1e597289dd8604979433b267d4",
+        "Node name for S&R": "QwenVL_Unified"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 929
+        },
+        {
+          "name": "image2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 930
+        },
+        {
+          "name": "image3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "video",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "PROMPT",
+          "type": "STRING",
+          "links": [
+            928
+          ]
+        }
+      ],
+      "widgets_values": [
+        "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
+        "QWEN › Edit",
+        "None",
+        "None",
+        "__qwen21/edit/prosheet__",
+        8192,
+        false,
+        986120829,
+        "randomize",
+        false,
+        true,
+        16,
+        "5s",
+        ""
+      ],
+      "widgets_values_named": {
+        "model_name": "HF: Qwen3.5-9B-Defiant-Fable-Heretic",
+        "preset_prompt": "QWEN › Edit",
+        "camera_tag": "None",
+        "style_tag": "None",
+        "prompt": "__qwen21/edit/prosheet__",
+        "max_tokens": 8192,
+        "keep_model_loaded": false,
+        "seed": 986120829,
+        "control_after_generate": "randomize",
+        "keep_last_prompt": false,
+        "passthrough": true,
+        "frame_count": 16,
+        "duration": "5s",
+        "forge_face": ""
+      },
+      "color": "#181827",
+      "bgcolor": "#10101b"
     }
   ],
   "links": [
@@ -1064,14 +1027,6 @@
       526,
       0,
       "IMAGE"
-    ],
-    [
-      864,
-      515,
-      1,
-      513,
-      0,
-      "STRING"
     ],
     [
       888,
@@ -1106,59 +1061,27 @@
       "IMAGE"
     ],
     [
-      878,
-      561,
+      929,
+      565,
       0,
-      515,
+      585,
       0,
-      "INT"
+      "IMAGE"
     ],
     [
-      879,
-      561,
+      930,
+      566,
+      0,
+      585,
       1,
-      515,
-      1,
-      "INT"
-    ],
-    [
-      926,
-      560,
-      0,
-      515,
-      2,
-      "INT"
-    ],
-    [
-      892,
-      568,
-      0,
-      515,
-      3,
-      "INT"
-    ],
-    [
-      897,
-      512,
-      0,
-      515,
-      4,
-      "STRING"
-    ],
-    [
-      898,
-      512,
-      1,
-      515,
-      5,
-      "STRING"
+      "IMAGE"
     ],
     [
       886,
       565,
       0,
       515,
-      7,
+      0,
       "IMAGE"
     ],
     [
@@ -1166,8 +1089,48 @@
       566,
       0,
       515,
-      8,
+      1,
       "IMAGE"
+    ],
+    [
+      878,
+      561,
+      0,
+      515,
+      2,
+      "INT"
+    ],
+    [
+      879,
+      561,
+      1,
+      515,
+      3,
+      "INT"
+    ],
+    [
+      926,
+      560,
+      0,
+      515,
+      4,
+      "INT"
+    ],
+    [
+      892,
+      568,
+      0,
+      515,
+      5,
+      "INT"
+    ],
+    [
+      928,
+      585,
+      0,
+      515,
+      6,
+      "STRING"
     ]
   ],
   "groups": [
@@ -1199,10 +1162,10 @@
       "id": 47,
       "title": "COMPARE",
       "bounding": [
-        648.7339542876236,
-        3316.3727449840803,
-        1308.1755507033008,
-        745.4739482244945
+        721.1617092632326,
+        3319.6926154453013,
+        1210.6036313336876,
+        739.2476219279247
       ],
       "color": "#3f789e",
       "flags": {}
@@ -1215,8 +1178,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 47,
-          "lastNodeId": 584,
-          "lastLinkId": 926,
+          "lastNodeId": 585,
+          "lastLinkId": 930,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1242,6 +1205,30 @@
         },
         "inputs": [
           {
+            "id": "11383625-4ea8-468d-a542-fdd7a797e6db",
+            "name": "images.image_1",
+            "type": "IMAGE",
+            "linkIds": [
+              847
+            ],
+            "pos": [
+              584.5343334027687,
+              2759.9095037733346
+            ]
+          },
+          {
+            "id": "597dfaa2-729b-496c-a90f-c8a9837d6b65",
+            "name": "images.image_2",
+            "type": "IMAGE",
+            "linkIds": [
+              848
+            ],
+            "pos": [
+              584.5343334027687,
+              2779.9095043764487
+            ]
+          },
+          {
             "id": "5d058f92-0286-4728-aa89-4405c6acae4d",
             "name": "width",
             "type": "INT",
@@ -1249,8 +1236,8 @@
               852
             ],
             "pos": [
-              560.5343266177338,
-              2753.9095028686634
+              584.5343334027687,
+              2799.909504979563
             ]
           },
           {
@@ -1261,8 +1248,8 @@
               853
             ],
             "pos": [
-              560.5343266177338,
-              2773.9095028686634
+              584.5343334027687,
+              2819.909505582677
             ]
           },
           {
@@ -1273,8 +1260,8 @@
               925
             ],
             "pos": [
-              560.5343266177338,
-              3053.9095028686634
+              584.5343334027687,
+              2839.9095061857915
             ]
           },
           {
@@ -1285,32 +1272,20 @@
               891
             ],
             "pos": [
-              560.5343266177338,
-              2793.9095028686634
+              584.5343334027687,
+              2859.9095067889057
             ]
           },
           {
-            "id": "84cae72e-afef-4614-87b1-b633ef54b5dd",
+            "id": "ed439c67-b701-4c0e-bb82-44f744a4e537",
             "name": "prompt",
             "type": "STRING",
             "linkIds": [
-              858
+              927
             ],
             "pos": [
-              560.5343266177338,
-              2813.9095028686634
-            ]
-          },
-          {
-            "id": "cf685235-b3d4-4727-8d73-307511f9a4a7",
-            "name": "negative_prompt",
-            "type": "STRING",
-            "linkIds": [
-              868
-            ],
-            "pos": [
-              560.5343266177338,
-              2833.9095028686634
+              584.5343334027687,
+              2879.90950739202
             ]
           },
           {
@@ -1321,8 +1296,8 @@
               810
             ],
             "pos": [
-              560.5343266177338,
-              2853.9095028686634
+              584.5343334027687,
+              2903.90953031036
             ]
           },
           {
@@ -1333,8 +1308,8 @@
               811
             ],
             "pos": [
-              560.5343266177338,
-              2873.9095028686634
+              584.5343334027687,
+              2931.9095200574184
             ]
           },
           {
@@ -1345,8 +1320,8 @@
               812
             ],
             "pos": [
-              560.5343266177338,
-              2893.9095028686634
+              584.5343334027687,
+              2959.909509804477
             ]
           },
           {
@@ -1357,8 +1332,8 @@
               844
             ],
             "pos": [
-              560.5343266177338,
-              2913.9095028686634
+              584.5343334027687,
+              2987.909527294789
             ]
           },
           {
@@ -1369,71 +1344,8 @@
               845
             ],
             "pos": [
-              560.5343266177338,
-              2933.9095028686634
-            ]
-          },
-          {
-            "id": "7e1d4f84-620a-415a-92ce-d6765d7daa5e",
-            "name": "model_name",
-            "type": "COMBO",
-            "linkIds": [
-              856
-            ],
-            "pos": [
-              560.5343266177338,
-              2953.9095028686634
-            ]
-          },
-          {
-            "id": "4cfe3eec-58ac-4f37-9b44-aa3e793afba0",
-            "name": "preset_prompt",
-            "type": "COMBO",
-            "linkIds": [
-              857
-            ],
-            "pos": [
-              560.5343266177338,
-              2973.9095028686634
-            ]
-          },
-          {
-            "id": "ace8a220-fe79-4d75-bba4-a0b690ef6531",
-            "name": "passthrough",
-            "type": "BOOLEAN",
-            "linkIds": [
-              859
-            ],
-            "label": "skip_autoprompt",
-            "pos": [
-              560.5343266177338,
-              2993.9095028686634
-            ]
-          },
-          {
-            "id": "11383625-4ea8-468d-a542-fdd7a797e6db",
-            "name": "images.image_1",
-            "type": "IMAGE",
-            "linkIds": [
-              847,
-              854
-            ],
-            "pos": [
-              560.5343266177338,
-              3013.9095028686634
-            ]
-          },
-          {
-            "id": "597dfaa2-729b-496c-a90f-c8a9837d6b65",
-            "name": "images.image_2",
-            "type": "IMAGE",
-            "linkIds": [
-              848,
-              855
-            ],
-            "pos": [
-              560.5343266177338,
-              3033.9095028686634
+              584.5343334027687,
+              3015.9094892985936
             ]
           }
         ],
@@ -1447,20 +1359,8 @@
             ],
             "localized_name": "IMMAGINE",
             "pos": [
-              3464.36634110061,
-              2774.891057746617
-            ]
-          },
-          {
-            "id": "d2cd3a74-f8d0-460c-8be3-47d01759f747",
-            "name": "RESPONSE",
-            "type": "STRING",
-            "linkIds": [
-              863
-            ],
-            "pos": [
-              3464.36634110061,
-              2794.891057746617
+              3440.3664520736356,
+              2780.8910615297887
             ]
           }
         ],
@@ -1478,8 +1378,20 @@
               70
             ],
             "flags": {},
-            "order": 3,
+            "order": 2,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.37.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "qwen_image_2.1_vae_bf16.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "nome_vae",
@@ -1502,18 +1414,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.37.0",
-              "Node name for S&R": "VAELoader",
-              "models": [
-                {
-                  "name": "qwen_image_2.1_vae_bf16.safetensors",
-                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors",
-                  "directory": "vae"
-                }
-              ]
-            },
             "widgets_values": [
               "qwen_image_2.1_vae_bf16.safetensors"
             ],
@@ -1533,8 +1433,20 @@
               120
             ],
             "flags": {},
-            "order": 4,
+            "order": 3,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.37.0",
+              "Node name for S&R": "CLIPLoader",
+              "models": [
+                {
+                  "name": "qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors",
+                  "url": "https://huggingface.co/craftingmod/Qwen3-VL-8B-Heretic-INT8/resolve/main/qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors",
+                  "directory": "text_encoders"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "clip_name",
@@ -1556,18 +1468,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.37.0",
-              "Node name for S&R": "CLIPLoader",
-              "models": [
-                {
-                  "name": "qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors",
-                  "url": "https://huggingface.co/craftingmod/Qwen3-VL-8B-Heretic-INT8/resolve/main/qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors",
-                  "directory": "text_encoders"
-                }
-              ]
-            },
             "widgets_values": [
               "qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors",
               "qwen_image",
@@ -1591,8 +1491,20 @@
               90
             ],
             "flags": {},
-            "order": 5,
+            "order": 4,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.37.0",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "qwen_image_2.1_turbo_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
             "inputs": [
               {
                 "localized_name": "unet_name",
@@ -1614,18 +1526,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.37.0",
-              "Node name for S&R": "UNETLoader",
-              "models": [
-                {
-                  "name": "qwen_image_2.1_turbo_int8_convrot.safetensors",
-                  "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors",
-                  "directory": "diffusion_models"
-                }
-              ]
-            },
             "widgets_values": [
               "qwen_image_2.1_turbo_int8_convrot.safetensors",
               "default"
@@ -1647,8 +1547,13 @@
               120
             ],
             "flags": {},
-            "order": 6,
+            "order": 5,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.37.0",
+              "Node name for S&R": "EmptyLatentImage"
+            },
             "inputs": [
               {
                 "localized_name": "larghezza",
@@ -1679,11 +1584,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.37.0",
-              "Node name for S&R": "EmptyLatentImage"
-            },
             "widgets_values": [
               1024,
               1024,
@@ -1704,17 +1604,45 @@
             ],
             "size": [
               698.7475039653211,
-              716.6620955099766
+              266
             ],
             "flags": {},
-            "order": 7,
+            "order": 6,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.37.0",
+              "Node name for S&R": "TextEncodeQwenImage21"
+            },
             "inputs": [
               {
                 "localized_name": "clip",
                 "name": "clip",
                 "type": "CLIP",
                 "link": 846
+              },
+              {
+                "localized_name": "prompt",
+                "name": "prompt",
+                "type": "STRING",
+                "widget": {
+                  "name": "prompt"
+                },
+                "link": 927
+              },
+              {
+                "localized_name": "resolution",
+                "name": "resolution",
+                "type": "INT",
+                "widget": {
+                  "name": "resolution"
+                },
+                "link": 891
+              },
+              {
+                "name": "images",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
               },
               {
                 "localized_name": "image_1",
@@ -1738,66 +1666,11 @@
                 "link": null
               },
               {
-                "localized_name": "image_4",
-                "name": "images.image_4",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "image_5",
-                "name": "images.image_5",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "image_6",
-                "name": "images.image_6",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "image_7",
-                "name": "images.image_7",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
                 "localized_name": "vae",
                 "name": "vae",
                 "shape": 7,
                 "type": "VAE",
                 "link": 849
-              },
-              {
-                "localized_name": "prompt",
-                "name": "prompt",
-                "type": "STRING",
-                "widget": {
-                  "name": "prompt"
-                },
-                "link": 843
-              },
-              {
-                "localized_name": "negative_prompt",
-                "name": "negative_prompt",
-                "type": "STRING",
-                "widget": {
-                  "name": "negative_prompt"
-                },
-                "link": 868
-              },
-              {
-                "localized_name": "resolution",
-                "name": "resolution",
-                "type": "INT",
-                "widget": {
-                  "name": "resolution"
-                },
-                "link": 891
               }
             ],
             "outputs": [
@@ -1824,11 +1697,6 @@
                 "links": []
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.37.0",
-              "Node name for S&R": "TextEncodeQwenImage21"
-            },
             "widgets_values": [
               "Regenerate the character from <image1> performing the exact dynamic action pose of the person in <image2>. Maintain every detail of the character's facial likeness, proportions, hair, and current wardrobe from <image1>. Reorient the limbs, torso twist, weight distribution, and hand gestures to mirror <image2> identically, updating fabric folds and wrinkles according to the dynamic movement.",
               "ugly, bad quality, low quality, blurry",
@@ -1854,8 +1722,13 @@
               106.52910823927914
             ],
             "flags": {},
-            "order": 8,
+            "order": 7,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.38.2",
+              "Node name for S&R": "LoraLoaderModelOnly"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -1892,11 +1765,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.38.2",
-              "Node name for S&R": "LoraLoaderModelOnly"
-            },
             "widgets_values": [
               "elusarcas-qwen2-1-detailer-v1.safetensors",
               1
@@ -1905,134 +1773,6 @@
               "lora_name": "elusarcas-qwen2-1-detailer-v1.safetensors",
               "strength_model": 1
             }
-          },
-          {
-            "id": 547,
-            "type": "QwenVL_Unified",
-            "pos": [
-              625.4743640612018,
-              2445.3473584118437
-            ],
-            "size": [
-              492.35952363843035,
-              412
-            ],
-            "flags": {},
-            "order": 9,
-            "mode": 0,
-            "inputs": [
-              {
-                "localized_name": "image",
-                "name": "image",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": 854
-              },
-              {
-                "localized_name": "image2",
-                "name": "image2",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": 855
-              },
-              {
-                "localized_name": "image3",
-                "name": "image3",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "video",
-                "name": "video",
-                "shape": 7,
-                "type": "IMAGE",
-                "link": null
-              },
-              {
-                "localized_name": "model_name",
-                "name": "model_name",
-                "type": "COMBO",
-                "widget": {
-                  "name": "model_name"
-                },
-                "link": 856
-              },
-              {
-                "localized_name": "preset_prompt",
-                "name": "preset_prompt",
-                "type": "COMBO",
-                "widget": {
-                  "name": "preset_prompt"
-                },
-                "link": 857
-              },
-              {
-                "localized_name": "prompt",
-                "name": "prompt",
-                "type": "STRING",
-                "widget": {
-                  "name": "prompt"
-                },
-                "link": 858
-              },
-              {
-                "localized_name": "passthrough",
-                "name": "passthrough",
-                "type": "BOOLEAN",
-                "widget": {
-                  "name": "passthrough"
-                },
-                "link": 859
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "RESPONSE",
-                "name": "RESPONSE",
-                "type": "STRING",
-                "links": [
-                  843,
-                  863
-                ]
-              }
-            ],
-            "properties": {
-              "cnr_id": "ComfyUI-QwenVL-Mod",
-              "ver": "8deb5d8b379c17000a25d289d76ad68daef2b198",
-              "Node name for S&R": "QwenVL_Unified",
-              "aux_id": "huchukato/ComfyUI-QwenVL-Mod"
-            },
-            "widgets_values": [
-              "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
-              "QWEN › Edit",
-              "None",
-              "",
-              8192,
-              false,
-              483789093,
-              "randomize",
-              false,
-              false,
-              16,
-              "5s"
-            ],
-            "widgets_values_named": {
-              "model_name": "GGUF: Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf",
-              "preset_prompt": "QWEN › Edit",
-              "camera_tag": "None",
-              "prompt": "",
-              "max_tokens": 8192,
-              "keep_model_loaded": false,
-              "seed": 483789093,
-              "control_after_generate": "randomize",
-              "keep_last_prompt": false,
-              "passthrough": false,
-              "frame_count": 16,
-              "duration": "5s"
-            },
-            "color": "#0d9489",
-            "bgcolor": "#134e4a"
           },
           {
             "id": 559,
@@ -2046,8 +1786,13 @@
               58
             ],
             "flags": {},
-            "order": 10,
+            "order": 8,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.37.2",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2067,11 +1812,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.37.2",
-              "Node name for S&R": "ModelAttentionBackend"
-            },
             "widgets_values": [
               "comfy kitchen attention"
             ],
@@ -2093,8 +1833,13 @@
               90
             ],
             "flags": {},
-            "order": 11,
+            "order": 9,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.3",
+              "Node name for S&R": "QwenImage21Cache"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2113,11 +1858,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.47.3",
-              "Node name for S&R": "QwenImage21Cache"
-            },
             "widgets_values": [
               "auto",
               "default"
@@ -2139,8 +1879,13 @@
               82
             ],
             "flags": {},
-            "order": 0,
+            "order": 10,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.3",
+              "Node name for S&R": "RandomNoise"
+            },
             "inputs": [
               {
                 "localized_name": "seed rumore",
@@ -2163,11 +1908,6 @@
               }
             ],
             "title": "Random Noise",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.47.3",
-              "Node name for S&R": "RandomNoise"
-            },
             "widgets_values": [
               985353593492084,
               "randomize"
@@ -2189,8 +1929,13 @@
               98
             ],
             "flags": {},
-            "order": 12,
+            "order": 11,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.3",
+              "Node name for S&R": "CFGGuider"
+            },
             "inputs": [
               {
                 "localized_name": "model",
@@ -2221,11 +1966,6 @@
                 ]
               }
             ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.47.3",
-              "Node name for S&R": "CFGGuider"
-            },
             "widgets_values": [
               1
             ],
@@ -2245,8 +1985,13 @@
               58
             ],
             "flags": {},
-            "order": 1,
+            "order": 0,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.3",
+              "Node name for S&R": "KSamplerSelect"
+            },
             "inputs": [],
             "outputs": [
               {
@@ -2259,11 +2004,6 @@
               }
             ],
             "title": "KSampler Select (euler)",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.47.3",
-              "Node name for S&R": "KSamplerSelect"
-            },
             "widgets_values": [
               "euler"
             ],
@@ -2283,8 +2023,13 @@
               58
             ],
             "flags": {},
-            "order": 2,
+            "order": 1,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.3",
+              "Node name for S&R": "ManualSigmas"
+            },
             "inputs": [],
             "outputs": [
               {
@@ -2297,11 +2042,6 @@
               }
             ],
             "title": "Manual Sigmas (Qwen-Image-2.1-Turbo 8-step schedule)",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.47.3",
-              "Node name for S&R": "ManualSigmas"
-            },
             "widgets_values": [
               "1.0, 0.978453, 0.95418, 0.926626, 0.89508, 0.845148, 0.704534, 0.414568, 0"
             ],
@@ -2321,8 +2061,13 @@
               106
             ],
             "flags": {},
-            "order": 13,
+            "order": 12,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.3",
+              "Node name for S&R": "SamplerCustomAdvanced"
+            },
             "inputs": [
               {
                 "localized_name": "rumore",
@@ -2371,12 +2116,7 @@
                 "links": []
               }
             ],
-            "title": "Sampler Custom Advanced",
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.47.3",
-              "Node name for S&R": "SamplerCustomAdvanced"
-            }
+            "title": "Sampler Custom Advanced"
           },
           {
             "id": 583,
@@ -2390,8 +2130,13 @@
               60
             ],
             "flags": {},
-            "order": 14,
+            "order": 13,
             "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.47.3",
+              "Node name for S&R": "VAEDecode"
+            },
             "inputs": [
               {
                 "localized_name": "campioni",
@@ -2415,12 +2160,7 @@
                   924
                 ]
               }
-            ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.47.3",
-              "Node name for S&R": "VAEDecode"
-            }
+            ]
           }
         ],
         "groups": [
@@ -2474,14 +2214,6 @@
           }
         ],
         "links": [
-          {
-            "id": 863,
-            "origin_id": 547,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 1,
-            "type": "STRING"
-          },
           {
             "id": 876,
             "origin_id": 496,
@@ -2607,21 +2339,29 @@
             "origin_id": 486,
             "origin_slot": 0,
             "target_id": 545,
-            "target_slot": 8,
+            "target_slot": 7,
             "type": "VAE"
           },
           {
-            "id": 843,
-            "origin_id": 547,
+            "id": 847,
+            "origin_id": -10,
             "origin_slot": 0,
             "target_id": 545,
-            "target_slot": 9,
-            "type": "STRING"
+            "target_slot": 4,
+            "type": "IMAGE"
+          },
+          {
+            "id": 848,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 545,
+            "target_slot": 5,
+            "type": "IMAGE"
           },
           {
             "id": 852,
             "origin_id": -10,
-            "origin_slot": 0,
+            "origin_slot": 2,
             "target_id": 543,
             "target_slot": 0,
             "type": "INT"
@@ -2629,7 +2369,7 @@
           {
             "id": 853,
             "origin_id": -10,
-            "origin_slot": 1,
+            "origin_slot": 3,
             "target_id": 543,
             "target_slot": 1,
             "type": "INT"
@@ -2637,7 +2377,7 @@
           {
             "id": 925,
             "origin_id": -10,
-            "origin_slot": 2,
+            "origin_slot": 4,
             "target_id": 578,
             "target_slot": 0,
             "type": "INT"
@@ -2645,31 +2385,23 @@
           {
             "id": 891,
             "origin_id": -10,
-            "origin_slot": 3,
+            "origin_slot": 5,
             "target_id": 545,
-            "target_slot": 11,
+            "target_slot": 2,
             "type": "INT"
           },
           {
-            "id": 858,
+            "id": 927,
             "origin_id": -10,
-            "origin_slot": 4,
-            "target_id": 547,
-            "target_slot": 6,
-            "type": "STRING"
-          },
-          {
-            "id": 868,
-            "origin_id": -10,
-            "origin_slot": 5,
+            "origin_slot": 6,
             "target_id": 545,
-            "target_slot": 10,
+            "target_slot": 1,
             "type": "STRING"
           },
           {
             "id": 810,
             "origin_id": -10,
-            "origin_slot": 6,
+            "origin_slot": 7,
             "target_id": 496,
             "target_slot": 0,
             "type": "COMBO"
@@ -2677,7 +2409,7 @@
           {
             "id": 811,
             "origin_id": -10,
-            "origin_slot": 7,
+            "origin_slot": 8,
             "target_id": 493,
             "target_slot": 0,
             "type": "COMBO"
@@ -2685,7 +2417,7 @@
           {
             "id": 812,
             "origin_id": -10,
-            "origin_slot": 8,
+            "origin_slot": 9,
             "target_id": 486,
             "target_slot": 0,
             "type": "COMBO"
@@ -2693,7 +2425,7 @@
           {
             "id": 844,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 10,
             "target_id": 546,
             "target_slot": 1,
             "type": "COMBO"
@@ -2701,66 +2433,10 @@
           {
             "id": 845,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 11,
             "target_id": 546,
             "target_slot": 2,
             "type": "FLOAT"
-          },
-          {
-            "id": 856,
-            "origin_id": -10,
-            "origin_slot": 11,
-            "target_id": 547,
-            "target_slot": 4,
-            "type": "COMBO"
-          },
-          {
-            "id": 857,
-            "origin_id": -10,
-            "origin_slot": 12,
-            "target_id": 547,
-            "target_slot": 5,
-            "type": "COMBO"
-          },
-          {
-            "id": 859,
-            "origin_id": -10,
-            "origin_slot": 13,
-            "target_id": 547,
-            "target_slot": 7,
-            "type": "BOOLEAN"
-          },
-          {
-            "id": 847,
-            "origin_id": -10,
-            "origin_slot": 14,
-            "target_id": 545,
-            "target_slot": 1,
-            "type": "IMAGE"
-          },
-          {
-            "id": 854,
-            "origin_id": -10,
-            "origin_slot": 14,
-            "target_id": 547,
-            "target_slot": 0,
-            "type": "IMAGE"
-          },
-          {
-            "id": 848,
-            "origin_id": -10,
-            "origin_slot": 15,
-            "target_id": 545,
-            "target_slot": 2,
-            "type": "IMAGE"
-          },
-          {
-            "id": 855,
-            "origin_id": -10,
-            "origin_slot": 15,
-            "target_id": 547,
-            "target_slot": 1,
-            "type": "IMAGE"
           }
         ],
         "extra": {
@@ -2771,22 +2447,23 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.59.15",
+    "frontendVersion": "1.61.21",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.7202280745341726,
+      "scale": 0.654752795031066,
       "offset": [
-        1781.5197472298746,
-        -1911.3207788551845
+        1959.765620669775,
+        -2059.9011881239053
       ]
     }
   },
   "extensions": {
     "seed_widgets": {
       "512": 1,
+      "515": 2,
       "560": 1
     },
     "models": [
@@ -2799,8 +2476,8 @@
   },
   "version": 0.4,
   "seed_widgets": {
-    "512": 1,
     "515": 2,
-    "560": 1
+    "560": 1,
+    "585": 7
   }
 }
