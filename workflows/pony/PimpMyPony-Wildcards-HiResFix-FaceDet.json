@@ -1,15 +1,15 @@
 {
   "id": "2cfd697f-f2a4-4f94-9ae2-1c60e3bd7fe1",
   "revision": 0,
-  "last_node_id": 187,
-  "last_link_id": 392,
+  "last_node_id": 193,
+  "last_link_id": 402,
   "nodes": [
     {
       "id": 92,
       "type": "1670af9c-dfc1-4b35-a06d-fe7124ad9ebf",
       "pos": [
-        422.5240504261361,
-        -518.0211743607954
+        430,
+        -514
       ],
       "size": [
         450.703125,
@@ -52,12 +52,12 @@
       ],
       "outputs": [
         {
-          "label": "ENHANCED",
-          "name": "image_2",
+          "label": "RAW",
+          "name": "image",
           "type": "IMAGE",
           "links": [
-            337,
-            373
+            377,
+            399
           ]
         },
         {
@@ -66,15 +66,17 @@
           "type": "IMAGE",
           "links": [
             372,
-            378
+            378,
+            400
           ]
         },
         {
-          "label": "RAW",
-          "name": "image",
+          "label": "DETAILER",
+          "name": "image_2",
           "type": "IMAGE",
           "links": [
-            377
+            373,
+            401
           ]
         }
       ],
@@ -86,7 +88,7 @@
         "768 x 1344",
         30,
         5,
-        "euler_ancestral",
+        "euler_smea_dy",
         "karras"
       ],
       "widgets_values_named": {
@@ -97,7 +99,7 @@
         "resolution": "768 x 1344",
         "steps": 30,
         "cfg": 5,
-        "sampler_name": "euler_ancestral",
+        "sampler_name": "euler_smea_dy",
         "scheduler": "karras"
       },
       "color": "#8050d3",
@@ -107,8 +109,8 @@
       "id": 139,
       "type": "PixaromaMonitor",
       "pos": [
-        -49.24013702034091,
-        -746.9969182073834
+        419.99999999999983,
+        -746.7856209161931
       ],
       "size": [
         444.81011171875,
@@ -162,8 +164,8 @@
       "id": 140,
       "type": "PixaromaRunTimer",
       "pos": [
-        436.0974801671568,
-        -686.0528103948841
+        578.8101117187498,
+        -867.919715909091
       ],
       "size": [
         286,
@@ -179,7 +181,7 @@
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaRunTimer",
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 10783
+        "runTimerLastMs": 24873.19999998808
       },
       "inputs": [],
       "outputs": [],
@@ -256,15 +258,15 @@
       "id": 148,
       "type": "PixaromaSaveImage",
       "pos": [
-        -940.6537520061333,
-        -520.1448461548282
+        -942.2784666632238,
+        -509.7175697485769
       ],
       "size": [
         866.7326068359375,
         1477.4434459417603
       ],
       "flags": {},
-      "order": 9,
+      "order": 12,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -278,24 +280,24 @@
           "folder": "/workspace/runpod-slim/ComfyUI/output/PMP",
           "entries": [
             {
-              "filename": "FD_2026-12-23_004.jpg",
+              "filename": "FD_2026-12-23_011.jpg",
               "subfolder": "PMP",
               "type": "output",
               "token": "",
               "path": "",
-              "bust": "1798010807732"
+              "bust": "1798040049448"
             }
           ],
           "n": 1,
-          "w": 1536,
-          "h": 2688
+          "w": 1136,
+          "h": 1992
         }
       },
       "inputs": [
         {
           "name": "images",
           "type": "IMAGE",
-          "link": 337
+          "link": 402
         },
         {
           "name": "name",
@@ -361,23 +363,24 @@
       ],
       "flags": {},
       "order": 10,
-      "mode": 4,
+      "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaCompare",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "compareState": {
-          "mode": 0,
+          "mode": 1,
           "showWhich": 0,
           "opacity": 0.6185995807658896,
           "images": [
             {
-              "filename": "pixaroma_compare_pixcmp_efpjh_00017_.png",
+              "filename": "pixaroma_compare_pixcmp_qvkez_00003_.png",
               "subfolder": "",
               "type": "temp"
             },
             {
-              "filename": "pixaroma_compare_pixcmp_efpjh_00018_.png",
+              "filename": "pixaroma_compare_pixcmp_qvkez_00004_.png",
               "subfolder": "",
               "type": "temp"
             }
@@ -415,24 +418,25 @@
         717.298599786932
       ],
       "flags": {},
-      "order": 11,
-      "mode": 4,
+      "order": 9,
+      "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaCompare",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "compareState": {
-          "mode": 0,
+          "mode": 1,
           "showWhich": 0,
           "opacity": 0.6207513172932675,
           "images": [
             {
-              "filename": "pixaroma_compare_pixcmp_okanu_00005_.png",
+              "filename": "pixaroma_compare_pixcmp_ctnck_00003_.png",
               "subfolder": "",
               "type": "temp"
             },
             {
-              "filename": "pixaroma_compare_pixcmp_okanu_00006_.png",
+              "filename": "pixaroma_compare_pixcmp_ctnck_00004_.png",
               "subfolder": "",
               "type": "temp"
             }
@@ -476,6 +480,7 @@
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSeed",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "seedState": "{\"seed\":6966003939327150,\"mode\":\"random\",\"compact\":false,\"digits\":16}"
       },
       "inputs": [],
@@ -511,8 +516,8 @@
       "id": 182,
       "type": "PixaromaGroupSwitch",
       "pos": [
-        -441.13282746245727,
-        -700.7108963323841
+        -448.3689272171062,
+        -705.7386917869297
       ],
       "size": [
         320,
@@ -525,6 +530,7 @@
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
         "Node name for S&R": "PixaromaGroupSwitch",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "groupSwitchState": {
           "version": 1,
           "action": "bypass",
@@ -574,8 +580,8 @@
         -513.3594530490043
       ],
       "size": [
-        442.32054538422875,
-        629.7219878906252
+        450,
+        650
       ],
       "flags": {},
       "order": 7,
@@ -583,7 +589,8 @@
       "properties": {
         "cnr_id": "ComfyUI-TagForge",
         "ver": "444b452a5b0aef78336fc0e08a94569084df0926",
-        "Node name for S&R": "WildcardProcessor"
+        "Node name for S&R": "WildcardProcessor",
+        "aux_id": "huchukato/ComfyUI-TagForge"
       },
       "inputs": [],
       "outputs": [
@@ -604,10 +611,10 @@
       ],
       "widgets_values": [
         "__pmp/rndm/scene/solo/attire__",
-        760968938750096,
+        561934760599474,
         "",
         "randomize",
-        "score_9, score_8_up, score_7_up, solo, feet out of frame, sideways, library, twilight, strong side key lights, sidelighting, colored shadow, 1girl, sayaka maizono, danganronpa, blue hair, blue eyes, large breasts, bodystocking, clothes lift, on stomach, one leg bent up, hand on own buttock",
+        "score_9, score_8_up, score_7_up, solo, cowboy shot, from behind, nightclub, night, diffusion lighting, underlighting, colored shadow, 1girl, yamato \\(kancolle\\), kantai collection, brown hair, brown eyes, large breasts, fishnets, untied bikini top, squatting, arms wrapped around knees, chin on knees",
         "populate",
         true,
         0.5,
@@ -616,10 +623,10 @@
       ],
       "widgets_values_named": {
         "text": "__pmp/rndm/scene/solo/attire__",
-        "seed": 760968938750096,
+        "seed": 561934760599474,
         "forge_controls": "",
         "control_after_generate": "randomize",
-        "populated_text": "score_9, score_8_up, score_7_up, solo, feet out of frame, sideways, library, twilight, strong side key lights, sidelighting, colored shadow, 1girl, sayaka maizono, danganronpa, blue hair, blue eyes, large breasts, bodystocking, clothes lift, on stomach, one leg bent up, hand on own buttock",
+        "populated_text": "score_9, score_8_up, score_7_up, solo, cowboy shot, from behind, nightclub, night, diffusion lighting, underlighting, colored shadow, 1girl, yamato \\(kancolle\\), kantai collection, brown hair, brown eyes, large breasts, fishnets, untied bikini top, squatting, arms wrapped around knees, chin on knees",
         "mode": "populate",
         "deduplicate": true,
         "downvote_factor": 0.5,
@@ -628,49 +635,72 @@
       },
       "color": "#7c5cff",
       "bgcolor": "#221c3f"
+    },
+    {
+      "id": 192,
+      "type": "PixaromaSwitch",
+      "pos": [
+        -91.37497018585637,
+        -705.7386917869297
+      ],
+      "size": [
+        371.46186718750005,
+        109
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
+        "Node name for S&R": "PixaromaSwitch",
+        "switchState": {
+          "activeIndex": 3,
+          "labels": {},
+          "visibleCount": 4
+        },
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "inputs": [
+        {
+          "label": "​",
+          "name": "input_1",
+          "type": "*",
+          "link": 399
+        },
+        {
+          "label": "​",
+          "name": "input_2",
+          "type": "*",
+          "link": 400
+        },
+        {
+          "label": "​",
+          "name": "input_3",
+          "type": "*",
+          "link": 401
+        },
+        {
+          "label": "​",
+          "name": "input_4",
+          "type": "*",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "IMAGE",
+          "links": [
+            402
+          ]
+        }
+      ],
+      "color": "#9b8ad5",
+      "bgcolor": "#36333f"
     }
   ],
   "links": [
-    [
-      337,
-      92,
-      0,
-      148,
-      0,
-      "IMAGE"
-    ],
-    [
-      373,
-      92,
-      0,
-      173,
-      1,
-      "IMAGE"
-    ],
-    [
-      372,
-      92,
-      1,
-      173,
-      0,
-      "IMAGE"
-    ],
-    [
-      377,
-      92,
-      2,
-      176,
-      0,
-      "IMAGE"
-    ],
-    [
-      378,
-      92,
-      1,
-      176,
-      1,
-      "IMAGE"
-    ],
     [
       380,
       179,
@@ -694,6 +724,70 @@
       92,
       1,
       "STRING"
+    ],
+    [
+      377,
+      92,
+      0,
+      176,
+      0,
+      "IMAGE"
+    ],
+    [
+      372,
+      92,
+      1,
+      173,
+      0,
+      "IMAGE"
+    ],
+    [
+      378,
+      92,
+      1,
+      176,
+      1,
+      "IMAGE"
+    ],
+    [
+      373,
+      92,
+      2,
+      173,
+      1,
+      "IMAGE"
+    ],
+    [
+      399,
+      92,
+      0,
+      192,
+      0,
+      "IMAGE"
+    ],
+    [
+      400,
+      92,
+      1,
+      192,
+      1,
+      "IMAGE"
+    ],
+    [
+      401,
+      92,
+      2,
+      192,
+      2,
+      "IMAGE"
+    ],
+    [
+      402,
+      192,
+      0,
+      148,
+      0,
+      "IMAGE"
     ]
   ],
   "groups": [
@@ -717,8 +811,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 10,
-          "lastNodeId": 187,
-          "lastLinkId": 392,
+          "lastNodeId": 193,
+          "lastLinkId": 402,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -751,8 +845,8 @@
               274
             ],
             "pos": [
-              456.8020483060812,
-              -17.904233406569404
+              456.8020367326335,
+              -17.904232182356182
             ]
           },
           {
@@ -763,8 +857,8 @@
               275
             ],
             "pos": [
-              456.8020483060812,
-              2.0957771278412523
+              456.8020367326335,
+              2.0957735306388603
             ]
           },
           {
@@ -775,8 +869,8 @@
               379
             ],
             "pos": [
-              456.8020483060812,
-              22.095787662251908
+              456.8020367326335,
+              22.095764553075213
             ]
           },
           {
@@ -787,8 +881,8 @@
               272
             ],
             "pos": [
-              456.8020483060812,
-              46.09578766225191
+              456.8020367326335,
+              46.095759656222306
             ]
           },
           {
@@ -799,8 +893,8 @@
               273
             ],
             "pos": [
-              456.8020483060812,
-              74.09577712784126
+              456.8020367326335,
+              74.09575884008017
             ]
           },
           {
@@ -811,8 +905,8 @@
               280
             ],
             "pos": [
-              456.8020483060812,
-              102.0957665934306
+              456.8020367326335,
+              102.09577271449669
             ]
           },
           {
@@ -823,8 +917,8 @@
               281
             ],
             "pos": [
-              456.8020483060812,
-              130.09578766225192
+              456.8020367326335,
+              130.09574251723717
             ]
           },
           {
@@ -835,8 +929,8 @@
               282
             ],
             "pos": [
-              456.8020483060812,
-              158.0957455246093
+              456.8020367326335,
+              158.0957710822124
             ]
           },
           {
@@ -847,23 +941,23 @@
               283
             ],
             "pos": [
-              456.8020483060812,
-              186.0957665934306
+              456.8020367326335,
+              186.09577026607025
             ]
           }
         ],
         "outputs": [
           {
-            "id": "94aa670e-5a52-43a4-924b-ea7a69607d93",
-            "name": "image_2",
+            "id": "85d122e4-7eb3-4645-9c95-5591225df176",
+            "name": "image",
             "type": "IMAGE",
             "linkIds": [
-              318
+              374
             ],
-            "label": "ENHANCED",
+            "label": "RAW",
             "pos": [
               2483.2013498530914,
-              25.33080751905055
+              25.330792272959638
             ]
           },
           {
@@ -876,20 +970,20 @@
             "label": "HIRES",
             "pos": [
               2483.2013498530914,
-              45.33082332067069
+              45.3308167572291
             ]
           },
           {
-            "id": "85d122e4-7eb3-4645-9c95-5591225df176",
-            "name": "image",
+            "id": "94aa670e-5a52-43a4-924b-ea7a69607d93",
+            "name": "image_2",
             "type": "IMAGE",
             "linkIds": [
-              374
+              318
             ],
-            "label": "RAW",
+            "label": "DETAILER",
             "pos": [
               2483.2013498530914,
-              65.33080751905055
+              65.33082655093689
             ]
           }
         ],
@@ -1001,49 +1095,37 @@
                 "localized_name": "model",
                 "name": "model",
                 "type": "MODEL",
-                "links": [
-                  353
-                ]
+                "links": []
               },
               {
                 "localized_name": "vae",
                 "name": "vae",
                 "type": "VAE",
-                "links": [
-                  354
-                ]
+                "links": []
               },
               {
                 "localized_name": "clip",
                 "name": "clip",
                 "type": "CLIP",
-                "links": [
-                  355
-                ]
+                "links": []
               },
               {
                 "localized_name": "positive",
                 "name": "positive",
                 "type": "CONDITIONING",
-                "links": [
-                  356
-                ]
+                "links": []
               },
               {
                 "localized_name": "negative",
                 "name": "negative",
                 "type": "CONDITIONING",
-                "links": [
-                  357
-                ]
+                "links": []
               },
               {
                 "localized_name": "latent",
                 "name": "latent",
                 "type": "LATENT",
-                "links": [
-                  358
-                ]
+                "links": []
               }
             ],
             "widgets_values": [
@@ -1167,42 +1249,42 @@
                 "name": "model",
                 "shape": 7,
                 "type": "MODEL",
-                "link": 353
+                "link": null
               },
               {
                 "localized_name": "positive",
                 "name": "positive",
                 "shape": 7,
                 "type": "CONDITIONING",
-                "link": 356
+                "link": null
               },
               {
                 "localized_name": "negative",
                 "name": "negative",
                 "shape": 7,
                 "type": "CONDITIONING",
-                "link": 357
+                "link": null
               },
               {
                 "localized_name": "latent",
                 "name": "latent",
                 "shape": 7,
                 "type": "LATENT",
-                "link": 358
+                "link": null
               },
               {
                 "localized_name": "vae",
                 "name": "vae",
                 "shape": 7,
                 "type": "VAE",
-                "link": 354
+                "link": null
               },
               {
                 "localized_name": "clip",
                 "name": "clip",
                 "shape": 7,
                 "type": "CLIP",
-                "link": 355
+                "link": null
               },
               {
                 "localized_name": "xyPlot",
@@ -1233,7 +1315,6 @@
                 "name": "image",
                 "type": "IMAGE",
                 "links": [
-                  359,
                   374
                 ]
               },
@@ -1265,9 +1346,7 @@
                 "localized_name": "vae",
                 "name": "vae",
                 "type": "VAE",
-                "links": [
-                  360
-                ]
+                "links": []
               },
               {
                 "localized_name": "clip",
@@ -1455,7 +1534,7 @@
                 "name": "optional_image",
                 "shape": 7,
                 "type": "IMAGE",
-                "link": 363
+                "link": null
               }
             ],
             "outputs": [
@@ -1469,10 +1548,10 @@
               }
             ],
             "widgets_values": [
-              512,
-              true,
               768,
-              153453503994552,
+              true,
+              1024,
+              1013507967396016,
               "randomize",
               20,
               7,
@@ -1487,10 +1566,10 @@
               1
             ],
             "widgets_values_named": {
-              "guide_size": 512,
+              "guide_size": 768,
               "guide_size_for": true,
-              "max_size": 768,
-              "seed": 153453503994552,
+              "max_size": 1024,
+              "seed": 1013507967396016,
               "control_after_generate": "randomize",
               "steps": 20,
               "cfg": 7,
@@ -1511,12 +1590,12 @@
             "id": 136,
             "type": "easy detailerFix",
             "pos": [
-              2001.221412052548,
-              338.22283422751497
+              2001.2214120525473,
+              364.92124318095466
             ],
             "size": [
-              395.001953125,
-              330
+              392.1916518572757,
+              206.25853249890247
             ],
             "flags": {},
             "order": 5,
@@ -1618,14 +1697,14 @@
                 "name": "image",
                 "shape": 7,
                 "type": "IMAGE",
-                "link": 359
+                "link": null
               },
               {
                 "localized_name": "vae",
                 "name": "vae",
                 "shape": 7,
                 "type": "VAE",
-                "link": 360
+                "link": null
               }
             ],
             "outputs": [
@@ -1641,17 +1720,13 @@
                 "localized_name": "image",
                 "name": "image",
                 "type": "IMAGE",
-                "links": [
-                  361
-                ]
+                "links": []
               },
               {
                 "localized_name": "latent",
                 "name": "latent",
                 "type": "LATENT",
-                "links": [
-                  362
-                ]
+                "links": []
               }
             ],
             "widgets_values": [
@@ -1659,7 +1734,7 @@
               true,
               "lanczos",
               "by percentage",
-              50,
+              37,
               1024,
               1024,
               1024,
@@ -1673,7 +1748,7 @@
               "rescale_after_model": true,
               "rescale_method": "lanczos",
               "rescale": "by percentage",
-              "percent": 50,
+              "percent": 37,
               "width": 1024,
               "height": 1024,
               "longer_side": 1024,
@@ -1738,7 +1813,7 @@
                 "name": "latent",
                 "shape": 7,
                 "type": "LATENT",
-                "link": 362
+                "link": null
               },
               {
                 "localized_name": "vae",
@@ -1766,7 +1841,7 @@
                 "name": "image",
                 "shape": 7,
                 "type": "IMAGE",
-                "link": 361
+                "link": null
               }
             ],
             "outputs": [
@@ -1783,7 +1858,6 @@
                 "name": "image",
                 "type": "IMAGE",
                 "links": [
-                  363,
                   369
                 ]
               },
@@ -1831,27 +1905,27 @@
               }
             ],
             "widgets_values": [
-              12,
+              15,
               6,
-              "euler",
-              "simple",
+              "euler_ancestral",
+              "karras",
               0.4,
               "Hide",
               0,
               "ComfyUI",
-              162685401758915,
+              784025033716006,
               "randomize"
             ],
             "widgets_values_named": {
-              "steps": 12,
+              "steps": 15,
               "cfg": 6,
-              "sampler_name": "euler",
-              "scheduler": "simple",
+              "sampler_name": "euler_ancestral",
+              "scheduler": "karras",
               "denoise": 0.4,
               "image_output": "Hide",
               "link_id": 0,
               "save_prefix": "ComfyUI",
-              "seed": 162685401758915,
+              "seed": 784025033716006,
               "control_after_generate": "randomize"
             },
             "color": "#d350ac",
@@ -1898,14 +1972,6 @@
         ],
         "links": [
           {
-            "id": 318,
-            "origin_id": 136,
-            "origin_slot": 1,
-            "target_id": -20,
-            "target_slot": 0,
-            "type": "IMAGE"
-          },
-          {
             "id": 364,
             "origin_id": 135,
             "origin_slot": 0,
@@ -1938,70 +2004,6 @@
             "type": "PIPE_LINE"
           },
           {
-            "id": 369,
-            "origin_id": 153,
-            "origin_slot": 1,
-            "target_id": -20,
-            "target_slot": 1,
-            "type": "IMAGE"
-          },
-          {
-            "id": 374,
-            "origin_id": 132,
-            "origin_slot": 1,
-            "target_id": -20,
-            "target_slot": 2,
-            "type": "IMAGE"
-          },
-          {
-            "id": 353,
-            "origin_id": 131,
-            "origin_slot": 1,
-            "target_id": 132,
-            "target_slot": 6,
-            "type": "MODEL"
-          },
-          {
-            "id": 356,
-            "origin_id": 131,
-            "origin_slot": 4,
-            "target_id": 132,
-            "target_slot": 7,
-            "type": "CONDITIONING"
-          },
-          {
-            "id": 357,
-            "origin_id": 131,
-            "origin_slot": 5,
-            "target_id": 132,
-            "target_slot": 8,
-            "type": "CONDITIONING"
-          },
-          {
-            "id": 358,
-            "origin_id": 131,
-            "origin_slot": 6,
-            "target_id": 132,
-            "target_slot": 9,
-            "type": "LATENT"
-          },
-          {
-            "id": 354,
-            "origin_id": 131,
-            "origin_slot": 2,
-            "target_id": 132,
-            "target_slot": 10,
-            "type": "VAE"
-          },
-          {
-            "id": 355,
-            "origin_id": 131,
-            "origin_slot": 3,
-            "target_id": 132,
-            "target_slot": 11,
-            "type": "CLIP"
-          },
-          {
             "id": 265,
             "origin_id": 133,
             "origin_slot": 0,
@@ -2018,14 +2020,6 @@
             "type": "PIPE_LINE"
           },
           {
-            "id": 363,
-            "origin_id": 153,
-            "origin_slot": 1,
-            "target_id": 135,
-            "target_slot": 3,
-            "type": "IMAGE"
-          },
-          {
             "id": 366,
             "origin_id": 132,
             "origin_slot": 0,
@@ -2034,35 +2028,27 @@
             "type": "PIPE_LINE"
           },
           {
-            "id": 359,
+            "id": 374,
             "origin_id": 132,
             "origin_slot": 1,
-            "target_id": 152,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 369,
+            "origin_id": 153,
+            "origin_slot": 1,
+            "target_id": -20,
             "target_slot": 1,
             "type": "IMAGE"
           },
           {
-            "id": 360,
-            "origin_id": 132,
-            "origin_slot": 6,
-            "target_id": 152,
-            "target_slot": 2,
-            "type": "VAE"
-          },
-          {
-            "id": 362,
-            "origin_id": 152,
-            "origin_slot": 2,
-            "target_id": 153,
-            "target_slot": 4,
-            "type": "LATENT"
-          },
-          {
-            "id": 361,
-            "origin_id": 152,
+            "id": 318,
+            "origin_id": 136,
             "origin_slot": 1,
-            "target_id": 153,
-            "target_slot": 8,
+            "target_id": -20,
+            "target_slot": 2,
             "type": "IMAGE"
           },
           {
@@ -2159,18 +2145,18 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6830134553650705,
+      "scale": 0.7513148009015777,
       "offset": [
-        1821.6490381036126,
-        949.5489712120701
+        1910.297950889114,
+        1177.2776823746476
       ]
     }
   },
   "extensions": {
     "seed_widgets": {
-      "82": 1,
       "92": 2,
-      "179": 1
+      "179": 1,
+      "187": 1
     }
   },
   "version": 0.4,
