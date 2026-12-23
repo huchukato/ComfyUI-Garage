@@ -1,8 +1,8 @@
 {
   "id": "07824bbb-6672-4bb0-ac36-4313a519e35b",
   "revision": 0,
-  "last_node_id": 707,
-  "last_link_id": 852,
+  "last_node_id": 708,
+  "last_link_id": 858,
   "nodes": [
     {
       "id": 407,
@@ -12,7 +12,7 @@
         6441.12116149875
       ],
       "size": [
-        690.254015619566,
+        654.993859369566,
         334
       ],
       "flags": {},
@@ -127,7 +127,7 @@
       ],
       "size": [
         591.7869816047919,
-        106
+        1173.9763301905307
       ],
       "flags": {
         "collapsed": false
@@ -337,8 +337,8 @@
       "id": 398,
       "type": "6e397a2b-68f7-48f6-8930-f3a5491a163c",
       "pos": [
-        1750.826658568807,
-        6960
+        1750.832560912557,
+        7004.480879992821
       ],
       "size": [
         538.1866718750002,
@@ -357,7 +357,7 @@
           "label": "first_frame",
           "name": "input",
           "type": "IMAGE,MASK",
-          "link": 848
+          "link": 857
         },
         {
           "label": "width",
@@ -366,7 +366,7 @@
           "widget": {
             "name": "value_3"
           },
-          "link": 845
+          "link": 855
         },
         {
           "label": "height",
@@ -375,7 +375,7 @@
           "widget": {
             "name": "value_4"
           },
-          "link": 846
+          "link": 856
         },
         {
           "name": "noise_seed",
@@ -459,7 +459,7 @@
         768,
         690123432634415,
         false,
-        5,
+        10,
         25,
         "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
         "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
@@ -470,7 +470,7 @@
         "value_4": 768,
         "noise_seed": 690123432634415,
         "value_6": false,
-        "value_2": 5,
+        "value_2": 10,
         "value_5": 25,
         "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
         "model_name": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
@@ -527,7 +527,7 @@
         "ver": "54da99b8925a0d478c327cca012bea5ce49a71ab",
         "Node name for S&R": "PixaromaRunTimer",
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 21442.59999999404
+        "runTimerLastMs": 49196.70000000298
       },
       "inputs": [],
       "outputs": [],
@@ -559,7 +559,7 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            847
+            854
           ]
         },
         {
@@ -572,12 +572,12 @@
       ],
       "title": "Load Image",
       "widgets_values": [
-        "PMP/FD_2026-12-23_004.jpg [output]",
+        "PMP/FD_2026-12-23_008.jpg [output]",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "PMP/FD_2026-12-23_004.jpg [output]",
+        "image": "PMP/FD_2026-12-23_008.jpg [output]",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -596,7 +596,7 @@
         106
       ],
       "flags": {},
-      "order": 12,
+      "order": 11,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -779,115 +779,6 @@
       "bgcolor": "rgba(0,0,0,0)"
     },
     {
-      "id": 705,
-      "type": "ComfyUI-PerfectVideoResolution",
-      "pos": [
-        1440.5319352895895,
-        6393.520201278533
-      ],
-      "size": [
-        271.712890625,
-        454
-      ],
-      "flags": {},
-      "order": 11,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "ComfyUI-PerfectVideoResolution",
-        "ver": "ba74ae0362d318da2ab1bad5a5bab46b6a2cf5e4",
-        "Node name for S&R": "ComfyUI-PerfectVideoResolution",
-        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
-      },
-      "inputs": [
-        {
-          "name": "image",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "image2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "mask",
-          "shape": 7,
-          "type": "MASK",
-          "link": null
-        },
-        {
-          "name": "image1",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 847
-        }
-      ],
-      "outputs": [
-        {
-          "name": "width",
-          "type": "INT",
-          "links": [
-            845
-          ]
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": [
-            846
-          ]
-        },
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": null
-        },
-        {
-          "name": "IMAGE2",
-          "type": "IMAGE",
-          "links": null
-        },
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": [
-            848
-          ]
-        },
-        {
-          "name": "resolution_info",
-          "type": "STRING",
-          "links": null
-        }
-      ],
-      "widgets_values": [
-        "LTX",
-        "9:16",
-        "Native — 736×1312",
-        16,
-        false,
-        "lanczos",
-        "none",
-        "#000000",
-        true
-      ],
-      "widgets_values_named": {
-        "model": "LTX",
-        "aspect_ratio": "9:16",
-        "resolution": "Native — 736×1312",
-        "divisible_by": 16,
-        "upscale": false,
-        "upscale_method": "lanczos",
-        "small_image_mode": "none",
-        "pad_color": "#000000",
-        "use_image_aspect": true
-      },
-      "color": "#223",
-      "bgcolor": "#335"
-    },
-    {
       "id": 706,
       "type": "PixaromaSeed",
       "pos": [
@@ -945,10 +836,10 @@
       ],
       "size": [
         550,
-        446
+        558
       ],
       "flags": {},
-      "order": 10,
+      "order": 12,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-QwenVL-Mod",
@@ -960,16 +851,10 @@
           "name": "image",
           "shape": 7,
           "type": "IMAGE",
-          "link": null
+          "link": 858
         },
         {
           "name": "image2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "image3",
           "shape": 7,
           "type": "IMAGE",
           "link": null
@@ -998,12 +883,12 @@
         "__ltx/nsfw/act/breastplay__",
         8192,
         false,
-        3887134712,
+        3120489771,
         "randomize",
         false,
         false,
         16,
-        "5s",
+        "10s",
         ""
       ],
       "widgets_values_named": {
@@ -1014,16 +899,121 @@
         "prompt": "__ltx/nsfw/act/breastplay__",
         "max_tokens": 8192,
         "keep_model_loaded": false,
-        "seed": 3887134712,
+        "seed": 3120489771,
         "control_after_generate": "randomize",
         "keep_last_prompt": false,
         "passthrough": false,
         "frame_count": 16,
-        "duration": "5s",
+        "duration": "10s",
         "forge_face": ""
       },
       "color": "#181827",
       "bgcolor": "#10101b"
+    },
+    {
+      "id": 708,
+      "type": "ComfyUI-PerfectVideoResolution",
+      "pos": [
+        1440.5319352895895,
+        6393.520201278533
+      ],
+      "size": [
+        271.712890625,
+        454
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-PerfectVideoResolution",
+        "ver": "ba74ae0362d318da2ab1bad5a5bab46b6a2cf5e4",
+        "Node name for S&R": "ComfyUI-PerfectVideoResolution",
+        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
+      },
+      "inputs": [
+        {
+          "name": "image1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 854
+        },
+        {
+          "name": "image2",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            855
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            856
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "resolution_info",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "IMAGE1",
+          "type": "IMAGE",
+          "links": [
+            857,
+            858
+          ]
+        },
+        {
+          "name": "IMAGE2",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "LTX",
+        "9:16",
+        "Native — 736×1312",
+        16,
+        false,
+        "lanczos",
+        "none",
+        "#000000",
+        true,
+        ""
+      ],
+      "widgets_values_named": {
+        "model": "LTX",
+        "aspect_ratio": "9:16",
+        "resolution": "Native — 736×1312",
+        "divisible_by": 16,
+        "upscale": false,
+        "upscale_method": "lanczos",
+        "small_image_mode": "none",
+        "pad_color": "#000000",
+        "use_image_aspect": true,
+        "pvr_panel": ""
+      },
+      "color": "#223",
+      "bgcolor": "#335"
     }
   ],
   "links": [
@@ -1050,30 +1040,6 @@
       418,
       0,
       "IMAGE"
-    ],
-    [
-      848,
-      705,
-      4,
-      398,
-      0,
-      "IMAGE"
-    ],
-    [
-      845,
-      705,
-      0,
-      398,
-      1,
-      "INT"
-    ],
-    [
-      846,
-      705,
-      1,
-      398,
-      2,
-      "INT"
     ],
     [
       851,
@@ -1108,14 +1074,6 @@
       "STRING"
     ],
     [
-      847,
-      426,
-      0,
-      705,
-      3,
-      "IMAGE"
-    ],
-    [
       759,
       398,
       0,
@@ -1130,6 +1088,46 @@
       75,
       1,
       "STRING"
+    ],
+    [
+      854,
+      426,
+      0,
+      708,
+      0,
+      "IMAGE"
+    ],
+    [
+      855,
+      708,
+      0,
+      398,
+      1,
+      "INT"
+    ],
+    [
+      856,
+      708,
+      1,
+      398,
+      2,
+      "INT"
+    ],
+    [
+      857,
+      708,
+      4,
+      398,
+      0,
+      "IMAGE"
+    ],
+    [
+      858,
+      708,
+      4,
+      707,
+      0,
+      "IMAGE"
     ]
   ],
   "groups": [
@@ -1139,8 +1137,8 @@
       "bounding": [
         3325.6843910982225,
         6371.12116149875,
-        707.2704447269734,
-        1089.679914151512
+        682.1337259769734,
+        1266.8471826455543
       ],
       "color": "#88A",
       "flags": {}
@@ -1151,8 +1149,8 @@
       "bounding": [
         2674.681556244857,
         6371.12116149875,
-        620.9813207043517,
-        1081.1663232705541
+        622.940695704352,
+        1266.8471826455543
       ],
       "color": "#88A",
       "flags": {}
@@ -1165,8 +1163,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 33,
-          "lastNodeId": 707,
-          "lastLinkId": 852,
+          "lastNodeId": 708,
+          "lastLinkId": 858,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1200,8 +1198,8 @@
             ],
             "label": "first_frame",
             "pos": [
-              -455.3359459270198,
-              6490.000002496895
+              -455.3359776089098,
+              6489.999967618495
             ]
           },
           {
@@ -1213,8 +1211,8 @@
             ],
             "label": "width",
             "pos": [
-              -455.3359459270198,
-              6509.999992093167
+              -455.3359776089098,
+              6509.999974487299
             ]
           },
           {
@@ -1226,8 +1224,8 @@
             ],
             "label": "height",
             "pos": [
-              -455.3359459270198,
-              6529.999999791926
+              -455.3359776089098,
+              6529.9999813561035
             ]
           },
           {
@@ -1238,8 +1236,8 @@
               850
             ],
             "pos": [
-              -455.3359459270198,
-              6550.000007490685
+              -455.3359776089098,
+              6549.999988224908
             ]
           },
           {
@@ -1251,8 +1249,8 @@
             ],
             "label": "Switch To Text To Video",
             "pos": [
-              -455.3359459270198,
-              6574.000013108697
+              -455.3359776089098,
+              6573.999979393588
             ]
           },
           {
@@ -1264,8 +1262,8 @@
             ],
             "label": "duration",
             "pos": [
-              -455.3359459270198,
-              6601.999998543478
+              -455.3359776089098,
+              6601.9999548621445
             ]
           },
           {
@@ -1277,8 +1275,8 @@
             ],
             "label": "frame_rate",
             "pos": [
-              -455.3359459270198,
-              6629.999983978259
+              -455.3359776089098,
+              6629.999973015412
             ]
           },
           {
@@ -1289,8 +1287,8 @@
               777
             ],
             "pos": [
-              -455.3359459270198,
-              6657.999969413039
+              -455.3359776089098,
+              6658.000033853392
             ]
           },
           {
@@ -1302,8 +1300,8 @@
             ],
             "label": "upscale_model",
             "pos": [
-              -455.3359459270198,
-              6686.000027257767
+              -455.3359776089098,
+              6685.999923952526
             ]
           },
           {
@@ -1315,8 +1313,8 @@
             ],
             "label": "prompt",
             "pos": [
-              -455.3359459270198,
-              6710.0000147732935
+              -455.3359776089098,
+              6710.000000490629
             ]
           }
         ],
@@ -1331,7 +1329,7 @@
             "localized_name": "VIDEO",
             "pos": [
               5540,
-              6526.000009616948
+              6525.999965318674
             ]
           },
           {
@@ -1343,7 +1341,7 @@
             ],
             "pos": [
               5540,
-              6546.00000395992
+              6545.999970654263
             ]
           },
           {
@@ -1355,7 +1353,7 @@
             ],
             "pos": [
               5540,
-              6566.000016405383
+              6565.999975989851
             ]
           }
         ],
@@ -4585,6 +4583,38 @@
             "type": "AUDIO"
           },
           {
+            "id": 731,
+            "origin_id": 387,
+            "origin_slot": 0,
+            "target_id": 373,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
+            "id": 693,
+            "origin_id": 363,
+            "origin_slot": 0,
+            "target_id": 357,
+            "target_slot": 3,
+            "type": "BOOLEAN"
+          },
+          {
+            "id": 729,
+            "origin_id": 386,
+            "origin_slot": 0,
+            "target_id": 366,
+            "target_slot": 2,
+            "type": "VAE"
+          },
+          {
+            "id": 683,
+            "origin_id": 363,
+            "origin_slot": 0,
+            "target_id": 349,
+            "target_slot": 3,
+            "type": "BOOLEAN"
+          },
+          {
             "id": 687,
             "origin_id": 372,
             "origin_slot": 0,
@@ -4623,38 +4653,6 @@
             "target_id": 378,
             "target_slot": 2,
             "type": "INT"
-          },
-          {
-            "id": 731,
-            "origin_id": 387,
-            "origin_slot": 0,
-            "target_id": 373,
-            "target_slot": 0,
-            "type": "CLIP"
-          },
-          {
-            "id": 693,
-            "origin_id": 363,
-            "origin_slot": 0,
-            "target_id": 357,
-            "target_slot": 3,
-            "type": "BOOLEAN"
-          },
-          {
-            "id": 729,
-            "origin_id": 386,
-            "origin_slot": 0,
-            "target_id": 366,
-            "target_slot": 2,
-            "type": "VAE"
-          },
-          {
-            "id": 683,
-            "origin_id": 363,
-            "origin_slot": 0,
-            "target_id": 349,
-            "target_slot": 3,
-            "type": "BOOLEAN"
           },
           {
             "id": 763,
@@ -4746,8 +4744,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 33,
-          "lastNodeId": 707,
-          "lastLinkId": 852,
+          "lastNodeId": 708,
+          "lastLinkId": 858,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -5711,8 +5709,8 @@
     "ds": {
       "scale": 0.9090909090909091,
       "offset": [
-        -424.9280881729386,
-        -5996.608768712483
+        -989.6620725479306,
+        -6396.329862462496
       ]
     }
   },
