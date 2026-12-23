@@ -1,8 +1,8 @@
 {
   "id": "c0033410-f90d-46e0-9e2a-7228d5a7b623",
   "revision": 0,
-  "last_node_id": 284,
-  "last_link_id": 599,
+  "last_node_id": 289,
+  "last_link_id": 621,
   "nodes": [
     {
       "id": 116,
@@ -89,8 +89,8 @@
       "id": 242,
       "type": "PixaromaMonitor",
       "pos": [
-        -885,
-        4684.731221648347
+        -900,
+        4680
       ],
       "size": [
         305,
@@ -116,8 +116,8 @@
       "id": 241,
       "type": "PixaromaRunTimer",
       "pos": [
-        -534.1120703125,
-        4721.418721648347
+        -560,
+        4710
       ],
       "size": [
         307,
@@ -133,7 +133,7 @@
         "ver": "a63a793842dfd59013d0df0e749ffd4441678307",
         "Node name for S&R": "PixaromaRunTimer",
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 63387.90000009537
+        "runTimerLastMs": 145849
       },
       "inputs": [],
       "outputs": [],
@@ -144,8 +144,8 @@
       "id": 256,
       "type": "PixaromaGroupSwitch",
       "pos": [
-        -200.82316105338074,
-        5171.269288973366
+        -230,
+        5180
       ],
       "size": [
         336.88411445312477,
@@ -197,45 +197,18 @@
       "bgcolor": "#3f3731"
     },
     {
-      "id": 219,
-      "type": "MarkdownNote",
-      "pos": [
-        164.3477520611571,
-        6005.362334251697
-      ],
-      "size": [
-        1100,
-        570
-      ],
-      "flags": {},
-      "order": 6,
-      "mode": 0,
-      "properties": {},
-      "inputs": [],
-      "outputs": [],
-      "title": "CONFIGURATION",
-      "widgets_values": [
-        "# MiniMax H3 — Accelerazione: preset e parametri\n\n## Catena modello (ordine corretto nel subgraph)\n\n`Load Diffusion Model (INT8)` → `LoraLoader` → `ModelAttentionBackend` (comfy kitchen attention) → `BlockSparseAttention` (sol-attn, tau) → `MiniMaxH3SigmaShift` (shift V/A) → `BasicGuider` (CFG 1.0) → `SamplerCustomAdvanced`\n\n## Tabella preset (definitiva)\n\n| Preset | Steps | CFG | Shift V | Shift A | Tau | LoRA (strength 1.0) |\n|--------|-------|-----|---------|---------|-----|---------------------|\n| Native Base (FL2VA) | 28–32 | 1.0 | 6.0 | 3.0 | 1.00 | nessuno (bypass) |\n| Native Turbo (FL2VA) | 8 | 1.0 | 12.0 | 4.0 | 1.30 | minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16 |\n| R2VA Native | 25–30 | 1.0 | 4.0 | 3.0 | 1.00 | minimax_h3_ref_lora_rank_256_bf16 (obbligatorio) |\n| R2VA Turbo | 6–8 | 1.0 | 6.0 | 4.0 | 1.30 | minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16 |\n| 10Eros Max Beta5 | 30–40 | 1.0 | 6.0 | 3.0 | 0.85–1.00 | nessuno (bypass) |\n| 10Eros Turbo | 8 | 1.0 | 12.0 | 4.0 | 1.30 | lightx2v_hybrid-4to8step-full-fusion_Turbo_pruned |\n\n## Modelli (INT8 puro — no NVFP4)\n\n- DiT: `minimax_h3_fl2va_pruned_int8_convrot.safetensors` / `minimax_h3_ref2va_pruned_int8_convrot.safetensors` (Comfy-Org)\n- 10Eros: `10Eros_Max_h3_hybrid_beta5_int8.safetensors` (TenStrip)\n- Text encoder: `qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors` (ethanfel Heretic, uncensored) — CLIPLoader type `minimax`\n\n## Args di avvio ComfyUI\n\n`--highvram --disable-auto-launch --fast fp16_accumulation --enable-triton-backend --force-fp16`\n\n## Note\n\n- NVFP4: rimossi — perdita di qualità rilevante; accelerazione via LoRA turbo + sol-attn + triton backend.\n- `ModelAttentionBackend` va inserito a mano tra LoraLoader e BlockSparseAttention se manca nel workflow.\n- 10Eros Beta5 è il checkpoint NON-turbo: per la modalità turbo applicare il LoRA `lightx2v_hybrid` esterno (strength 1.0)."
-      ],
-      "widgets_values_named": {
-        "text": "# MiniMax H3 — Accelerazione: preset e parametri\n\n## Catena modello (ordine corretto nel subgraph)\n\n`Load Diffusion Model (INT8)` → `LoraLoader` → `ModelAttentionBackend` (comfy kitchen attention) → `BlockSparseAttention` (sol-attn, tau) → `MiniMaxH3SigmaShift` (shift V/A) → `BasicGuider` (CFG 1.0) → `SamplerCustomAdvanced`\n\n## Tabella preset (definitiva)\n\n| Preset | Steps | CFG | Shift V | Shift A | Tau | LoRA (strength 1.0) |\n|--------|-------|-----|---------|---------|-----|---------------------|\n| Native Base (FL2VA) | 28–32 | 1.0 | 6.0 | 3.0 | 1.00 | nessuno (bypass) |\n| Native Turbo (FL2VA) | 8 | 1.0 | 12.0 | 4.0 | 1.30 | minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16 |\n| R2VA Native | 25–30 | 1.0 | 4.0 | 3.0 | 1.00 | minimax_h3_ref_lora_rank_256_bf16 (obbligatorio) |\n| R2VA Turbo | 6–8 | 1.0 | 6.0 | 4.0 | 1.30 | minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16 |\n| 10Eros Max Beta5 | 30–40 | 1.0 | 6.0 | 3.0 | 0.85–1.00 | nessuno (bypass) |\n| 10Eros Turbo | 8 | 1.0 | 12.0 | 4.0 | 1.30 | lightx2v_hybrid-4to8step-full-fusion_Turbo_pruned |\n\n## Modelli (INT8 puro — no NVFP4)\n\n- DiT: `minimax_h3_fl2va_pruned_int8_convrot.safetensors` / `minimax_h3_ref2va_pruned_int8_convrot.safetensors` (Comfy-Org)\n- 10Eros: `10Eros_Max_h3_hybrid_beta5_int8.safetensors` (TenStrip)\n- Text encoder: `qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors` (ethanfel Heretic, uncensored) — CLIPLoader type `minimax`\n\n## Args di avvio ComfyUI\n\n`--highvram --disable-auto-launch --fast fp16_accumulation --enable-triton-backend --force-fp16`\n\n## Note\n\n- NVFP4: rimossi — perdita di qualità rilevante; accelerazione via LoRA turbo + sol-attn + triton backend.\n- `ModelAttentionBackend` va inserito a mano tra LoraLoader e BlockSparseAttention se manca nel workflow.\n- 10Eros Beta5 è il checkpoint NON-turbo: per la modalità turbo applicare il LoRA `lightx2v_hybrid` esterno (strength 1.0)."
-      },
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
       "id": 153,
       "type": "Fast Groups Bypasser (rgthree)",
       "pos": [
-        -193.31509626333238,
-        5345.937046811004
+        -230,
+        5360
       ],
       "size": [
         334.9549197955379,
         111.03429950637656
       ],
       "flags": {},
-      "order": 7,
+      "order": 6,
       "mode": 0,
       "properties": {
         "matchColors": "Purple",
@@ -255,8 +228,8 @@
         }
       ],
       "title": "OPTIONS",
-      "color": "#322",
-      "bgcolor": "#533"
+      "color": "#9b8ad5",
+      "bgcolor": "#36333f"
     },
     {
       "id": 263,
@@ -270,7 +243,7 @@
         690
       ],
       "flags": {},
-      "order": 8,
+      "order": 7,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -285,8 +258,7 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            577,
-            599
+            621
           ]
         },
         {
@@ -297,122 +269,17 @@
       ],
       "title": "Last Frame",
       "widgets_values": [
-        "41511452.jpg",
+        "S02_EP11_HotelCorrect_078_v01.jpg",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "41511452.jpg",
+        "image": "S02_EP11_HotelCorrect_078_v01.jpg",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
-      "color": "#1f85a8",
-      "bgcolor": "#233338"
-    },
-    {
-      "id": 226,
-      "type": "ComfyUI-PerfectVideoResolution",
-      "pos": [
-        -1210,
-        4910
-      ],
-      "size": [
-        271.712890625,
-        400
-      ],
-      "flags": {},
-      "order": 12,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "ComfyUI-PerfectVideoResolution",
-        "ver": "51969284b70f9769fe5952496a5e97c06927db7b",
-        "Node name for S&R": "ComfyUI-PerfectVideoResolution",
-        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
-      },
-      "inputs": [
-        {
-          "name": "image",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 576
-        },
-        {
-          "name": "image2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 577
-        },
-        {
-          "name": "mask",
-          "shape": 7,
-          "type": "MASK",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "width",
-          "type": "INT",
-          "links": [
-            485
-          ]
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": [
-            486
-          ]
-        },
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            578
-          ]
-        },
-        {
-          "name": "IMAGE2",
-          "type": "IMAGE",
-          "links": [
-            579
-          ]
-        },
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": null
-        },
-        {
-          "name": "resolution_info",
-          "type": "STRING",
-          "links": null
-        }
-      ],
-      "widgets_values": [
-        "MiniMax H3",
-        "3:4",
-        "Native — 864×1184",
-        32,
-        false,
-        "lanczos",
-        "none",
-        "#000000",
-        true
-      ],
-      "widgets_values_named": {
-        "model": "MiniMax H3",
-        "aspect_ratio": "3:4",
-        "resolution": "Native — 864×1184",
-        "divisible_by": 32,
-        "upscale": false,
-        "upscale_method": "lanczos",
-        "small_image_mode": "none",
-        "pad_color": "#000000",
-        "use_image_aspect": true
-      },
-      "color": "#223",
-      "bgcolor": "#335"
+      "color": "#d350ac",
+      "bgcolor": "#3e2b38"
     },
     {
       "id": 262,
@@ -486,7 +353,7 @@
         690
       ],
       "flags": {},
-      "order": 9,
+      "order": 8,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -501,8 +368,7 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            576,
-            597
+            620
           ]
         },
         {
@@ -515,31 +381,31 @@
       ],
       "title": "First Frame",
       "widgets_values": [
-        "41511452.jpg",
+        "S02_EP11_HotelCorrect_076_v01.jpg",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "41511452.jpg",
+        "image": "S02_EP11_HotelCorrect_076_v01.jpg",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
-      "color": "#1f9e6a",
-      "bgcolor": "#23362f"
+      "color": "#d57bba",
+      "bgcolor": "#3f313b"
     },
     {
       "id": 218,
       "type": "Fast Groups Bypasser (rgthree)",
       "pos": [
-        -194.63349464719698,
-        5526.799405235559
+        -230,
+        5540
       ],
       "size": [
         332.60775789062507,
         107.1064783593747
       ],
       "flags": {},
-      "order": 10,
+      "order": 9,
       "mode": 0,
       "properties": {
         "matchColors": "Yellow",
@@ -566,7 +432,7 @@
       "id": 105,
       "type": "4c314f31-ecda-4b08-ae98-faaba1bf613f",
       "pos": [
-        -885,
+        -910.207183961601,
         5554.268778351653
       ],
       "size": [
@@ -574,7 +440,7 @@
         350
       ],
       "flags": {},
-      "order": 15,
+      "order": 16,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -586,12 +452,12 @@
           "name": "first_frame",
           "shape": 7,
           "type": "IMAGE",
-          "link": 578
+          "link": 617
         },
         {
           "name": "last_frame",
           "type": "IMAGE",
-          "link": 579
+          "link": 618
         },
         {
           "name": "width",
@@ -599,7 +465,7 @@
           "widget": {
             "name": "width"
           },
-          "link": 485
+          "link": 608
         },
         {
           "name": "height",
@@ -607,7 +473,7 @@
           "widget": {
             "name": "height"
           },
-          "link": 486
+          "link": 609
         },
         {
           "name": "noise_seed",
@@ -624,7 +490,7 @@
           "widget": {
             "name": "value_1"
           },
-          "link": null
+          "link": 619
         },
         {
           "name": "prompt",
@@ -632,7 +498,7 @@
           "widget": {
             "name": "prompt"
           },
-          "link": 598
+          "link": 614
         }
       ],
       "outputs": [
@@ -658,26 +524,26 @@
         1344,
         624274085956692,
         5,
+        "",
         "PRISM_DMAD_PDMD_int8.safetensors",
         8,
         "euler",
         "beta57",
         12,
-        3,
-        ""
+        3
       ],
       "widgets_values_named": {
         "width": "",
         "height": 1344,
         "noise_seed": 624274085956692,
         "value_1": 5,
+        "prompt": "",
         "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
         "steps": 8,
         "sampler_name": "euler",
         "scheduler": "beta57",
         "shift_video": 12,
-        "shift_audio": 3,
-        "prompt": ""
+        "shift_audio": 3
       },
       "color": "#6a3fcf",
       "bgcolor": "#2f283e"
@@ -686,15 +552,15 @@
       "id": 253,
       "type": "a49be471-076f-401b-90a2-9178647f415b",
       "pos": [
-        -199.8078297678766,
-        4887.750937417394
+        -230,
+        4900
       ],
       "size": [
         327.9875058760092,
         220.77407256080824
       ],
       "flags": {},
-      "order": 16,
+      "order": 17,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -742,15 +608,15 @@
       "id": 126,
       "type": "VHS_VideoCombine",
       "pos": [
-        750,
-        4940
+        738.300472296852,
+        4949.1390076045345
       ],
       "size": [
         511.3966496168314,
         334
       ],
       "flags": {},
-      "order": 18,
+      "order": 19,
       "mode": 4,
       "properties": {
         "cnr_id": "comfyui-videohelpersuite",
@@ -872,15 +738,15 @@
       "id": 274,
       "type": "PixaromaSeed",
       "pos": [
-        -1200,
-        5370
+        -1205.4558022278031,
+        5526.799405235559
       ],
       "size": [
         270.0892968750002,
-        254
+        246
       ],
       "flags": {},
-      "order": 11,
+      "order": 10,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -921,15 +787,15 @@
       "id": 276,
       "type": "PixaromaSaveVideo",
       "pos": [
-        181.30718327312547,
-        4950.214918976653
+        164.1221251253515,
+        4955.409610353213
       ],
       "size": [
         500.41723046874995,
         954.0538593749998
       ],
       "flags": {},
-      "order": 17,
+      "order": 18,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -937,18 +803,18 @@
         "Node name for S&R": "PixaromaSaveVideo",
         "saveVideoState": "{\"version\":1,\"folder\":\"MMH3\",\"pattern\":\"FL2VA_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
         "pixSvLastRun": {
-          "filename": "FL2VA_2026-12-19_005.mp4",
+          "filename": "FL2VA_2026-12-23_002.mp4",
           "subfolder": "MMH3",
           "type": "output",
           "token": "",
           "status": {
             "saved": 1,
             "folder": "/workspace/runpod-slim/ComfyUI/output/MMH3",
-            "w": 832,
-            "h": 1216,
-            "frames": 124,
+            "w": 1344,
+            "h": 768,
+            "frames": 243,
             "fps": 24,
-            "duration": 5.17,
+            "duration": 10.12,
             "format": "mp4",
             "depth": "8-bit",
             "crf": 19,
@@ -991,10 +857,194 @@
       "bgcolor": "#233639"
     },
     {
-      "id": 284,
+      "id": 286,
+      "type": "PixaromaLabel",
+      "pos": [
+        -2210,
+        4620
+      ],
+      "size": [
+        560,
+        118
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaLabel",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#ec4899\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#ec4899\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 287,
+      "type": "PixaromaLabel",
+      "pos": [
+        -2210,
+        4740
+      ],
+      "size": [
+        142,
+        73
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaLabel",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "{\"text\":\"FL2VA\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#f472b6\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"FL2VA\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#f472b6\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 288,
+      "type": "ComfyUI-PerfectVideoResolution",
+      "pos": [
+        -1220,
+        4900
+      ],
+      "size": [
+        271.712890625,
+        561
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-PerfectVideoResolution",
+        "ver": "51969284b70f9769fe5952496a5e97c06927db7b",
+        "Node name for S&R": "ComfyUI-PerfectVideoResolution",
+        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
+      },
+      "inputs": [
+        {
+          "name": "image1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 620
+        },
+        {
+          "name": "image2",
+          "type": "IMAGE",
+          "link": 621
+        },
+        {
+          "name": "image3",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            608
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            609
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "resolution_info",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "IMAGE1",
+          "type": "IMAGE",
+          "links": [
+            615,
+            617
+          ]
+        },
+        {
+          "name": "IMAGE2",
+          "type": "IMAGE",
+          "links": [
+            616,
+            618
+          ]
+        },
+        {
+          "name": "IMAGE3",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "MiniMax H3",
+        "16:9",
+        "Native — 1344×768",
+        16,
+        false,
+        "lanczos",
+        "none",
+        "#000000",
+        false,
+        ""
+      ],
+      "widgets_values_named": {
+        "model": "MiniMax H3",
+        "aspect_ratio": "16:9",
+        "resolution": "Native — 1344×768",
+        "divisible_by": 16,
+        "upscale": false,
+        "upscale_method": "lanczos",
+        "small_image_mode": "none",
+        "pad_color": "#000000",
+        "use_image_aspect": false,
+        "pvr_panel": ""
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 289,
       "type": "QwenVL_Unified",
       "pos": [
-        -890,
+        -915.2590520972439,
         4900
       ],
       "size": [
@@ -1002,7 +1052,7 @@
         578
       ],
       "flags": {},
-      "order": 13,
+      "order": 15,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-QwenVL-Mod",
@@ -1014,17 +1064,15 @@
           "name": "image",
           "shape": 7,
           "type": "IMAGE",
-          "link": 597
+          "link": 615
         },
         {
           "name": "image2",
-          "shape": 7,
           "type": "IMAGE",
-          "link": 599
+          "link": 616
         },
         {
           "name": "image3",
-          "shape": 7,
           "type": "IMAGE",
           "link": null
         },
@@ -1040,40 +1088,47 @@
           "name": "PROMPT",
           "type": "STRING",
           "links": [
-            598
+            614
+          ]
+        },
+        {
+          "name": "duration",
+          "type": "FLOAT",
+          "links": [
+            619
           ]
         }
       ],
       "widgets_values": [
         "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
-        "MiniMax › NSFW FL2VA Loop",
+        "MiniMax › NSFW FL2VA",
         "None",
         "None",
         "",
         8192,
         false,
-        2324968078,
+        730018292,
         "randomize",
         false,
         false,
         16,
-        "5s",
+        "10s",
         ""
       ],
       "widgets_values_named": {
         "model_name": "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
-        "preset_prompt": "MiniMax › NSFW FL2VA Loop",
+        "preset_prompt": "MiniMax › NSFW FL2VA",
         "camera_tag": "None",
         "style_tag": "None",
         "prompt": "",
         "max_tokens": 8192,
         "keep_model_loaded": false,
-        "seed": 2324968078,
+        "seed": 730018292,
         "control_after_generate": "randomize",
         "keep_last_prompt": false,
         "passthrough": false,
         "frame_count": 16,
-        "duration": "5s",
+        "duration": "10s",
         "forge_face": ""
       },
       "color": "#181827",
@@ -1114,22 +1169,6 @@
       "IMAGE"
     ],
     [
-      576,
-      261,
-      0,
-      226,
-      0,
-      "IMAGE"
-    ],
-    [
-      577,
-      263,
-      0,
-      226,
-      1,
-      "IMAGE"
-    ],
-    [
       551,
       262,
       4,
@@ -1162,32 +1201,64 @@
       "STRING"
     ],
     [
-      578,
-      226,
-      2,
+      615,
+      288,
+      4,
+      289,
+      0,
+      "IMAGE"
+    ],
+    [
+      616,
+      288,
+      5,
+      289,
+      1,
+      "IMAGE"
+    ],
+    [
+      620,
+      261,
+      0,
+      288,
+      0,
+      "IMAGE"
+    ],
+    [
+      621,
+      263,
+      0,
+      288,
+      1,
+      "IMAGE"
+    ],
+    [
+      617,
+      288,
+      4,
       105,
       0,
       "IMAGE"
     ],
     [
-      579,
-      226,
-      3,
+      618,
+      288,
+      5,
       105,
       1,
       "IMAGE"
     ],
     [
-      485,
-      226,
+      608,
+      288,
       0,
       105,
       2,
       "INT"
     ],
     [
-      486,
-      226,
+      609,
+      288,
       1,
       105,
       3,
@@ -1202,28 +1273,20 @@
       "INT"
     ],
     [
-      598,
-      284,
+      619,
+      289,
+      1,
+      105,
+      5,
+      "FLOAT"
+    ],
+    [
+      614,
+      289,
       0,
       105,
       6,
       "STRING"
-    ],
-    [
-      597,
-      261,
-      0,
-      284,
-      0,
-      "IMAGE"
-    ],
-    [
-      599,
-      263,
-      0,
-      284,
-      1,
-      "IMAGE"
     ]
   ],
   "groups": [
@@ -1231,8 +1294,8 @@
       "id": 9,
       "title": "24FPS",
       "bounding": [
-        160,
-        4870,
+        142.81494185222607,
+        4875.19469137656,
         539.5547030455247,
         1066.2056821192382
       ],
@@ -1243,8 +1306,8 @@
       "id": 10,
       "title": "48FPS",
       "bounding": [
-        730,
-        4870,
+        718.300472296852,
+        4879.1390076045345,
         541.1347863355813,
         1076.5950648723574
       ],
@@ -1259,8 +1322,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 27,
-          "lastNodeId": 284,
-          "lastLinkId": 599,
+          "lastNodeId": 289,
+          "lastLinkId": 621,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1293,8 +1356,8 @@
               195
             ],
             "pos": [
-              -2518.7302737339287,
-              4772.217538825323
+              -2518.730309111199,
+              4772.217569451474
             ]
           },
           {
@@ -1306,8 +1369,8 @@
               541
             ],
             "pos": [
-              -2518.7302737339287,
-              4792.217513891983
+              -2518.730309111199,
+              4792.217567687859
             ]
           },
           {
@@ -1318,8 +1381,8 @@
               200
             ],
             "pos": [
-              -2518.7302737339287,
-              4812.217540263785
+              -2518.730309111199,
+              4812.217565924244
             ]
           },
           {
@@ -1330,8 +1393,8 @@
               201
             ],
             "pos": [
-              -2518.7302737339287,
-              4832.217566635585
+              -2518.730309111199,
+              4832.217564160629
             ]
           },
           {
@@ -1342,8 +1405,8 @@
               566
             ],
             "pos": [
-              -2518.7302737339287,
-              4852.217541702246
+              -2518.730309111199,
+              4852.217562397013
             ]
           },
           {
@@ -1355,80 +1418,8 @@
             ],
             "label": "duration",
             "pos": [
-              -2518.7302737339287,
-              4876.217573348407
-            ]
-          },
-          {
-            "id": "9a6d2811-673c-47e0-aa94-dda7c83621e4",
-            "name": "unet_name",
-            "type": "COMBO",
-            "linkIds": [
-              221
-            ],
-            "pos": [
-              -2518.7302737339287,
-              4904.217558963789
-            ]
-          },
-          {
-            "id": "80bcb0d0-c19a-4bb7-a89d-5a7e0090203b",
-            "name": "steps",
-            "type": "INT",
-            "linkIds": [
-              277
-            ],
-            "pos": [
-              -2518.7302737339287,
-              4932.21754457917
-            ]
-          },
-          {
-            "id": "25b87405-8ece-486c-91c3-bbe91b253dd9",
-            "name": "sampler_name",
-            "type": "COMBO",
-            "linkIds": [
-              463
-            ],
-            "pos": [
-              -2518.7302737339287,
-              4960.217530194551
-            ]
-          },
-          {
-            "id": "d100cb78-9f40-4807-8e0f-074b266bf24f",
-            "name": "scheduler",
-            "type": "COMBO",
-            "linkIds": [
-              466
-            ],
-            "pos": [
-              -2518.7302737339287,
-              4988.2175671150735
-            ]
-          },
-          {
-            "id": "af12ceee-a5ee-452d-b904-0bf02fd912b8",
-            "name": "shift_video",
-            "type": "FLOAT",
-            "linkIds": [
-              467
-            ],
-            "pos": [
-              -2518.7302737339287,
-              5016.217604035594
-            ]
-          },
-          {
-            "id": "caf0127d-fc5b-4132-a887-6215e9d93893",
-            "name": "shift_audio",
-            "type": "FLOAT",
-            "linkIds": [
-              468
-            ],
-            "pos": [
-              -2518.7302737339287,
-              5044.217538345835
+              -2518.730309111199,
+              4872.2175606333985
             ]
           },
           {
@@ -1439,8 +1430,80 @@
               592
             ],
             "pos": [
-              -2518.7302737339287,
-              5068.217518686856
+              -2518.730309111199,
+              4892.217558869783
+            ]
+          },
+          {
+            "id": "9a6d2811-673c-47e0-aa94-dda7c83621e4",
+            "name": "unet_name",
+            "type": "COMBO",
+            "linkIds": [
+              221
+            ],
+            "pos": [
+              -2518.730309111199,
+              4916.2175284474215
+            ]
+          },
+          {
+            "id": "80bcb0d0-c19a-4bb7-a89d-5a7e0090203b",
+            "name": "steps",
+            "type": "INT",
+            "linkIds": [
+              277
+            ],
+            "pos": [
+              -2518.730309111199,
+              4944.217563719724
+            ]
+          },
+          {
+            "id": "25b87405-8ece-486c-91c3-bbe91b253dd9",
+            "name": "sampler_name",
+            "type": "COMBO",
+            "linkIds": [
+              463
+            ],
+            "pos": [
+              -2518.730309111199,
+              4972.217598992028
+            ]
+          },
+          {
+            "id": "d100cb78-9f40-4807-8e0f-074b266bf24f",
+            "name": "scheduler",
+            "type": "COMBO",
+            "linkIds": [
+              466
+            ],
+            "pos": [
+              -2518.730309111199,
+              5000.21753991092
+            ]
+          },
+          {
+            "id": "af12ceee-a5ee-452d-b904-0bf02fd912b8",
+            "name": "shift_video",
+            "type": "FLOAT",
+            "linkIds": [
+              467
+            ],
+            "pos": [
+              -2518.730309111199,
+              5028.217575183223
+            ]
+          },
+          {
+            "id": "caf0127d-fc5b-4132-a887-6215e9d93893",
+            "name": "shift_audio",
+            "type": "FLOAT",
+            "linkIds": [
+              468
+            ],
+            "pos": [
+              -2518.730309111199,
+              5056.217516102115
             ]
           }
         ],
@@ -1454,7 +1517,7 @@
             ],
             "pos": [
               690,
-              4840.0000171017155
+              4839.99998951629
             ]
           },
           {
@@ -1466,7 +1529,7 @@
             ],
             "pos": [
               690,
-              4859.999994299428
+              4859.999982527151
             ]
           }
         ],
@@ -2732,9 +2795,17 @@
             "type": "FLOAT"
           },
           {
-            "id": 221,
+            "id": 592,
             "origin_id": -10,
             "origin_slot": 6,
+            "target_id": 104,
+            "target_slot": 2,
+            "type": "STRING"
+          },
+          {
+            "id": 221,
+            "origin_id": -10,
+            "origin_slot": 7,
             "target_id": 6,
             "target_slot": 0,
             "type": "COMBO"
@@ -2742,7 +2813,7 @@
           {
             "id": 277,
             "origin_id": -10,
-            "origin_slot": 7,
+            "origin_slot": 8,
             "target_id": 9,
             "target_slot": 2,
             "type": "INT"
@@ -2750,7 +2821,7 @@
           {
             "id": 463,
             "origin_id": -10,
-            "origin_slot": 8,
+            "origin_slot": 9,
             "target_id": 202,
             "target_slot": 0,
             "type": "COMBO"
@@ -2758,7 +2829,7 @@
           {
             "id": 466,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 10,
             "target_id": 9,
             "target_slot": 1,
             "type": "COMBO"
@@ -2766,7 +2837,7 @@
           {
             "id": 467,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 11,
             "target_id": 203,
             "target_slot": 1,
             "type": "FLOAT"
@@ -2774,18 +2845,10 @@
           {
             "id": 468,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 12,
             "target_id": 203,
             "target_slot": 2,
             "type": "FLOAT"
-          },
-          {
-            "id": 592,
-            "origin_id": -10,
-            "origin_slot": 12,
-            "target_id": 104,
-            "target_slot": 2,
-            "type": "STRING"
           }
         ],
         "extra": {
@@ -2797,8 +2860,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 27,
-          "lastNodeId": 284,
-          "lastLinkId": 599,
+          "lastNodeId": 289,
+          "lastLinkId": 621,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3366,17 +3429,18 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6830134553650706,
+      "scale": 0.6209213230591553,
       "offset": [
-        2949.1003908864977,
-        -4390.991183200581
+        2769.59937209475,
+        -4473.101345162242
       ]
     }
   },
   "extensions": {
     "seed_widgets": {
       "105": 2,
-      "274": 1
+      "274": 1,
+      "284": 7
     },
     "models": []
   },
@@ -3384,6 +3448,6 @@
   "seed_widgets": {
     "105": 2,
     "274": 1,
-    "284": 7
+    "289": 7
   }
 }

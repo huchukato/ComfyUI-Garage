@@ -1,8 +1,8 @@
 {
   "id": "b25965af-2005-4e6d-b188-e9c5ea0224c8",
   "revision": 0,
-  "last_node_id": 287,
-  "last_link_id": 652,
+  "last_node_id": 288,
+  "last_link_id": 673,
   "nodes": [
     {
       "id": 126,
@@ -247,7 +247,7 @@
         "ver": "a63a793842dfd59013d0df0e749ffd4441678307",
         "Node name for S&R": "PixaromaRunTimer",
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 162474.60000002384
+        "runTimerLastMs": 67683
       },
       "inputs": [],
       "outputs": [],
@@ -411,12 +411,12 @@
       "id": 105,
       "type": "4c314f31-ecda-4b08-ae98-faaba1bf613f",
       "pos": [
-        -887.146463769227,
-        5617.240584932625
+        -860.9798018864913,
+        5514.382213555729
       ],
       "size": [
-        663.3486764303079,
-        480
+        630.7487342800779,
+        480.4714468398779
       ],
       "flags": {},
       "order": 23,
@@ -432,21 +432,21 @@
           "name": "image",
           "shape": 7,
           "type": "IMAGE",
-          "link": 630
+          "link": 669
         },
         {
           "label": "ref2",
           "name": "image2",
           "shape": 7,
           "type": "IMAGE",
-          "link": 560
+          "link": 671
         },
         {
           "label": "ref3",
           "name": "ref_images.ref_image_2",
           "shape": 7,
           "type": "IMAGE",
-          "link": 588
+          "link": 673
         },
         {
           "label": "ref4_video",
@@ -466,7 +466,7 @@
           "widget": {
             "name": "width"
           },
-          "link": 474
+          "link": 666
         },
         {
           "name": "height",
@@ -474,7 +474,7 @@
           "widget": {
             "name": "height"
           },
-          "link": 475
+          "link": 667
         },
         {
           "name": "noise_seed",
@@ -491,7 +491,15 @@
           "widget": {
             "name": "value_1"
           },
-          "link": null
+          "link": 662
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 648
         },
         {
           "label": "solattn_tau",
@@ -510,14 +518,6 @@
             "name": "strength_model"
           },
           "link": null
-        },
-        {
-          "name": "prompt",
-          "type": "STRING",
-          "widget": {
-            "name": "prompt"
-          },
-          "link": 648
         }
       ],
       "outputs": [
@@ -565,6 +565,7 @@
         1344,
         662541240765331,
         5,
+        "",
         "PRISM_DMAD_PDMD_int8.safetensors",
         8,
         "euler",
@@ -573,14 +574,14 @@
         3,
         1,
         "mmh3-cinematic-lora-v2.safetensors",
-        1,
-        ""
+        1
       ],
       "widgets_values_named": {
         "width": "[SBJ1] apre il vestito di [SBJ2] e le afferra entrambi i seni. [KISS]",
         "height": 1344,
         "noise_seed": 662541240765331,
         "value_1": 5,
+        "prompt": "",
         "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
         "steps": 8,
         "sampler_name": "euler",
@@ -589,112 +590,10 @@
         "shift_audio": 3,
         "selection.tau": 1,
         "lora_name": "mmh3-cinematic-lora-v2.safetensors",
-        "strength_model": 1,
-        "prompt": ""
+        "strength_model": 1
       },
       "color": "#6a5fd3",
       "bgcolor": "#2f2d3e"
-    },
-    {
-      "id": 220,
-      "type": "ComfyUI-PerfectVideoResolution",
-      "pos": [
-        -1174.6503882457964,
-        4833.056457707805
-      ],
-      "size": [
-        271.712890625,
-        400
-      ],
-      "flags": {},
-      "order": 8,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "ComfyUI-PerfectVideoResolution",
-        "ver": "51969284b70f9769fe5952496a5e97c06927db7b",
-        "Node name for S&R": "ComfyUI-PerfectVideoResolution",
-        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
-      },
-      "inputs": [
-        {
-          "name": "image",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "image2",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "mask",
-          "shape": 7,
-          "type": "MASK",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "width",
-          "type": "INT",
-          "links": [
-            474
-          ]
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": [
-            475
-          ]
-        },
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": []
-        },
-        {
-          "name": "IMAGE2",
-          "type": "IMAGE",
-          "links": []
-        },
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": null
-        },
-        {
-          "name": "resolution_info",
-          "type": "STRING",
-          "links": null
-        }
-      ],
-      "widgets_values": [
-        "MiniMax H3",
-        "9:16",
-        "Native — 768×1344",
-        32,
-        false,
-        "lanczos",
-        "none",
-        "#FFFFFF",
-        true
-      ],
-      "widgets_values_named": {
-        "model": "MiniMax H3",
-        "aspect_ratio": "9:16",
-        "resolution": "Native — 768×1344",
-        "divisible_by": 32,
-        "upscale": false,
-        "upscale_method": "lanczos",
-        "small_image_mode": "none",
-        "pad_color": "#FFFFFF",
-        "use_image_aspect": true
-      },
-      "color": "#223",
-      "bgcolor": "#335"
     },
     {
       "id": 261,
@@ -708,7 +607,7 @@
         106
       ],
       "flags": {},
-      "order": 21,
+      "order": 20,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -768,7 +667,7 @@
         639.690681039332
       ],
       "flags": {},
-      "order": 9,
+      "order": 8,
       "mode": 4,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -782,8 +681,7 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            560,
-            650
+            664
           ]
         },
         {
@@ -818,7 +716,7 @@
         639.9648296652977
       ],
       "flags": {},
-      "order": 10,
+      "order": 9,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -832,8 +730,7 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            630,
-            649
+            663
           ]
         },
         {
@@ -870,7 +767,7 @@
         665.5856578976764
       ],
       "flags": {},
-      "order": 11,
+      "order": 10,
       "mode": 4,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -917,6 +814,11 @@
           "name": "duration",
           "type": "FLOAT",
           "links": null
+        },
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": null
         }
       ],
       "title": "Reference Video",
@@ -949,15 +851,15 @@
       "id": 264,
       "type": "PixaromaGroupSwitch",
       "pos": [
-        -1160,
-        5600
+        -1166.485486027732,
+        5753.105208216704
       ],
       "size": [
-        247,
-        182.1489103829481
+        260.2535976019585,
+        182
       ],
       "flags": {},
-      "order": 12,
+      "order": 11,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -1034,7 +936,7 @@
       "flags": {
         "no_title": true
       },
-      "order": 13,
+      "order": 12,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -1067,7 +969,7 @@
       "flags": {
         "no_title": true
       },
-      "order": 14,
+      "order": 13,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -1170,7 +1072,7 @@
       "flags": {
         "no_title": true
       },
-      "order": 15,
+      "order": 14,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -1201,7 +1103,7 @@
         639.9648296652977
       ],
       "flags": {},
-      "order": 16,
+      "order": 15,
       "mode": 4,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -1215,8 +1117,7 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            588,
-            651
+            665
           ]
         },
         {
@@ -1251,7 +1152,7 @@
         134
       ],
       "flags": {},
-      "order": 17,
+      "order": 16,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -1321,7 +1222,7 @@
       "flags": {
         "no_title": true
       },
-      "order": 18,
+      "order": 17,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -1352,7 +1253,7 @@
         102.24406485424515
       ],
       "flags": {},
-      "order": 19,
+      "order": 18,
       "mode": 0,
       "properties": {
         "matchColors": "Cyan",
@@ -1395,7 +1296,7 @@
         "Node name for S&R": "PixaromaSaveVideo",
         "saveVideoState": "{\"version\":1,\"folder\":\"MMH3\",\"pattern\":\"R2VA_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
         "pixSvLastRun": {
-          "filename": "R2VA_2026-12-18_001.mp4",
+          "filename": "R2VA_2026-12-23_003.mp4",
           "subfolder": "MMH3",
           "type": "output",
           "token": "",
@@ -1452,15 +1353,15 @@
       "id": 285,
       "type": "PixaromaSeed",
       "pos": [
-        -1170,
-        5290
+        -1176.3211853007735,
+        5455.2743515807315
       ],
       "size": [
         270.0892968750002,
-        254
+        246
       ],
       "flags": {},
-      "order": 20,
+      "order": 19,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -1521,28 +1422,30 @@
           "name": "image",
           "shape": 7,
           "type": "IMAGE",
-          "link": 649
+          "link": 668
         },
         {
           "name": "image2",
+          "shape": 7,
           "type": "IMAGE",
-          "link": 650
+          "link": 670
         },
         {
           "name": "image3",
+          "shape": 7,
           "type": "IMAGE",
-          "link": 651
-        },
-        {
-          "name": "image4",
-          "type": "IMAGE",
-          "link": null
+          "link": 672
         },
         {
           "name": "video",
           "shape": 7,
           "type": "IMAGE",
           "link": 652
+        },
+        {
+          "name": "image4",
+          "type": "IMAGE",
+          "link": null
         }
       ],
       "outputs": [
@@ -1552,6 +1455,13 @@
           "links": [
             648
           ]
+        },
+        {
+          "name": "duration",
+          "type": "FLOAT",
+          "links": [
+            662
+          ]
         }
       ],
       "widgets_values": [
@@ -1559,10 +1469,10 @@
         "MiniMax › NSFW R2VA",
         "None",
         "None",
-        "__mmh3/nsf",
+        "__mmh3/nsfw/act/breastplay__",
         8192,
         false,
-        1661609702,
+        4043892848,
         "randomize",
         false,
         false,
@@ -1575,10 +1485,10 @@
         "preset_prompt": "MiniMax › NSFW R2VA",
         "camera_tag": "None",
         "style_tag": "None",
-        "prompt": "__mmh3/nsf",
+        "prompt": "__mmh3/nsfw/act/breastplay__",
         "max_tokens": 8192,
         "keep_model_loaded": false,
-        "seed": 1661609702,
+        "seed": 4043892848,
         "control_after_generate": "randomize",
         "keep_last_prompt": false,
         "passthrough": false,
@@ -1588,6 +1498,137 @@
       },
       "color": "#181827",
       "bgcolor": "#10101b"
+    },
+    {
+      "id": 288,
+      "type": "ComfyUI-PerfectVideoResolution",
+      "pos": [
+        -1174.6503882457964,
+        4833.056457707805
+      ],
+      "size": [
+        271.712890625,
+        519
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-PerfectVideoResolution",
+        "ver": "51969284b70f9769fe5952496a5e97c06927db7b",
+        "Node name for S&R": "ComfyUI-PerfectVideoResolution",
+        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
+      },
+      "inputs": [
+        {
+          "name": "image1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 663
+        },
+        {
+          "name": "image2",
+          "type": "IMAGE",
+          "link": 664
+        },
+        {
+          "name": "image3",
+          "type": "IMAGE",
+          "link": 665
+        },
+        {
+          "name": "image4",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            666
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            667
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "resolution_info",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "IMAGE1",
+          "type": "IMAGE",
+          "links": [
+            668,
+            669
+          ]
+        },
+        {
+          "name": "IMAGE2",
+          "type": "IMAGE",
+          "links": [
+            670,
+            671
+          ]
+        },
+        {
+          "name": "IMAGE3",
+          "type": "IMAGE",
+          "links": [
+            672,
+            673
+          ]
+        },
+        {
+          "name": "IMAGE4",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "MiniMax H3",
+        "9:16",
+        "Native — 768×1344",
+        32,
+        false,
+        "lanczos",
+        "none",
+        "#FFFFFF",
+        false,
+        ""
+      ],
+      "widgets_values_named": {
+        "model": "MiniMax H3",
+        "aspect_ratio": "9:16",
+        "resolution": "Native — 768×1344",
+        "divisible_by": 32,
+        "upscale": false,
+        "upscale_method": "lanczos",
+        "small_image_mode": "none",
+        "pad_color": "#FFFFFF",
+        "use_image_aspect": false,
+        "pvr_panel": ""
+      },
+      "color": "#223",
+      "bgcolor": "#335"
     }
   ],
   "links": [
@@ -1624,6 +1665,14 @@
       "IMAGE"
     ],
     [
+      576,
+      105,
+      2,
+      268,
+      0,
+      "MODEL"
+    ],
+    [
       561,
       261,
       4,
@@ -1638,30 +1687,6 @@
       126,
       2,
       "AUDIO"
-    ],
-    [
-      626,
-      105,
-      1,
-      284,
-      1,
-      "AUDIO"
-    ],
-    [
-      624,
-      261,
-      4,
-      284,
-      2,
-      "STRING"
-    ],
-    [
-      576,
-      105,
-      2,
-      268,
-      0,
-      "MODEL"
     ],
     [
       577,
@@ -1680,27 +1705,27 @@
       "VAE"
     ],
     [
-      630,
-      259,
-      0,
-      105,
-      0,
-      "IMAGE"
-    ],
-    [
-      560,
-      260,
-      0,
+      626,
       105,
       1,
-      "IMAGE"
+      284,
+      1,
+      "AUDIO"
     ],
     [
-      588,
-      272,
-      0,
-      105,
+      624,
+      261,
+      4,
+      284,
       2,
+      "STRING"
+    ],
+    [
+      652,
+      263,
+      0,
+      287,
+      3,
       "IMAGE"
     ],
     [
@@ -1720,22 +1745,6 @@
       "MODEL"
     ],
     [
-      474,
-      220,
-      0,
-      105,
-      5,
-      "INT"
-    ],
-    [
-      475,
-      220,
-      1,
-      105,
-      6,
-      "INT"
-    ],
-    [
       628,
       285,
       0,
@@ -1744,43 +1753,107 @@
       "INT"
     ],
     [
+      662,
+      287,
+      1,
+      105,
+      8,
+      "FLOAT"
+    ],
+    [
       648,
       287,
       0,
       105,
-      11,
+      9,
       "STRING"
     ],
     [
-      649,
+      663,
       259,
       0,
+      288,
+      0,
+      "IMAGE"
+    ],
+    [
+      664,
+      260,
+      0,
+      288,
+      1,
+      "IMAGE"
+    ],
+    [
+      665,
+      272,
+      0,
+      288,
+      2,
+      "IMAGE"
+    ],
+    [
+      666,
+      288,
+      0,
+      105,
+      5,
+      "INT"
+    ],
+    [
+      667,
+      288,
+      1,
+      105,
+      6,
+      "INT"
+    ],
+    [
+      668,
+      288,
+      4,
       287,
       0,
       "IMAGE"
     ],
     [
-      650,
-      260,
+      669,
+      288,
+      4,
+      105,
       0,
+      "IMAGE"
+    ],
+    [
+      670,
+      288,
+      5,
       287,
       1,
       "IMAGE"
     ],
     [
-      651,
-      272,
-      0,
+      671,
+      288,
+      5,
+      105,
+      1,
+      "IMAGE"
+    ],
+    [
+      672,
+      288,
+      6,
       287,
       2,
       "IMAGE"
     ],
     [
-      652,
-      263,
-      0,
-      287,
-      4,
+      673,
+      288,
+      6,
+      105,
+      2,
       "IMAGE"
     ]
   ],
@@ -1877,8 +1950,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 34,
-          "lastNodeId": 287,
-          "lastLinkId": 652,
+          "lastNodeId": 288,
+          "lastLinkId": 673,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1889,8 +1962,8 @@
           "bounding": [
             -2560,
             4720,
-            147.9609375,
-            548
+            158.056640625,
+            388
           ]
         },
         "outputNode": {
@@ -1899,7 +1972,7 @@
             690,
             4810,
             128,
-            168
+            128
           ]
         },
         "inputs": [
@@ -1912,8 +1985,8 @@
             ],
             "label": "ref1",
             "pos": [
-              -2412.039076436351,
-              4750.000000520985
+              -2412.0390734070206,
+              4749.999999856486
             ]
           },
           {
@@ -1925,8 +1998,8 @@
             ],
             "label": "ref2",
             "pos": [
-              -2412.039076436351,
-              4770.000012764135
+              -2412.0390734070206,
+              4769.999986653251
             ]
           },
           {
@@ -1938,8 +2011,8 @@
             ],
             "label": "ref3",
             "pos": [
-              -2412.039076436351,
-              4789.999989319806
+              -2412.0390734070206,
+              4789.999993111355
             ]
           },
           {
@@ -1951,8 +2024,8 @@
             ],
             "label": "ref4_video",
             "pos": [
-              -2412.039076436351,
-              4810.000001562955
+              -2412.0390734070206,
+              4809.99997990812
             ]
           },
           {
@@ -1964,8 +2037,8 @@
               591
             ],
             "pos": [
-              -2412.039076436351,
-              4830.000013806105
+              -2412.0390734070206,
+              4829.999966704884
             ]
           },
           {
@@ -1976,8 +2049,8 @@
               486
             ],
             "pos": [
-              -2412.039076436351,
-              4849.999990361776
+              -2412.0390734070206,
+              4849.999992824328
             ]
           },
           {
@@ -1988,8 +2061,8 @@
               487
             ],
             "pos": [
-              -2412.039076436351,
-              4869.999966917448
+              -2412.0390734070206,
+              4870.000018943773
             ]
           },
           {
@@ -2000,8 +2073,8 @@
               627
             ],
             "pos": [
-              -2412.039076436351,
-              4889.999979160597
+              -2412.0390734070206,
+              4890.000005740538
             ]
           },
           {
@@ -2013,8 +2086,20 @@
             ],
             "label": "duration",
             "pos": [
-              -2412.039076436351,
-              4913.999986714881
+              -2412.0390734070206,
+              4909.999992537302
+            ]
+          },
+          {
+            "id": "5ba11838-69f9-43e0-951f-4f27491a9693",
+            "name": "prompt",
+            "type": "STRING",
+            "linkIds": [
+              647
+            ],
+            "pos": [
+              -2412.0390734070206,
+              4929.999979334067
             ]
           },
           {
@@ -2025,8 +2110,8 @@
               221
             ],
             "pos": [
-              -2412.039076436351,
-              4941.9999895802985
+              -2412.0390734070206,
+              4953.999987083791
             ]
           },
           {
@@ -2037,8 +2122,8 @@
               273
             ],
             "pos": [
-              -2412.039076436351,
-              4969.999992445716
+              -2412.0390734070206,
+              4981.999976463798
             ]
           },
           {
@@ -2049,8 +2134,8 @@
               462
             ],
             "pos": [
-              -2412.039076436351,
-              4997.999959623657
+              -2412.0390734070206,
+              5009.999965843804
             ]
           },
           {
@@ -2061,8 +2146,8 @@
               463
             ],
             "pos": [
-              -2412.039076436351,
-              5025.999962489074
+              -2412.0390734070206,
+              5037.9999552238105
             ]
           },
           {
@@ -2073,8 +2158,8 @@
               464
             ],
             "pos": [
-              -2412.039076436351,
-              5054.00000104197
+              -2412.0390734070206,
+              5065.9999839264965
             ]
           },
           {
@@ -2085,8 +2170,8 @@
               465
             ],
             "pos": [
-              -2412.039076436351,
-              5082.000003907388
+              -2412.0390734070206,
+              5093.9999733065015
             ]
           },
           {
@@ -2098,8 +2183,8 @@
             ],
             "label": "solattn_tau",
             "pos": [
-              -2412.039076436351,
-              5109.999971085328
+              -2412.0390734070206,
+              5121.999962686508
             ]
           },
           {
@@ -2110,8 +2195,8 @@
               608
             ],
             "pos": [
-              -2412.039076436351,
-              5137.999938263268
+              -2412.0390734070206,
+              5149.999991389194
             ]
           },
           {
@@ -2123,20 +2208,8 @@
             ],
             "label": "strength_lora",
             "pos": [
-              -2412.039076436351,
-              5165.999976816164
-            ]
-          },
-          {
-            "id": "5ba11838-69f9-43e0-951f-4f27491a9693",
-            "name": "prompt",
-            "type": "STRING",
-            "linkIds": [
-              647
-            ],
-            "pos": [
-              -2412.039076436351,
-              5189.999984370447
+              -2412.0390734070206,
+              5177.9999807692
             ]
           }
         ],
@@ -2150,7 +2223,7 @@
             ],
             "pos": [
               690,
-              4840.000010196425
+              4840.000016852576
             ]
           },
           {
@@ -2162,7 +2235,7 @@
             ],
             "pos": [
               690,
-              4860.000028889872
+              4860.000041195185
             ]
           },
           {
@@ -2174,7 +2247,7 @@
             ],
             "pos": [
               690,
-              4880.00001189583
+              4880.000026215118
             ]
           },
           {
@@ -2186,7 +2259,7 @@
             ],
             "pos": [
               690,
-              4900.000030589276
+              4900.000011235051
             ]
           },
           {
@@ -2199,7 +2272,7 @@
             "label": "VAE_A",
             "pos": [
               690,
-              4920.000013595234
+              4920.000035577659
             ]
           }
         ],
@@ -2620,7 +2693,7 @@
               }
             ],
             "widgets_values": [
-              "beta",
+              "beta57",
               6,
               1
             ],
@@ -3086,14 +3159,14 @@
               1344,
               768,
               124,
-              "max"
+              "match"
             ],
             "widgets_values_named": {
               "prompt": "",
               "width": 1344,
               "height": 768,
               "length": 124,
-              "ref_image_size": "max"
+              "ref_image_size": "match"
             }
           },
           {
@@ -3534,6 +3607,30 @@
             "type": "AUDIO"
           },
           {
+            "id": 573,
+            "origin_id": 170,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "MODEL"
+          },
+          {
+            "id": 574,
+            "origin_id": 11,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 3,
+            "type": "VAE"
+          },
+          {
+            "id": 575,
+            "origin_id": 24,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 4,
+            "type": "VAE"
+          },
+          {
             "id": 205,
             "origin_id": 111,
             "origin_slot": 0,
@@ -3580,30 +3677,6 @@
             "target_id": 255,
             "target_slot": 0,
             "type": "MODEL"
-          },
-          {
-            "id": 573,
-            "origin_id": 170,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 2,
-            "type": "MODEL"
-          },
-          {
-            "id": 574,
-            "origin_id": 11,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 3,
-            "type": "VAE"
-          },
-          {
-            "id": 575,
-            "origin_id": 24,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 4,
-            "type": "VAE"
           },
           {
             "id": 484,
@@ -3686,9 +3759,17 @@
             "type": "FLOAT"
           },
           {
-            "id": 221,
+            "id": 647,
             "origin_id": -10,
             "origin_slot": 9,
+            "target_id": 224,
+            "target_slot": 1,
+            "type": "STRING"
+          },
+          {
+            "id": 221,
+            "origin_id": -10,
+            "origin_slot": 10,
             "target_id": 6,
             "target_slot": 0,
             "type": "COMBO"
@@ -3696,7 +3777,7 @@
           {
             "id": 273,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 11,
             "target_id": 9,
             "target_slot": 2,
             "type": "INT"
@@ -3704,7 +3785,7 @@
           {
             "id": 462,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 12,
             "target_id": 156,
             "target_slot": 0,
             "type": "COMBO"
@@ -3712,7 +3793,7 @@
           {
             "id": 463,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 13,
             "target_id": 9,
             "target_slot": 1,
             "type": "COMBO"
@@ -3720,7 +3801,7 @@
           {
             "id": 464,
             "origin_id": -10,
-            "origin_slot": 13,
+            "origin_slot": 14,
             "target_id": 170,
             "target_slot": 1,
             "type": "FLOAT"
@@ -3728,7 +3809,7 @@
           {
             "id": 465,
             "origin_id": -10,
-            "origin_slot": 14,
+            "origin_slot": 15,
             "target_id": 170,
             "target_slot": 2,
             "type": "FLOAT"
@@ -3736,7 +3817,7 @@
           {
             "id": 594,
             "origin_id": -10,
-            "origin_slot": 15,
+            "origin_slot": 16,
             "target_id": 255,
             "target_slot": 1,
             "type": "FLOAT"
@@ -3744,7 +3825,7 @@
           {
             "id": 608,
             "origin_id": -10,
-            "origin_slot": 16,
+            "origin_slot": 17,
             "target_id": 269,
             "target_slot": 1,
             "type": "COMBO"
@@ -3752,18 +3833,10 @@
           {
             "id": 622,
             "origin_id": -10,
-            "origin_slot": 17,
+            "origin_slot": 18,
             "target_id": 269,
             "target_slot": 2,
             "type": "FLOAT"
-          },
-          {
-            "id": 647,
-            "origin_id": -10,
-            "origin_slot": 18,
-            "target_id": 224,
-            "target_slot": 1,
-            "type": "STRING"
           }
         ],
         "extra": {
@@ -3775,8 +3848,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 34,
-          "lastNodeId": 287,
-          "lastLinkId": 652,
+          "lastNodeId": 288,
+          "lastLinkId": 673,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -4344,17 +4417,18 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6411896079376338,
+      "scale": 0.5828996435796671,
       "offset": [
-        2898.905788442258,
-        -4412.988933670094
+        3019.3394187439944,
+        -4288.80436180968
       ]
     }
   },
   "extensions": {
     "seed_widgets": {
       "105": 2,
-      "285": 1
+      "285": 1,
+      "287": 7
     },
     "models": []
   },
