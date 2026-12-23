@@ -127,7 +127,7 @@
       ],
       "size": [
         591.7869816047919,
-        1173.9763301905307
+        106
       ],
       "flags": {
         "collapsed": false
@@ -800,13 +800,14 @@
       },
       "inputs": [
         {
-          "name": "image1",
+          "name": "image",
           "shape": 7,
           "type": "IMAGE",
-          "link": 847
+          "link": null
         },
         {
           "name": "image2",
+          "shape": 7,
           "type": "IMAGE",
           "link": null
         },
@@ -815,6 +816,12 @@
           "shape": 7,
           "type": "MASK",
           "link": null
+        },
+        {
+          "name": "image1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 847
         }
       ],
       "outputs": [
@@ -833,25 +840,25 @@
           ]
         },
         {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "IMAGE2",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
           "name": "MASK",
           "type": "MASK",
-          "links": null
-        },
-        {
-          "name": "resolution_info",
-          "type": "STRING",
-          "links": null
-        },
-        {
-          "name": "IMAGE1",
-          "type": "IMAGE",
           "links": [
             848
           ]
         },
         {
-          "name": "IMAGE2",
-          "type": "IMAGE",
+          "name": "resolution_info",
+          "type": "STRING",
           "links": null
         }
       ],
@@ -864,8 +871,7 @@
         "lanczos",
         "none",
         "#000000",
-        true,
-        ""
+        true
       ],
       "widgets_values_named": {
         "model": "LTX",
@@ -876,8 +882,7 @@
         "upscale_method": "lanczos",
         "small_image_mode": "none",
         "pad_color": "#000000",
-        "use_image_aspect": true,
-        "pvr_panel": ""
+        "use_image_aspect": true
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -940,7 +945,7 @@
       ],
       "size": [
         550,
-        411
+        446
       ],
       "flags": {},
       "order": 10,
@@ -953,6 +958,18 @@
       "inputs": [
         {
           "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "image2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "image3",
           "shape": 7,
           "type": "IMAGE",
           "link": null
@@ -1027,36 +1044,12 @@
       "PIX_IMAGE_INFO"
     ],
     [
-      840,
-      427,
-      4,
-      407,
-      1,
-      "STRING"
-    ],
-    [
-      847,
-      426,
-      0,
-      705,
-      0,
-      "IMAGE"
-    ],
-    [
       813,
       398,
       1,
       418,
       0,
       "IMAGE"
-    ],
-    [
-      796,
-      398,
-      2,
-      407,
-      2,
-      "AUDIO"
     ],
     [
       848,
@@ -1083,6 +1076,46 @@
       "INT"
     ],
     [
+      851,
+      706,
+      0,
+      398,
+      3,
+      "INT"
+    ],
+    [
+      840,
+      427,
+      4,
+      407,
+      1,
+      "STRING"
+    ],
+    [
+      796,
+      398,
+      2,
+      407,
+      2,
+      "AUDIO"
+    ],
+    [
+      852,
+      707,
+      0,
+      398,
+      8,
+      "STRING"
+    ],
+    [
+      847,
+      426,
+      0,
+      705,
+      3,
+      "IMAGE"
+    ],
+    [
       759,
       398,
       0,
@@ -1096,22 +1129,6 @@
       4,
       75,
       1,
-      "STRING"
-    ],
-    [
-      851,
-      706,
-      0,
-      398,
-      3,
-      "INT"
-    ],
-    [
-      852,
-      707,
-      0,
-      398,
-      8,
       "STRING"
     ]
   ],
@@ -1356,7 +1373,7 @@
               740
             ],
             "flags": {},
-            "order": 10,
+            "order": 26,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -1423,7 +1440,7 @@
               110
             ],
             "flags": {},
-            "order": 25,
+            "order": 24,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -1720,7 +1737,7 @@
               240
             ],
             "flags": {},
-            "order": 9,
+            "order": 8,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -1827,7 +1844,7 @@
               110
             ],
             "flags": {},
-            "order": 23,
+            "order": 22,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -1938,7 +1955,7 @@
               110
             ],
             "flags": {},
-            "order": 4,
+            "order": 9,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -1999,7 +2016,7 @@
               100
             ],
             "flags": {},
-            "order": 5,
+            "order": 4,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2036,7 +2053,7 @@
               110
             ],
             "flags": {},
-            "order": 24,
+            "order": 23,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2230,7 +2247,7 @@
               170
             ],
             "flags": {},
-            "order": 12,
+            "order": 11,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2310,7 +2327,7 @@
               180
             ],
             "flags": {},
-            "order": 20,
+            "order": 19,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2581,7 +2598,7 @@
               106
             ],
             "flags": {},
-            "order": 16,
+            "order": 15,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2638,12 +2655,12 @@
             ],
             "size": [
               225,
-              74
+              94
             ],
             "flags": {
               "collapsed": true
             },
-            "order": 17,
+            "order": 16,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2722,12 +2739,12 @@
             ],
             "size": [
               225,
-              74
+              94
             ],
             "flags": {
               "collapsed": true
             },
-            "order": 18,
+            "order": 17,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2809,7 +2826,7 @@
               110
             ],
             "flags": {},
-            "order": 15,
+            "order": 14,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2866,7 +2883,7 @@
               200
             ],
             "flags": {},
-            "order": 19,
+            "order": 18,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2949,7 +2966,7 @@
               120
             ],
             "flags": {},
-            "order": 13,
+            "order": 12,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -3011,7 +3028,7 @@
               180
             ],
             "flags": {},
-            "order": 14,
+            "order": 13,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -3087,12 +3104,12 @@
             ],
             "size": [
               225,
-              74
+              94
             ],
             "flags": {
               "collapsed": true
             },
-            "order": 22,
+            "order": 21,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -3271,7 +3288,7 @@
               110
             ],
             "flags": {},
-            "order": 6,
+            "order": 5,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -3322,7 +3339,7 @@
               100
             ],
             "flags": {},
-            "order": 11,
+            "order": 10,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -3378,7 +3395,7 @@
               110
             ],
             "flags": {},
-            "order": 7,
+            "order": 6,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -3492,7 +3509,7 @@
               110
             ],
             "flags": {},
-            "order": 8,
+            "order": 7,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -3829,7 +3846,7 @@
               100
             ],
             "flags": {},
-            "order": 21,
+            "order": 20,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -3990,7 +4007,7 @@
               100
             ],
             "flags": {},
-            "order": 26,
+            "order": 25,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -4512,6 +4529,62 @@
             "type": "MODEL"
           },
           {
+            "id": 732,
+            "origin_id": 387,
+            "origin_slot": 0,
+            "target_id": 364,
+            "target_slot": 1,
+            "type": "CLIP"
+          },
+          {
+            "id": 717,
+            "origin_id": 378,
+            "origin_slot": 1,
+            "target_id": 366,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 701,
+            "origin_id": 359,
+            "origin_slot": 1,
+            "target_id": 366,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 712,
+            "origin_id": 358,
+            "origin_slot": 0,
+            "target_id": 370,
+            "target_slot": 2,
+            "type": "AUDIO"
+          },
+          {
+            "id": 713,
+            "origin_id": 359,
+            "origin_slot": 0,
+            "target_id": 370,
+            "target_slot": 1,
+            "type": "FLOAT"
+          },
+          {
+            "id": 789,
+            "origin_id": 374,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 790,
+            "origin_id": 358,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "AUDIO"
+          },
+          {
             "id": 687,
             "origin_id": 372,
             "origin_slot": 0,
@@ -4552,14 +4625,6 @@
             "type": "INT"
           },
           {
-            "id": 732,
-            "origin_id": 387,
-            "origin_slot": 0,
-            "target_id": 364,
-            "target_slot": 1,
-            "type": "CLIP"
-          },
-          {
             "id": 731,
             "origin_id": 387,
             "origin_slot": 0,
@@ -4584,60 +4649,12 @@
             "type": "VAE"
           },
           {
-            "id": 717,
-            "origin_id": 378,
-            "origin_slot": 1,
-            "target_id": 366,
-            "target_slot": 0,
-            "type": "INT"
-          },
-          {
-            "id": 701,
-            "origin_id": 359,
-            "origin_slot": 1,
-            "target_id": 366,
-            "target_slot": 1,
-            "type": "INT"
-          },
-          {
             "id": 683,
             "origin_id": 363,
             "origin_slot": 0,
             "target_id": 349,
             "target_slot": 3,
             "type": "BOOLEAN"
-          },
-          {
-            "id": 712,
-            "origin_id": 358,
-            "origin_slot": 0,
-            "target_id": 370,
-            "target_slot": 2,
-            "type": "AUDIO"
-          },
-          {
-            "id": 713,
-            "origin_id": 359,
-            "origin_slot": 0,
-            "target_id": 370,
-            "target_slot": 1,
-            "type": "FLOAT"
-          },
-          {
-            "id": 789,
-            "origin_id": 374,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 1,
-            "type": "IMAGE"
-          },
-          {
-            "id": 790,
-            "origin_id": 358,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 2,
-            "type": "AUDIO"
           },
           {
             "id": 763,
@@ -5694,13 +5711,17 @@
     "ds": {
       "scale": 0.9090909090909091,
       "offset": [
-        -851.5218381729387,
-        -6107.218924962483
+        -424.9280881729386,
+        -5996.608768712483
       ]
     }
   },
   "extensions": {
-    "seed_widgets": {},
+    "seed_widgets": {
+      "398": 2,
+      "706": 1,
+      "707": 7
+    },
     "models": []
   },
   "version": 0.4,

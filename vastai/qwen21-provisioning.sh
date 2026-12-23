@@ -81,9 +81,9 @@ QWEN21_MODELS=(
     "vae|qwen_image_2.1_vae_bf16.safetensors|https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors|670000000"
     # ── Elusarca detail-enhancer LoRA (Qwen 2.1, ~80MB) ──
     "loras|elusarcas-qwen2-1-detailer-v1.safetensors|https://huggingface.co/huchukato/garage/resolve/main/loras/qwen/elusarcas-qwen2-1-detailer-v1.safetensors|79000000"
-    # ── QwenVL-Mod enhancer LLM: Defiant-Fable NEO-MAX Q6_K + mmproj ──
-    "LLM/GGUF|Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf|https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/resolve/main/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-Q6_K.gguf|8500000000"
-    "LLM/GGUF|mmproj-BF16.gguf|https://huggingface.co/DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/resolve/main/mmproj-BF16.gguf|900000000"
+    # ── QwenVL-Mod enhancer LLM: Heretic Forge Q6_K + mmproj (our finetune) ──
+    "LLM/GGUF|qwen35-9b-heretic-forge-Q6_K.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/qwen35-9b-heretic-forge-Q6_K.gguf|8300000000"
+    "LLM/GGUF|mmproj-BF16.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/mmproj-BF16.gguf|900000000"
     # ── Krea 2 stack: Turbo DiT + required Qwen3-VL-4B heretic TE + Qwen-Image v1 VAE + v2 edit LoRAs ──
     "diffusion_models|krea2_turbo_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_int8_convrot.safetensors|13500000000"
     "text_encoders|qwen3-vl-4b-heretic_int8.safetensors|https://huggingface.co/DreamFast/Qwen3-VL-4b-Heretic-ComfyUI/resolve/main/qwen3-vl-4b-heretic_int8.safetensors|4900000000"

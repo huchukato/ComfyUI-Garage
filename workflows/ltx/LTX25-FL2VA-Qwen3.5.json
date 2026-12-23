@@ -13,7 +13,7 @@
       ],
       "size": [
         572.6030795085983,
-        1118.7272286892403
+        106
       ],
       "flags": {
         "collapsed": false
@@ -749,10 +749,16 @@
       },
       "inputs": [
         {
-          "name": "image1",
+          "name": "image",
           "shape": 7,
           "type": "IMAGE",
-          "link": 478
+          "link": null
+        },
+        {
+          "name": "image2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 479
         },
         {
           "name": "mask",
@@ -761,9 +767,10 @@
           "link": null
         },
         {
-          "name": "image2",
+          "name": "image1",
+          "shape": 7,
           "type": "IMAGE",
-          "link": 479
+          "link": 478
         },
         {
           "name": "image3",
@@ -787,26 +794,26 @@
           ]
         },
         {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "IMAGE2",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
           "name": "MASK",
           "type": "MASK",
-          "links": null
-        },
-        {
-          "name": "resolution_info",
-          "type": "STRING",
-          "links": null
-        },
-        {
-          "name": "IMAGE1",
-          "type": "IMAGE",
           "links": [
             480,
             482
           ]
         },
         {
-          "name": "IMAGE2",
-          "type": "IMAGE",
+          "name": "resolution_info",
+          "type": "STRING",
           "links": [
             481,
             483
@@ -827,8 +834,7 @@
         "lanczos",
         "none",
         "#000000",
-        true,
-        ""
+        true
       ],
       "widgets_values_named": {
         "model": "LTX",
@@ -839,8 +845,7 @@
         "upscale_method": "lanczos",
         "small_image_mode": "none",
         "pad_color": "#000000",
-        "use_image_aspect": true,
-        "pvr_panel": ""
+        "use_image_aspect": true
       },
       "color": "#223",
       "bgcolor": "#335"
@@ -854,7 +859,7 @@
       ],
       "size": [
         550,
-        573
+        446
       ],
       "flags": {},
       "order": 12,
@@ -1066,51 +1071,11 @@
       "PIX_IMAGE_INFO"
     ],
     [
-      294,
-      129,
-      2,
-      198,
-      2,
-      "AUDIO"
-    ],
-    [
-      450,
-      231,
-      4,
-      198,
-      1,
-      "STRING"
-    ],
-    [
       413,
       129,
       1,
       219,
       0,
-      "IMAGE"
-    ],
-    [
-      478,
-      229,
-      0,
-      703,
-      0,
-      "IMAGE"
-    ],
-    [
-      482,
-      703,
-      4,
-      704,
-      0,
-      "IMAGE"
-    ],
-    [
-      483,
-      703,
-      5,
-      704,
-      1,
       "IMAGE"
     ],
     [
@@ -1154,6 +1119,22 @@
       "INT"
     ],
     [
+      450,
+      231,
+      4,
+      198,
+      1,
+      "STRING"
+    ],
+    [
+      294,
+      129,
+      2,
+      198,
+      2,
+      "AUDIO"
+    ],
+    [
       484,
       704,
       0,
@@ -1162,11 +1143,35 @@
       "STRING"
     ],
     [
+      478,
+      229,
+      0,
+      703,
+      3,
+      "IMAGE"
+    ],
+    [
       479,
       230,
       0,
       703,
-      2,
+      1,
+      "IMAGE"
+    ],
+    [
+      482,
+      703,
+      4,
+      704,
+      0,
+      "IMAGE"
+    ],
+    [
+      483,
+      703,
+      5,
+      704,
+      1,
       "IMAGE"
     ],
     [
@@ -4128,14 +4133,6 @@
             "type": "CONDITIONING"
           },
           {
-            "id": 311,
-            "origin_id": 211,
-            "origin_slot": 0,
-            "target_id": 101,
-            "target_slot": 2,
-            "type": "VAE"
-          },
-          {
             "id": 262,
             "origin_id": 130,
             "origin_slot": 1,
@@ -4150,14 +4147,6 @@
             "target_id": 101,
             "target_slot": 1,
             "type": "INT"
-          },
-          {
-            "id": 316,
-            "origin_id": 214,
-            "origin_slot": 0,
-            "target_id": 112,
-            "target_slot": 0,
-            "type": "CLIP"
           },
           {
             "id": 233,
@@ -4238,6 +4227,22 @@
             "target_id": 130,
             "target_slot": 2,
             "type": "INT"
+          },
+          {
+            "id": 311,
+            "origin_id": 211,
+            "origin_slot": 0,
+            "target_id": 101,
+            "target_slot": 2,
+            "type": "VAE"
+          },
+          {
+            "id": 316,
+            "origin_id": 214,
+            "origin_slot": 0,
+            "target_id": 112,
+            "target_slot": 0,
+            "type": "CLIP"
           },
           {
             "id": 251,
@@ -4901,7 +4906,11 @@
     }
   },
   "extensions": {
-    "seed_widgets": {}
+    "seed_widgets": {
+      "129": 2,
+      "704": 7,
+      "705": 1
+    }
   },
   "version": 0.4,
   "seed_widgets": {
