@@ -41,7 +41,8 @@ NODES=(
 )
 
 WORKFLOWS=(
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/2in1-LoRaStack-Merge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/PimpMyPony-2in1-LoRaStack-Merge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/PimpMyPony-LoRaMerge.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/Pony-XL-Outpaint.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/RIFE-Upscale-TensorRT.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-Turbo-T2I-Wildcards-Qwen3.5.json"

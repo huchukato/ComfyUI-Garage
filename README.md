@@ -92,8 +92,8 @@ AllToolkitNodes, ControlNet, Img2Img, Inpaint, LoraTester, Outpaint, Txt2Img, Ul
 ### T2I (2)
 FluxDev1-T2I, ZImageTurbo-T2I
 
-### Utils (3)
-2in1-LoRaStack-Merge, Pony-XL-Outpaint, RIFE-Upscale-TensorRT
+### Utils (4)
+PimpMyPony-2in1-LoRaStack-Merge, PimpMyPony-LoRaMerge, Pony-XL-Outpaint, RIFE-Upscale-TensorRT
 
 ### Qwen21 (1)
 QwenImageEdit21-Wildcards-Qwen3.5
