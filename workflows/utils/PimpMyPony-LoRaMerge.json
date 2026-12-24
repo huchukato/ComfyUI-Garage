@@ -1,8 +1,8 @@
 {
   "id": "bdb48fa3-70c0-4964-9d97-928530d3bd32",
   "revision": 0,
-  "last_node_id": 134,
-  "last_link_id": 268,
+  "last_node_id": 141,
+  "last_link_id": 286,
   "nodes": [
     {
       "id": 36,
@@ -97,10 +97,10 @@
       ],
       "title": "CKPT 1",
       "widgets_values": [
-        "pimpmypony_pmpIncaseStyle.safetensors"
+        "pimpmypony_pmpReforged.safetensors"
       ],
       "widgets_values_named": {
-        "ckpt_name": "pimpmypony_pmpIncaseStyle.safetensors"
+        "ckpt_name": "pimpmypony_pmpReforged.safetensors"
       },
       "color": "#cf2a9e",
       "bgcolor": "#3e2536"
@@ -279,10 +279,10 @@
       "order": 18,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaSaveImage",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "saveImageState": "{\"version\":1,\"folder\":\"PMP\",\"pattern\":\"FD_%date:yyyy-MM-dd%_%counter%\",\"format\":\"jpg\",\"quality\":100,\"embedWorkflow\":true,\"civitaiMeta\":false,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"webpLossless\":false,\"print300\":false,\"inputSubfolders\":false,\"showOpen\":true,\"showCopy\":true,\"showFolder\":true,\"showPng\":true,\"showJpg\":true,\"showWebp\":true}",
         "pixSiLastRun": {
           "ok": true,
@@ -290,12 +290,12 @@
           "folder": "/workspace/runpod-slim/ComfyUI/output/PMP",
           "entries": [
             {
-              "filename": "FD_2026-12-24_012.jpg",
+              "filename": "FD_2026-12-24_011.jpg",
               "subfolder": "PMP",
               "type": "output",
               "token": "",
               "path": "",
-              "bust": "1798079196382"
+              "bust": "1798093920302"
             }
           ],
           "n": 1,
@@ -341,10 +341,10 @@
       "order": 1,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSeed",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "seedState": "{\"seed\":6966003939327150,\"mode\":\"random\",\"compact\":true,\"digits\":16}"
       },
       "inputs": [],
@@ -393,10 +393,10 @@
       "order": 2,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaMonitor",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "monitorState": {
           "version": 1,
           "layout": "bars",
@@ -448,11 +448,11 @@
       "order": 3,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaRunTimer",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 6691.800000011921
+        "cnr_id": "ComfyUI-Pixaroma",
+        "runTimerLastMs": 10287.199999988079
       },
       "inputs": [],
       "outputs": [],
@@ -476,10 +476,10 @@
       "order": 4,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -500,16 +500,17 @@
         -653.7578936372303
       ],
       "size": [
-        417.14241197232104,
-        827
+        437,
+        820
       ],
       "flags": {},
       "order": 5,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-TagForge",
+        "aux_id": "huchukato/ComfyUI-TagForge",
         "ver": "90a258b2fe5680be5ced65cef15de68f5e9556a3",
         "Node name for S&R": "WildcardProcessor",
+        "cnr_id": "ComfyUI-TagForge",
         "__fxUserResized": true
       },
       "inputs": [],
@@ -530,11 +531,11 @@
         }
       ],
       "widgets_values": [
-        "__pmp/rndm/scene/solo/attire__",
-        564153901669392,
+        "__pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/attire__",
+        35573720311781,
         "",
         "randomize",
-        "score_9, score_8_up, score_7_up, solo, lower body, three quarter view, barn, sunset, chiaroscuro, underlighting, shadow, 1girl, yamato \\(kancolle\\), kantai collection, brown hair, brown eyes, large breasts, leggings, lifting covers, sitting, legs spread, hands behind head, looking at viewer",
+        "score_9, score_8_up, score_7_up, 1girl, suicide girl, platinum blone hair, tail on back hair, straight hair, grey eyes, narrowed eyes, dyed hair, heavy makeup, winged eyeliner, crop top, slim body, short, neck piercing, text tattoo, hand tattoo, large breasts, solo, very wide shot, from above, ruins, morning, iridescent lighting, underlighting, colored shadow, lace teddy, cupless bra, on back, arms above head, legs spread, looking at viewer",
         "populate",
         true,
         0.5,
@@ -542,11 +543,11 @@
         ""
       ],
       "widgets_values_named": {
-        "text": "__pmp/rndm/scene/solo/attire__",
-        "seed": 564153901669392,
+        "text": "__pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/attire__",
+        "seed": 35573720311781,
         "forge_controls": "",
         "control_after_generate": "randomize",
-        "populated_text": "score_9, score_8_up, score_7_up, solo, lower body, three quarter view, barn, sunset, chiaroscuro, underlighting, shadow, 1girl, yamato \\(kancolle\\), kantai collection, brown hair, brown eyes, large breasts, leggings, lifting covers, sitting, legs spread, hands behind head, looking at viewer",
+        "populated_text": "score_9, score_8_up, score_7_up, 1girl, suicide girl, platinum blone hair, tail on back hair, straight hair, grey eyes, narrowed eyes, dyed hair, heavy makeup, winged eyeliner, crop top, slim body, short, neck piercing, text tattoo, hand tattoo, large breasts, solo, very wide shot, from above, ruins, morning, iridescent lighting, underlighting, colored shadow, lace teddy, cupless bra, on back, arms above head, legs spread, looking at viewer",
         "mode": "populate",
         "deduplicate": true,
         "downvote_factor": 0.5,
@@ -571,9 +572,10 @@
       "order": 6,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
         "Node name for S&R": "PixaromaSizes",
+        "cnr_id": "ComfyUI-Pixaroma",
         "sizesState": "{\"version\":1,\"sizes\":[[1024,1024],[832,1216],[896,1152],[768,1344]],\"selected\":3,\"orientation\":\"portrait\",\"snap\":0,\"accent\":null,\"collapsed\":false,\"starred\":[],\"tags\":{},\"w\":768,\"h\":1344}"
       },
       "inputs": [],
@@ -678,10 +680,11 @@
       "order": 12,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
         "Node name for S&R": "PixaromaLoraLoader",
-        "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"l21b97040\",\"name\":\"pmp-enhanced-lora.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}"
+        "cnr_id": "ComfyUI-Pixaroma",
+        "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"l21b97040\",\"name\":\"pmp-enhanced-lora.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}"
       },
       "inputs": [
         {
@@ -724,7 +727,7 @@
             {
               "id": "l21b97040",
               "name": "pmp-enhanced-lora.safetensors",
-              "on": true,
+              "on": false,
               "sm": 1,
               "sc": 1,
               "triggers": [],
@@ -750,7 +753,7 @@
             {
               "id": "l21b97040",
               "name": "pmp-enhanced-lora.safetensors",
-              "on": true,
+              "on": false,
               "sm": 1,
               "sc": 1,
               "triggers": [],
@@ -789,10 +792,10 @@
       "order": 7,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -927,19 +930,20 @@
       "type": "FaceDetailer",
       "pos": [
         -268.92020414305705,
-        -634.8280438627697
+        -653.7578936372303
       ],
       "size": [
-        400,
+        403.4876102141402,
         960
       ],
       "flags": {},
       "order": 17,
       "mode": 0,
       "properties": {
-        "cnr_id": "comfyui-impact-pack",
+        "aux_id": "ltdrdata/ComfyUI-Impact-Pack",
         "ver": "97a17a2362bac65fe701b60cd9c05b6fbc02d482",
-        "Node name for S&R": "FaceDetailer"
+        "Node name for S&R": "FaceDetailer",
+        "cnr_id": "comfyui-impact-pack"
       },
       "inputs": [
         {
@@ -1044,13 +1048,13 @@
         768,
         true,
         1024,
-        543572802500767,
+        867079375246312,
         "randomize",
         20,
         6,
-        "dpmpp_2m",
+        "euler_ancestral",
         "karras",
-        0.5,
+        0.34999999999999987,
         5,
         true,
         true,
@@ -1075,13 +1079,13 @@
         "guide_size": 768,
         "guide_size_for": true,
         "max_size": 1024,
-        "seed": 543572802500767,
+        "seed": 867079375246312,
         "control_after_generate": "randomize",
         "steps": 20,
         "cfg": 6,
-        "sampler_name": "dpmpp_2m",
+        "sampler_name": "euler_ancestral",
         "scheduler": "karras",
-        "denoise": 0.5,
+        "denoise": 0.34999999999999987,
         "feather": 5,
         "noise_mask": true,
         "force_inpaint": true,
@@ -1120,9 +1124,10 @@
       "order": 8,
       "mode": 0,
       "properties": {
-        "cnr_id": "comfyui-impact-subpack",
+        "aux_id": "ltdrdata/ComfyUI-Impact-Subpack",
         "ver": "b4bf952cde06df01eb3deff27d6dc6a9fc9d464a",
-        "Node name for S&R": "UltralyticsDetectorProvider"
+        "Node name for S&R": "UltralyticsDetectorProvider",
+        "cnr_id": "comfyui-impact-subpack"
       },
       "inputs": [],
       "outputs": [
@@ -1163,9 +1168,10 @@
       "order": 9,
       "mode": 0,
       "properties": {
-        "cnr_id": "comfyui-impact-pack",
+        "aux_id": "ltdrdata/ComfyUI-Impact-Pack",
         "ver": "97a17a2362bac65fe701b60cd9c05b6fbc02d482",
-        "Node name for S&R": "SAMLoader"
+        "Node name for S&R": "SAMLoader",
+        "cnr_id": "comfyui-impact-pack"
       },
       "inputs": [],
       "outputs": [
@@ -1192,8 +1198,8 @@
       "id": 133,
       "type": "PixaromaCompare",
       "pos": [
-        -2035.9981216629594,
-        -301.73141036518564
+        -2035.483493226092,
+        -299.66460093364196
       ],
       "size": [
         437,
@@ -1203,21 +1209,22 @@
       "order": 19,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
         "Node name for S&R": "PixaromaCompare",
+        "cnr_id": "ComfyUI-Pixaroma",
         "compareState": {
           "mode": 1,
           "showWhich": 0,
           "opacity": 0.5,
           "images": [
             {
-              "filename": "pixaroma_compare_pixcmp_msulp_00003_.png",
+              "filename": "pixaroma_compare_pixcmp_alsdh_00005_.png",
               "subfolder": "",
               "type": "temp"
             },
             {
-              "filename": "pixaroma_compare_pixcmp_msulp_00004_.png",
+              "filename": "pixaroma_compare_pixcmp_alsdh_00006_.png",
               "subfolder": "",
               "type": "temp"
             }
@@ -1349,22 +1356,6 @@
       "VAE"
     ],
     [
-      246,
-      129,
-      0,
-      128,
-      6,
-      "BBOX_DETECTOR"
-    ],
-    [
-      247,
-      130,
-      0,
-      128,
-      7,
-      "SAM_MODEL"
-    ],
-    [
       248,
       108,
       0,
@@ -1405,22 +1396,6 @@
       "IMAGE"
     ],
     [
-      255,
-      108,
-      1,
-      128,
-      4,
-      "CONDITIONING"
-    ],
-    [
-      256,
-      108,
-      2,
-      128,
-      5,
-      "CONDITIONING"
-    ],
-    [
       258,
       108,
       0,
@@ -1459,6 +1434,38 @@
       118,
       1,
       "CLIP"
+    ],
+    [
+      255,
+      108,
+      1,
+      128,
+      4,
+      "CONDITIONING"
+    ],
+    [
+      256,
+      108,
+      2,
+      128,
+      5,
+      "CONDITIONING"
+    ],
+    [
+      246,
+      129,
+      0,
+      128,
+      6,
+      "BBOX_DETECTOR"
+    ],
+    [
+      247,
+      130,
+      0,
+      128,
+      7,
+      "SAM_MODEL"
     ]
   ],
   "groups": [],
@@ -1469,8 +1476,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 134,
-          "lastLinkId": 268,
+          "lastNodeId": 141,
+          "lastLinkId": 286,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1991,6 +1998,22 @@
             "type": "IMAGE"
           },
           {
+            "id": 253,
+            "origin_id": 80,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "CONDITIONING"
+          },
+          {
+            "id": 254,
+            "origin_id": 103,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "CONDITIONING"
+          },
+          {
             "id": 162,
             "origin_id": -10,
             "origin_slot": 0,
@@ -2085,22 +2108,6 @@
             "target_id": 105,
             "target_slot": 5,
             "type": "COMBO"
-          },
-          {
-            "id": 253,
-            "origin_id": 80,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 1,
-            "type": "CONDITIONING"
-          },
-          {
-            "id": 254,
-            "origin_id": 103,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 2,
-            "type": "CONDITIONING"
           }
         ],
         "extra": {
@@ -2112,10 +2119,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.6934042840656973,
+      "scale": 0.8390191837194945,
       "offset": [
-        3424.429718107827,
-        1329.9460839643164
+        2621.7308178066046,
+        882.4918337625439
       ]
     },
     "frontendVersion": "1.61.21",
@@ -2149,6 +2156,14 @@
         "showLinks": true
       }
     ]
+  },
+  "extensions": {
+    "seed_widgets": {
+      "108": 2,
+      "110": 1,
+      "114": 1,
+      "128": 3
+    }
   },
   "version": 0.4,
   "seed_widgets": {
