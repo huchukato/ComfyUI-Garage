@@ -19,10 +19,10 @@
       "order": 14,
       "mode": 4,
       "properties": {
-        "cnr_id": "comfyui-videohelpersuite",
+        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite",
         "ver": "4ee72c065db22c9d96c2427954dc69e7b908444b",
         "Node name for S&R": "VHS_VideoCombine",
-        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite"
+        "cnr_id": "comfyui-videohelpersuite"
       },
       "inputs": [
         {
@@ -119,16 +119,16 @@
       ],
       "size": [
         271.712890625,
-        479
+        490
       ],
       "flags": {},
       "order": 0,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-PerfectVideoResolution",
+        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution",
         "ver": "51969284b70f9769fe5952496a5e97c06927db7b",
         "Node name for S&R": "ComfyUI-PerfectVideoResolution",
-        "aux_id": "huchukato/ComfyUI-PerfectVideoResolution"
+        "cnr_id": "ComfyUI-PerfectVideoResolution"
       },
       "inputs": [
         {
@@ -271,10 +271,10 @@
       "order": 2,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "a63a793842dfd59013d0df0e749ffd4441678307",
         "Node name for S&R": "PixaromaMonitor",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -389,10 +389,10 @@
       "order": 4,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "a63a793842dfd59013d0df0e749ffd4441678307",
         "Node name for S&R": "PixaromaRunTimer",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "runTimerLastMs": 112400
       },
       "inputs": [],
@@ -404,8 +404,8 @@
       "id": 105,
       "type": "4c314f31-ecda-4b08-ae98-faaba1bf613f",
       "pos": [
-        -837.1581572457443,
-        5519
+        -846.0768955269945,
+        5561
       ],
       "size": [
         642.7137666207443,
@@ -551,9 +551,10 @@
       "order": 6,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
         "Node name for S&R": "PixaromaGroupSwitch",
+        "cnr_id": "ComfyUI-Pixaroma",
         "groupSwitchState": {
           "version": 1,
           "action": "bypass",
@@ -610,9 +611,10 @@
       "order": 13,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSaveVideo",
+        "cnr_id": "ComfyUI-Pixaroma",
         "saveVideoState": "{\"version\":1,\"folder\":\"MMH3\",\"pattern\":\"T2VA_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
         "pixSvLastRun": {
           "filename": "T2VA_2026-12-23_001.mp4",
@@ -672,21 +674,22 @@
       "id": 261,
       "type": "PixaromaSeed",
       "pos": [
-        -1152.644057894587,
-        5425.9630097656245
+        -1161.6157880667558,
+        5421.804576953126
       ],
       "size": [
-        270.0892968750002,
-        246
+        280,
+        86
       ],
       "flags": {},
       "order": 7,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSeed",
-        "seedState": "{\"seed\":4326511956632660,\"mode\":\"random\",\"compact\":false,\"digits\":16}"
+        "cnr_id": "ComfyUI-Pixaroma",
+        "seedState": "{\"seed\":4326511956632660,\"mode\":\"random\",\"compact\":true,\"digits\":16}"
       },
       "inputs": [],
       "outputs": [
@@ -702,7 +705,7 @@
         {
           "seed": 4326511956632660,
           "mode": "random",
-          "compact": false,
+          "compact": true,
           "digits": 16
         }
       ],
@@ -710,7 +713,7 @@
         "seed_ui": {
           "seed": 4326511956632660,
           "mode": "random",
-          "compact": false,
+          "compact": true,
           "digits": 16
         }
       },
@@ -726,15 +729,16 @@
       ],
       "size": [
         648.3842119332442,
-        578
+        620
       ],
       "flags": {},
       "order": 8,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-QwenVL-Mod",
+        "aux_id": "huchukato/ComfyUI-QwenVL-Mod",
         "ver": "86d200a90e098e73f02c3550240820e4f4fabd39",
-        "Node name for S&R": "QwenVL_Unified"
+        "Node name for S&R": "QwenVL_Unified",
+        "cnr_id": "ComfyUI-QwenVL-Mod"
       },
       "inputs": [
         {
@@ -782,11 +786,11 @@
         "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
         "Text › MiniMax › NSFW T2V",
         "None",
-        "[SEMIREALANIME]",
-        "__pmp/rndm/scene/solo/brst__",
+        "[PHOTOREALISTIC]",
+        "__pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/brst__",
         8192,
         false,
-        3257073606,
+        2494468316,
         "randomize",
         false,
         false,
@@ -798,11 +802,11 @@
         "model_name": "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
         "preset_prompt": "Text › MiniMax › NSFW T2V",
         "camera_tag": "None",
-        "style_tag": "[SEMIREALANIME]",
-        "prompt": "__pmp/rndm/scene/solo/brst__",
+        "style_tag": "[PHOTOREALISTIC]",
+        "prompt": "__pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/brst__",
         "max_tokens": 8192,
         "keep_model_loaded": false,
-        "seed": 3257073606,
+        "seed": 2494468316,
         "control_after_generate": "randomize",
         "keep_last_prompt": false,
         "passthrough": false,
@@ -810,7 +814,7 @@
         "duration": "10s",
         "forge_face": ""
       },
-      "color": "#181827",
+      "color": "#342b63",
       "bgcolor": "#10101b"
     },
     {
@@ -818,7 +822,7 @@
       "type": "PixaromaLabel",
       "pos": [
         -2061.5170599601497,
-        4606
+        4660
       ],
       "size": [
         560,
@@ -830,10 +834,10 @@
       "order": 9,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -850,11 +854,11 @@
       "id": 267,
       "type": "PixaromaLabel",
       "pos": [
-        -2061.5170599601497,
-        4726
+        -1470.4854701164004,
+        4714
       ],
       "size": [
-        125,
+        148,
         73
       ],
       "flags": {
@@ -863,18 +867,18 @@
       "order": 10,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
       "widgets_values": [
-        "{\"text\":\"T2VA\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#581c87\",\"textAlign\":\"left\",\"backgroundColor\":\"#c075f6\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+        "{\"text\":\"T2VA\",\"fontSize\":53,\"fontFamily\":\"Courier New\",\"fontColor\":\"#581c87\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       ],
       "widgets_values_named": {
-        "label_json": "{\"text\":\"T2VA\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#581c87\",\"textAlign\":\"left\",\"backgroundColor\":\"#c075f6\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+        "label_json": "{\"text\":\"T2VA\",\"fontSize\":53,\"fontFamily\":\"Courier New\",\"fontColor\":\"#581c87\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
       },
       "color": "rgba(0,0,0,0)",
       "bgcolor": "rgba(0,0,0,0)"
@@ -904,22 +908,6 @@
       260,
       0,
       "IMAGE"
-    ],
-    [
-      242,
-      105,
-      1,
-      126,
-      1,
-      "AUDIO"
-    ],
-    [
-      560,
-      105,
-      1,
-      260,
-      1,
-      "AUDIO"
     ],
     [
       457,
@@ -960,6 +948,22 @@
       105,
       4,
       "STRING"
+    ],
+    [
+      242,
+      105,
+      1,
+      126,
+      1,
+      "AUDIO"
+    ],
+    [
+      560,
+      105,
+      1,
+      260,
+      1,
+      "AUDIO"
     ]
   ],
   "groups": [
@@ -2648,10 +2652,10 @@
             "order": 0,
             "mode": 4,
             "properties": {
-              "cnr_id": "Auto-TensorRT-RIFE",
+              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto",
               "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
               "Node name for S&R": "AutoLoadRifeTensorrtModel",
-              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
+              "cnr_id": "Auto-TensorRT-RIFE"
             },
             "inputs": [
               {
@@ -2720,10 +2724,10 @@
             "order": 3,
             "mode": 4,
             "properties": {
-              "cnr_id": "Auto-TensorRT-Upscaler",
+              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto",
               "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
               "Node name for S&R": "LoadUpscalerTensorrtModel",
-              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+              "cnr_id": "Auto-TensorRT-Upscaler"
             },
             "inputs": [
               {
@@ -2783,10 +2787,10 @@
             "order": 2,
             "mode": 4,
             "properties": {
-              "cnr_id": "Auto-TensorRT-Upscaler",
+              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto",
               "ver": "cc7141930a69268d37dc16067ed8e3bd8f46e687",
               "Node name for S&R": "UpscalerTensorrt",
-              "aux_id": "huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+              "cnr_id": "Auto-TensorRT-Upscaler"
             },
             "inputs": [
               {
@@ -2860,10 +2864,10 @@
             "order": 1,
             "mode": 4,
             "properties": {
-              "cnr_id": "Auto-TensorRT-RIFE",
+              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto",
               "ver": "120f2ca1b1e226d7e3c23917647d78a6a3318b92",
               "Node name for S&R": "AutoRifeTensorrt",
-              "aux_id": "huchukato/ComfyUI-RIFE-TensorRT-Auto"
+              "cnr_id": "Auto-TensorRT-RIFE"
             },
             "inputs": [
               {
@@ -3055,16 +3059,16 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.61.21",
+    "frontendVersion": "1.62.3",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.7513148009015777,
+      "scale": 0.7513148009015778,
       "offset": [
-        2216.6390958749917,
-        -4538.217997444269
+        2303.4455592401837,
+        -4546.797845013335
       ]
     }
   },
