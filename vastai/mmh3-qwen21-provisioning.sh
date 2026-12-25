@@ -118,6 +118,8 @@ LARGE_MODELS=(
     # ── H3 LoRA style (serverless manifest parity) ──
     "loras|h3_character_swap_v1.5.safetensors|https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA/resolve/main/h3_character_swap_v1.5.safetensors|140000000"
     "loras|mmh3-cinematic-lora-v2.safetensors|https://huggingface.co/huchukato/garage/resolve/main/loras/mmh3/mmh3-cinematic-lora-v2.safetensors|150000000"
+    # ── BiRefNet background removal (CharSheet workflow input prep) ──
+    "background_removal|birefnet_v2_dis5k_bf16.safetensors|https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/main/background_removal/birefnet_v2_dis5k_bf16.safetensors|600000000"
 )
 
 
@@ -390,7 +392,7 @@ function monitor_progress() {
 
 function download_large_models() {
     local base_dir="${COMFYUI_DIR}/models"
-    mkdir -p "$base_dir"/{vae,vae_approx,diffusion_models,text_encoders,clip_projections,loras,LLM/GGUF}
+    mkdir -p "$base_dir"/{vae,vae_approx,diffusion_models,text_encoders,clip_projections,loras,LLM/GGUF,background_removal}
 
     local hf_cmd="hf"
     command -v hf >/dev/null 2>&1 || hf_cmd="huggingface-cli"
