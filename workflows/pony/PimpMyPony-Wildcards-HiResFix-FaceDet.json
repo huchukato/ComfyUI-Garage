@@ -82,13 +82,13 @@
       ],
       "widgets_values": [
         "",
-        "score_6, score_5, score_4, worst quality, low quality, ugly, malformed, bad anatomy, grayscale, watermark, artist name, signature",
+        "score_6, score_5, score_4, worst quality, low quality, ugly, malformed, bad anatomy, grayscale",
         818601256261247,
         "pimpmypony_pmpReforged.safetensors",
         "768 x 1344",
         30,
         5,
-        "euler_smea_dy",
+        "dpmpp_2m_sde",
         "karras"
       ],
       "widgets_values_named": {
@@ -99,7 +99,7 @@
         "resolution": "768 x 1344",
         "steps": 30,
         "cfg": 5,
-        "sampler_name": "euler_smea_dy",
+        "sampler_name": "dpmpp_2m_sde",
         "scheduler": "karras"
       },
       "color": "#8050d3",
@@ -122,10 +122,10 @@
       "order": 0,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaMonitor",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "monitorState": {
           "version": 1,
           "layout": "bars",
@@ -177,11 +177,11 @@
       "order": 1,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaRunTimer",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 24873.19999998808
+        "cnr_id": "ComfyUI-Pixaroma",
+        "runTimerLastMs": 23601.59999999404
       },
       "inputs": [],
       "outputs": [],
@@ -205,10 +205,10 @@
       "order": 2,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -238,10 +238,10 @@
       "order": 3,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -269,10 +269,10 @@
       "order": 12,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaSaveImage",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "saveImageState": "{\"version\":1,\"folder\":\"PMP\",\"pattern\":\"FD_%date:yyyy-MM-dd%_%counter%\",\"format\":\"jpg\",\"quality\":100,\"embedWorkflow\":true,\"civitaiMeta\":false,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"webpLossless\":false,\"print300\":false,\"inputSubfolders\":false,\"showOpen\":true,\"showCopy\":true,\"showFolder\":true,\"showPng\":true,\"showJpg\":true,\"showWebp\":true}",
         "pixSiLastRun": {
           "ok": true,
@@ -280,12 +280,12 @@
           "folder": "/workspace/runpod-slim/ComfyUI/output/PMP",
           "entries": [
             {
-              "filename": "FD_2026-12-23_011.jpg",
+              "filename": "FD_2026-12-25_003.jpg",
               "subfolder": "PMP",
               "type": "output",
               "token": "",
               "path": "",
-              "bust": "1798040049448"
+              "bust": "1798164764497"
             }
           ],
           "n": 1,
@@ -331,16 +331,16 @@
       "order": 4,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaNote",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
       "title": "README",
       "widgets_values": [
-        "{\"version\": 1, \"content\": \"<h1 style=\\\"color: #ff8c42\\\">PIMPMYPONY TXT2IMG \\u2014 WILDCARDS + HIRES + FACE DETAILER</h1>\\n<p>PonyXL / Illustrious Text-to-Image driven by <b>TagForge wildcards</b>: Easy-Use pipeline (loader \\u2192 sampler \\u2192 hires fix \\u2192 sampler \\u2192 face detailer) in one subgraph, dual <b>before/after compare</b> panels.</p>\\n\\n<h2>\\ud83c\\udfb2 Scene Engine \\u2014 <code>__pmp/rndm/scene/*__</code></h2>\\n<p>Type a scene wildcard in the WildcardProcessor prompt box \\u2014 it expands into a full recipe:</p>\\n<ul>\\n<li><b>solo</b>, <b>solo-tease</b>, <b>solo-brst</b>, <b>solo-mst</b>, <b>futa-solo</b></li>\\n<li><b>blowjob</b>, <b>paizuri</b>, <b>sex-mf</b>, <b>yuri</b>, <b>ffm</b>, <b>mmf</b>, <b>futa-f</b></li>\\n<li><b>char-ref</b> / <b>char-ref-nsfw</b> \\u2014 clean white-background character reference sheets</li>\\n</ul>\\n<p>Quality tags <b>and</b> the negative prompt are injected automatically by the WildcardProcessor \\u2014 for both Pony and Illustrious checkpoints. Just write the scene.</p>\\n<hr>\\n\\n<h2>\\ud83d\\udda5\\ufe0f Civitai Model</h2>\\n<ul>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=2628215\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - Real Anime</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=2611135\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - InCase Style</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=3285155\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - InCase Style Enhanced</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=1346446\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - Semi Real Anime</a></li>\\n</ul>\\n<p>The workflow ships with <code>ilustmix_v111.safetensors</code> \\u2014 any Pony/Illustrious XL checkpoint works.</p>\\n<hr>\\n\\n<h2>\\ud83d\\ude0a HIRES FIX + FACE DETAILER (Easy-Use \\u2014 no Impact Pack)</h2>\\n<p>HiRes: <code>hiresFix</code> (4x-UltraSharp, rescale 50%) \\u2192 second sampler. Detail: <code>UltralyticsDetector \\u2192 PreDetailerFix \\u2192 DetailerFix</code>.</p>\\n<p><b>Required detector models:</b></p>\\n<ul>\\n<li><code>face_yolov8m.pt</code> \\u2192 <code>ComfyUI/models/ultralytics/bbox/</code><br>\\n<a href=\\\"https://huggingface.co/Bingsu/adetailer/resolve/main/face_yolov8m.pt\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">\\ud83d\\udd17 download</a></li>\\n<li><code>sam_vit_b_01ec64.pth</code> \\u2192 <code>ComfyUI/models/sams/</code><br>\\n<a href=\\\"https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">\\ud83d\\udd17 download</a></li>\\n</ul>\\n<hr>\\n\\n<h2>\\ud83c\\udf9b\\ufe0f TagForge \\u2014 Wildcard node included</h2>\\n<p>Install from ComfyUI Manager or clone the repo:</p>\\n<pre>cd ComfyUI/custom_nodes\\ngit clone https://github.com/huchukato/ComfyUI-TagForge.git</pre>\\n\\n<p>\\u2728 <b>Wildcard Sub-Selection</b> (a1111-sd-webui-tagcomplete style):</p>\\n<ul>\\n<li>Type <code>__</code> to see available wildcards</li>\\n<li>Select a wildcard with arrow keys and press Enter \\u2192 inserts <code>__wildcard_name__</code></li>\\n<li>Auto-show options \\u2192 immediately displays all options from that wildcard</li>\\n<li>Select an option and press Enter \\u2192 replaces wildcard with chosen option</li>\\n<li>ESC \\u2192 keeps inserted wildcard and closes options</li>\\n</ul>\\n\\n<p>\\ud83c\\udf1f <b>Features</b></p>\\n<ul>\\n<li>Smart parsing: wildcards with complex paths (e.g. <code>__pmp/fnshng/blwjb__</code>)</li>\\n<li>Line-by-line options: each line in wildcard file becomes a separate option</li>\\n<li>Text overflow handling: long options truncated with hover expansion</li>\\n<li>Full compatibility with existing wildcard files and formats</li>\\n<li>Multiple sources: repository, ComfyUI/models and DynamicPrompts</li>\\n</ul>\\n\\n<p>\\ud83d\\udcc1 <b>Wildcard Sources</b> (in priority order):</p>\\n<ol>\\n<li>Repository wildcards/ folder</li>\\n<li>ComfyUI models/wildcards/</li>\\n<li>ComfyUI custom_nodes/wildcards/</li>\\n<li>DynamicPrompts wildcards/</li>\\n<li>Extra model paths configuration</li>\\n</ol>\\n<p><i>This extension is based on ComfyUI-Custom-Scripts.</i></p>\", \"buttonColor\": \"#f66744\", \"lineColor\": \"#f66744\", \"width\": 517.0199082421873, \"height\": 814.8184835546876}",
+        "{\"version\": 1, \"content\": \"<h1 style=\\\"color: #ff8c42\\\">PIMPMYPONY TXT2IMG \\u2014 WILDCARDS + HIRES + FACE DETAILER</h1>\\n<p>PonyXL / Illustrious Text-to-Image driven by <b>TagForge wildcards</b>: Easy-Use pipeline (loader \\u2192 sampler \\u2192 hires fix \\u2192 sampler \\u2192 face detailer) in one subgraph, dual <b>before/after compare</b> panels.</p>\\n\\n<h2>\\ud83c\\udfb2 Scene Engine \\u2014 <code>__pmp/rndm/scene/*__</code></h2>\\n<p>Type a scene wildcard in the WildcardProcessor prompt box \\u2014 it expands into a full recipe:</p>\\n<ul>\\n<li><b>solo</b>, <b>solo-tease</b>, <b>solo-brst</b>, <b>solo-mst</b>, <b>futa-solo</b></li>\\n<li><b>blowjob</b>, <b>paizuri</b>, <b>sex-mf</b>, <b>yuri</b>, <b>ffm</b>, <b>mmf</b>, <b>futa-f</b></li>\\n<li><b>char-ref</b> / <b>char-ref-nsfw</b> \\u2014 clean white-background character reference sheets</li>\\n</ul>\\n<p>Quality tags <b>and</b> the negative prompt are injected automatically by the WildcardProcessor \\u2014 for both Pony and Illustrious checkpoints. Just write the scene.</p>\\n<hr>\\n\\n<h2>\\ud83d\\udda5\\ufe0f Civitai Model</h2>\\n<ul>\\n<li><a href=\\\"https://civitai.red/models/1195827/pimpmypony?modelVersionId=3530814\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - Reforged \\u2692\\ufe0f</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=2628215\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - Real Anime</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=2611135\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - InCase Style</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=3285155\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - InCase Style Enhanced</a></li>\\n<li><a href=\\\"https://civitai.com/models/1195827?modelVersionId=1346446\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">PimpMyPony - Semi Real Anime</a></li>\\n</ul>\\n<p>The workflow ships with <code>ilustmix_v111.safetensors</code> \\u2014 any Pony/Illustrious XL checkpoint works.</p>\\n<hr>\\n\\n<h2>\\ud83d\\ude0a HIRES FIX + FACE DETAILER (Easy-Use \\u2014 no Impact Pack)</h2>\\n<p>HiRes: <code>hiresFix</code> (4x-UltraSharp, rescale 50%) \\u2192 second sampler. Detail: <code>UltralyticsDetector \\u2192 PreDetailerFix \\u2192 DetailerFix</code>.</p>\\n<p><b>Required detector models:</b></p>\\n<ul>\\n<li><code>face_yolov8m.pt</code> \\u2192 <code>ComfyUI/models/ultralytics/bbox/</code><br>\\n<a href=\\\"https://huggingface.co/Bingsu/adetailer/resolve/main/face_yolov8m.pt\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">\\ud83d\\udd17 download</a></li>\\n<li><code>sam_vit_b_01ec64.pth</code> \\u2192 <code>ComfyUI/models/sams/</code><br>\\n<a href=\\\"https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth\\\" target=\\\"_blank\\\" rel=\\\"noopener noreferrer\\\">\\ud83d\\udd17 download</a></li>\\n</ul>\\n<hr>\\n\\n<h2>\\ud83c\\udf9b\\ufe0f TagForge \\u2014 Wildcard node included</h2>\\n<p>Install from ComfyUI Manager or clone the repo:</p>\\n<pre>cd ComfyUI/custom_nodes\\ngit clone https://github.com/huchukato/ComfyUI-TagForge.git</pre>\\n\\n<p>\\u2728 <b>Wildcard Sub-Selection</b> (a1111-sd-webui-tagcomplete style):</p>\\n<ul>\\n<li>Type <code>__</code> to see available wildcards</li>\\n<li>Select a wildcard with arrow keys and press Enter \\u2192 inserts <code>__wildcard_name__</code></li>\\n<li>Auto-show options \\u2192 immediately displays all options from that wildcard</li>\\n<li>Select an option and press Enter \\u2192 replaces wildcard with chosen option</li>\\n<li>ESC \\u2192 keeps inserted wildcard and closes options</li>\\n</ul>\\n\\n<p>\\ud83c\\udf1f <b>Features</b></p>\\n<ul>\\n<li>Smart parsing: wildcards with complex paths (e.g. <code>__pmp/fnshng/blwjb__</code>)</li>\\n<li>Line-by-line options: each line in wildcard file becomes a separate option</li>\\n<li>Text overflow handling: long options truncated with hover expansion</li>\\n<li>Full compatibility with existing wildcard files and formats</li>\\n<li>Multiple sources: repository, ComfyUI/models and DynamicPrompts</li>\\n</ul>\\n\\n<p>\\ud83d\\udcc1 <b>Wildcard Sources</b> (in priority order):</p>\\n<ol>\\n<li>Repository wildcards/ folder</li>\\n<li>ComfyUI models/wildcards/</li>\\n<li>ComfyUI custom_nodes/wildcards/</li>\\n<li>DynamicPrompts wildcards/</li>\\n<li>Extra model paths configuration</li>\\n</ol>\\n<p><i>This extension is based on ComfyUI-Custom-Scripts.</i></p>\", \"buttonColor\": \"#f66744\", \"lineColor\": \"#f66744\", \"width\": 517.0199082421873, \"height\": 814.8184835546876}",
         ""
       ],
       "widgets_values_named": {
@@ -365,22 +365,22 @@
       "order": 10,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaCompare",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "compareState": {
           "mode": 1,
           "showWhich": 0,
           "opacity": 0.6185995807658896,
           "images": [
             {
-              "filename": "pixaroma_compare_pixcmp_qvkez_00003_.png",
+              "filename": "pixaroma_compare_pixcmp_xhoph_00001_.png",
               "subfolder": "",
               "type": "temp"
             },
             {
-              "filename": "pixaroma_compare_pixcmp_qvkez_00004_.png",
+              "filename": "pixaroma_compare_pixcmp_xhoph_00002_.png",
               "subfolder": "",
               "type": "temp"
             }
@@ -421,22 +421,22 @@
       "order": 9,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaCompare",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "compareState": {
           "mode": 1,
-          "showWhich": 0,
+          "showWhich": 2,
           "opacity": 0.6207513172932675,
           "images": [
             {
-              "filename": "pixaroma_compare_pixcmp_ctnck_00003_.png",
+              "filename": "pixaroma_compare_pixcmp_wmaqo_00001_.png",
               "subfolder": "",
               "type": "temp"
             },
             {
-              "filename": "pixaroma_compare_pixcmp_ctnck_00004_.png",
+              "filename": "pixaroma_compare_pixcmp_wmaqo_00002_.png",
               "subfolder": "",
               "type": "temp"
             }
@@ -466,7 +466,7 @@
       "id": 179,
       "type": "PixaromaSeed",
       "pos": [
-        420,
+        419.99999999999983,
         -110
       ],
       "size": [
@@ -477,10 +477,10 @@
       "order": 5,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSeed",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "seedState": "{\"seed\":6966003939327150,\"mode\":\"random\",\"compact\":false,\"digits\":16}"
       },
       "inputs": [],
@@ -527,10 +527,10 @@
       "order": 6,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
         "Node name for S&R": "PixaromaGroupSwitch",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "groupSwitchState": {
           "version": 1,
           "action": "bypass",
@@ -580,17 +580,17 @@
         -513.3594530490043
       ],
       "size": [
-        450,
-        650
+        433.4464453124999,
+        640
       ],
       "flags": {},
       "order": 7,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-TagForge",
+        "aux_id": "huchukato/ComfyUI-TagForge",
         "ver": "444b452a5b0aef78336fc0e08a94569084df0926",
         "Node name for S&R": "WildcardProcessor",
-        "aux_id": "huchukato/ComfyUI-TagForge"
+        "cnr_id": "ComfyUI-TagForge"
       },
       "inputs": [],
       "outputs": [
@@ -610,11 +610,10 @@
         }
       ],
       "widgets_values": [
-        "__pmp/rndm/scene/solo/attire__",
-        561934760599474,
-        "",
+        "__pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/pose__",
+        71475408255140,
         "randomize",
-        "score_9, score_8_up, score_7_up, solo, cowboy shot, from behind, nightclub, night, diffusion lighting, underlighting, colored shadow, 1girl, yamato \\(kancolle\\), kantai collection, brown hair, brown eyes, large breasts, fishnets, untied bikini top, squatting, arms wrapped around knees, chin on knees",
+        "score_9, score_8_up, score_7_up, 1girl, gothic, dark green hair, surfer hair, spiky hair, dark brown eyes, tareme, pale skin, black lipstick, heavy eyeliner, black nail polish, spiked choker, fishnets, average body, nipple rings, wing tattoo, back tattoo, large breasts, solo, lower body, sideways, arcade, sunset, fill light, underlighting, colored shadow, off-shoulder dress, open collar, sitting, spread eagle, hands on inner thighs, looking at viewer",
         "populate",
         true,
         0.5,
@@ -622,18 +621,17 @@
         ""
       ],
       "widgets_values_named": {
-        "text": "__pmp/rndm/scene/solo/attire__",
-        "seed": 561934760599474,
-        "forge_controls": "",
+        "text": "__pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/pose__",
+        "seed": 71475408255140,
         "control_after_generate": "randomize",
-        "populated_text": "score_9, score_8_up, score_7_up, solo, cowboy shot, from behind, nightclub, night, diffusion lighting, underlighting, colored shadow, 1girl, yamato \\(kancolle\\), kantai collection, brown hair, brown eyes, large breasts, fishnets, untied bikini top, squatting, arms wrapped around knees, chin on knees",
+        "populated_text": "score_9, score_8_up, score_7_up, 1girl, gothic, dark green hair, surfer hair, spiky hair, dark brown eyes, tareme, pale skin, black lipstick, heavy eyeliner, black nail polish, spiked choker, fishnets, average body, nipple rings, wing tattoo, back tattoo, large breasts, solo, lower body, sideways, arcade, sunset, fill light, underlighting, colored shadow, off-shoulder dress, open collar, sitting, spread eagle, hands on inner thighs, looking at viewer",
         "mode": "populate",
         "deduplicate": true,
         "downvote_factor": 0.5,
         "base_model": "Pony",
-        "forge_settings": ""
+        "forge_face": ""
       },
-      "color": "#7c5cff",
+      "color": "#342b63",
       "bgcolor": "#221c3f"
     },
     {
@@ -651,7 +649,7 @@
       "order": 11,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
         "Node name for S&R": "PixaromaSwitch",
         "switchState": {
@@ -659,29 +657,29 @@
           "labels": {},
           "visibleCount": 4
         },
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [
         {
-          "label": "​",
+          "label": "\u200b",
           "name": "input_1",
           "type": "*",
           "link": 399
         },
         {
-          "label": "​",
+          "label": "\u200b",
           "name": "input_2",
           "type": "*",
           "link": 400
         },
         {
-          "label": "​",
+          "label": "\u200b",
           "name": "input_3",
           "type": "*",
           "link": 401
         },
         {
-          "label": "​",
+          "label": "\u200b",
           "name": "input_4",
           "type": "*",
           "link": null
@@ -845,7 +843,7 @@
               274
             ],
             "pos": [
-              456.8020367326335,
+              456.80203305999385,
               -17.904232182356182
             ]
           },
@@ -857,7 +855,7 @@
               275
             ],
             "pos": [
-              456.8020367326335,
+              456.80203305999385,
               2.0957735306388603
             ]
           },
@@ -869,7 +867,7 @@
               379
             ],
             "pos": [
-              456.8020367326335,
+              456.80203305999385,
               22.095764553075213
             ]
           },
@@ -881,7 +879,7 @@
               272
             ],
             "pos": [
-              456.8020367326335,
+              456.80203305999385,
               46.095759656222306
             ]
           },
@@ -893,7 +891,7 @@
               273
             ],
             "pos": [
-              456.8020367326335,
+              456.80203305999385,
               74.09575884008017
             ]
           },
@@ -905,7 +903,7 @@
               280
             ],
             "pos": [
-              456.8020367326335,
+              456.80203305999385,
               102.09577271449669
             ]
           },
@@ -917,8 +915,8 @@
               281
             ],
             "pos": [
-              456.8020367326335,
-              130.09574251723717
+              456.80203305999385,
+              130.09577189835454
             ]
           },
           {
@@ -929,7 +927,7 @@
               282
             ],
             "pos": [
-              456.8020367326335,
+              456.80203305999385,
               158.0957710822124
             ]
           },
@@ -941,8 +939,8 @@
               283
             ],
             "pos": [
-              456.8020367326335,
-              186.09577026607025
+              456.80203305999385,
+              186.09574088495287
             ]
           }
         ],
@@ -957,7 +955,7 @@
             "label": "RAW",
             "pos": [
               2483.2013498530914,
-              25.330792272959638
+              25.330799618240476
             ]
           },
           {
@@ -970,7 +968,7 @@
             "label": "HIRES",
             "pos": [
               2483.2013498530914,
-              45.3308167572291
+              45.33080451509316
             ]
           },
           {
@@ -983,7 +981,7 @@
             "label": "DETAILER",
             "pos": [
               2483.2013498530914,
-              65.33082655093689
+              65.33079472138778
             ]
           }
         ],
@@ -1004,10 +1002,10 @@
             "order": 2,
             "mode": 0,
             "properties": {
-              "cnr_id": "comfyui-easy-use",
+              "aux_id": "yolain/ComfyUI-Easy-Use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy fullLoader",
-              "aux_id": "yolain/ComfyUI-Easy-Use"
+              "cnr_id": "comfyui-easy-use"
             },
             "inputs": [
               {
@@ -1186,10 +1184,10 @@
             "order": 3,
             "mode": 0,
             "properties": {
-              "cnr_id": "comfyui-easy-use",
+              "aux_id": "yolain/ComfyUI-Easy-Use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy fullkSampler",
-              "aux_id": "yolain/ComfyUI-Easy-Use"
+              "cnr_id": "comfyui-easy-use"
             },
             "inputs": [
               {
@@ -1362,10 +1360,10 @@
               }
             ],
             "widgets_values": [
-              30,
-              5,
-              "euler_smea_dy",
-              "karras",
+              20,
+              6,
+              "euler",
+              "simple",
               1,
               "Hide",
               0,
@@ -1403,10 +1401,10 @@
             "order": 0,
             "mode": 0,
             "properties": {
-              "cnr_id": "comfyui-easy-use",
+              "aux_id": "yolain/ComfyUI-Easy-Use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy ultralyticsDetectorPipe",
-              "aux_id": "yolain/ComfyUI-Easy-Use"
+              "cnr_id": "comfyui-easy-use"
             },
             "inputs": [],
             "outputs": [
@@ -1449,10 +1447,10 @@
             "order": 1,
             "mode": 0,
             "properties": {
-              "cnr_id": "comfyui-easy-use",
+              "aux_id": "yolain/ComfyUI-Easy-Use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy samLoaderPipe",
-              "aux_id": "yolain/ComfyUI-Easy-Use"
+              "cnr_id": "comfyui-easy-use"
             },
             "inputs": [],
             "outputs": [
@@ -1503,10 +1501,10 @@
             "order": 4,
             "mode": 0,
             "properties": {
-              "cnr_id": "comfyui-easy-use",
+              "aux_id": "yolain/ComfyUI-Easy-Use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy preDetailerFix",
-              "aux_id": "yolain/ComfyUI-Easy-Use"
+              "cnr_id": "comfyui-easy-use"
             },
             "inputs": [
               {
@@ -1551,12 +1549,12 @@
               768,
               true,
               1024,
-              1013507967396016,
+              1039330366655443,
               "randomize",
               20,
-              7,
-              "dpmpp_2m",
-              "simple",
+              5,
+              "dpmpp_2m_sde",
+              "karras",
               0.35,
               5,
               true,
@@ -1569,12 +1567,12 @@
               "guide_size": 768,
               "guide_size_for": true,
               "max_size": 1024,
-              "seed": 1013507967396016,
+              "seed": 1039330366655443,
               "control_after_generate": "randomize",
               "steps": 20,
-              "cfg": 7,
-              "sampler_name": "dpmpp_2m",
-              "scheduler": "simple",
+              "cfg": 5,
+              "sampler_name": "dpmpp_2m_sde",
+              "scheduler": "karras",
               "denoise": 0.35,
               "feather": 5,
               "noise_mask": true,
@@ -1601,10 +1599,10 @@
             "order": 5,
             "mode": 0,
             "properties": {
-              "cnr_id": "comfyui-easy-use",
+              "aux_id": "yolain/ComfyUI-Easy-Use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy detailerFix",
-              "aux_id": "yolain/ComfyUI-Easy-Use"
+              "cnr_id": "comfyui-easy-use"
             },
             "inputs": [
               {
@@ -1679,10 +1677,10 @@
             "order": 6,
             "mode": 0,
             "properties": {
-              "cnr_id": "comfyui-easy-use",
+              "aux_id": "yolain/ComfyUI-Easy-Use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy hiresFix",
-              "aux_id": "yolain/ComfyUI-Easy-Use"
+              "cnr_id": "comfyui-easy-use"
             },
             "inputs": [
               {
@@ -1775,10 +1773,10 @@
             "order": 7,
             "mode": 0,
             "properties": {
-              "cnr_id": "comfyui-easy-use",
+              "aux_id": "yolain/ComfyUI-Easy-Use",
               "ver": "67afdc8204683e32549e63b7b02dc006d20441fa",
               "Node name for S&R": "easy fullkSampler",
-              "aux_id": "yolain/ComfyUI-Easy-Use"
+              "cnr_id": "comfyui-easy-use"
             },
             "inputs": [
               {
@@ -1905,27 +1903,27 @@
               }
             ],
             "widgets_values": [
-              16,
-              6,
-              "euler_ancestral",
+              20,
+              5,
+              "dpmpp_2m_sde",
               "karras",
               0.4,
               "Hide",
               0,
               "ComfyUI",
-              784025033716006,
+              366979468211436,
               "randomize"
             ],
             "widgets_values_named": {
-              "steps": 15,
-              "cfg": 6,
-              "sampler_name": "euler_ancestral",
+              "steps": 20,
+              "cfg": 5,
+              "sampler_name": "dpmpp_2m_sde",
               "scheduler": "karras",
               "denoise": 0.4,
               "image_output": "Hide",
               "link_id": 0,
               "save_prefix": "ComfyUI",
-              "seed": 784025033716006,
+              "seed": 366979468211436,
               "control_after_generate": "randomize"
             },
             "color": "#d350ac",
@@ -2004,30 +2002,6 @@
             "type": "PIPE_LINE"
           },
           {
-            "id": 265,
-            "origin_id": 133,
-            "origin_slot": 0,
-            "target_id": 135,
-            "target_slot": 1,
-            "type": "PIPE_LINE"
-          },
-          {
-            "id": 266,
-            "origin_id": 134,
-            "origin_slot": 0,
-            "target_id": 135,
-            "target_slot": 2,
-            "type": "PIPE_LINE"
-          },
-          {
-            "id": 366,
-            "origin_id": 132,
-            "origin_slot": 0,
-            "target_id": 152,
-            "target_slot": 0,
-            "type": "PIPE_LINE"
-          },
-          {
             "id": 374,
             "origin_id": 132,
             "origin_slot": 1,
@@ -2050,6 +2024,30 @@
             "target_id": -20,
             "target_slot": 2,
             "type": "IMAGE"
+          },
+          {
+            "id": 265,
+            "origin_id": 133,
+            "origin_slot": 0,
+            "target_id": 135,
+            "target_slot": 1,
+            "type": "PIPE_LINE"
+          },
+          {
+            "id": 266,
+            "origin_id": 134,
+            "origin_slot": 0,
+            "target_id": 135,
+            "target_slot": 2,
+            "type": "PIPE_LINE"
+          },
+          {
+            "id": 366,
+            "origin_id": 132,
+            "origin_slot": 0,
+            "target_id": 152,
+            "target_slot": 0,
+            "type": "PIPE_LINE"
           },
           {
             "id": 274,
@@ -2132,7 +2130,7 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.61.21",
+    "frontendVersion": "1.62.3",
     "workflowRendererVersion": "LG",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
@@ -2145,10 +2143,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.7513148009015777,
+      "scale": 0.6830134553650709,
       "offset": [
-        1910.297950889114,
-        1177.2776823746476
+        1800.2012154027075,
+        866.9540151220235
       ]
     }
   },
