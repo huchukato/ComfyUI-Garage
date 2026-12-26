@@ -1,0 +1,2351 @@
+{
+  "id": "edd0380f-4862-41a1-b13e-53897e7e532d",
+  "revision": 0,
+  "last_node_id": 445,
+  "last_link_id": 944,
+  "nodes": [
+    {
+      "id": 6,
+      "type": "NGContextConnector",
+      "pos": [
+        1231.0861977814714,
+        29.623977699199514
+      ],
+      "size": [
+        660,
+        433
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGContextConnector"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 27
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 29
+        },
+        {
+          "name": "audio_vae",
+          "type": "VAE",
+          "link": 30
+        },
+        {
+          "name": "model_fl2va",
+          "shape": 7,
+          "type": "MODEL",
+          "link": 25
+        },
+        {
+          "name": "model_ref2va",
+          "shape": 7,
+          "type": "MODEL",
+          "link": 26
+        },
+        {
+          "name": "ai_provider",
+          "shape": 7,
+          "type": "NG_AI_PROVIDER",
+          "link": 20
+        },
+        {
+          "name": "context_text",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "context text 1",
+          "name": "context_text.text_0",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "name": "context_image",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "context image 1",
+          "name": "context_image.image_0",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": 6
+        },
+        {
+          "label": "context image 2",
+          "name": "context_image.image_1",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "name": "context_video",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "context video 1",
+          "name": "context_video.video_0",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "name": "context_audio",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "context audio 1",
+          "name": "context_audio.audio_0",
+          "shape": 7,
+          "type": "NG_CONTEXT",
+          "link": null
+        },
+        {
+          "name": "preview_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 31
+        },
+        {
+          "name": "model_patch",
+          "shape": 7,
+          "type": "MODEL_PATCH",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "H3 context",
+          "type": "NG_DIRECTOR_INPUT",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "ng_product": ""
+      },
+      "color": "#162b45",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 7,
+      "type": "NGContextImage",
+      "pos": [
+        500,
+        0
+      ],
+      "size": [
+        660,
+        780
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "ng_preview_settings": {
+          "volume": 1,
+          "fade_in": 0,
+          "fade_out": 0
+        },
+        "Node name for S&R": "NGContextImage",
+        "ng_analysis": {
+          "fingerprint": "[\"Qwen21_2026-12-12_001_.jpg\",\"A stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions.\",\"[\\\"character\\\"]\"]",
+          "model": "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf"
+        }
+      },
+      "inputs": [
+        {
+          "name": "ai_provider",
+          "shape": 7,
+          "type": "NG_AI_PROVIDER",
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "name": "context",
+          "type": "NG_CONTEXT",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Qwen21_2026-12-12_001_.jpg",
+        "Catwoman",
+        "A stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions.",
+        "character",
+        "reference",
+        "high",
+        "ctx_luna",
+        "#a774f2",
+        "[\"character\"]",
+        "[\"reference\"]",
+        "",
+        "",
+        "image",
+        ""
+      ],
+      "widgets_values_named": {
+        "image": "Qwen21_2026-12-12_001_.jpg",
+        "name": "Catwoman",
+        "description": "A stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions.",
+        "content": "character",
+        "usage": "reference",
+        "preserve": "high",
+        "context_id": "ctx_luna",
+        "color": "#a774f2",
+        "content_roles": "[\"character\"]",
+        "usage_roles": "[\"reference\"]",
+        "context_options": "",
+        "subject_ids": "",
+        "upload": "image",
+        "h3c_card": ""
+      },
+      "color": "#192842",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 9,
+      "type": "NGH3Director",
+      "pos": [
+        1915.6920216451074,
+        24.354091335563098
+      ],
+      "size": [
+        1400,
+        1077
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "ng_context_names": {
+          "ctx_luna": "Catwoman"
+        },
+        "Node name for S&R": "NGH3Director",
+        "models": [
+          {
+            "name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+            "directory": "loras"
+          },
+          {
+            "name": "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+            "directory": "loras"
+          }
+        ],
+        "ng_quick": {
+          "direction": "auto",
+          "speech": "none",
+          "language": "English",
+          "preset": "MiniMax › NSFW R2VA"
+        }
+      },
+      "inputs": [
+        {
+          "name": "context",
+          "type": "NG_DIRECTOR_INPUT",
+          "link": 8
+        },
+        {
+          "name": "prepend_text",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "result",
+          "type": "NG_DIRECTOR_RESULT",
+          "links": [
+            9
+          ]
+        },
+        {
+          "name": "chunks",
+          "shape": 6,
+          "type": "NG_CHUNK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "@Catwoman __pmp/rndm/lctns-nsfw__, __mmh3/nsfw/act/breastplay__",
+        "{\"format\":\"h3-director-shots\",\"schema_version\":1,\"shots\":[{\"id\":\"13e29970-4e43-480f-9c0d-36d8183a0743\",\"start\":0,\"end\":7,\"text\":\"A medium shot of @Catwoman standing on a sunlit beach, her black catsuit gleaming under the golden hour glow. She faces the camera, her expression playful and alluring, hands resting lightly on her chest. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"a86edfda-b9fc-4e7a-95ad-9a5e93a10205\",\"start\":7,\"end\":13,\"text\":\"0–1.8s: A close-up of @Catwoman as she begins to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed. 1.8–6s: A close-up of @Catwoman as she continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"62ef0ab5-93dd-48d3-8d56-fb3d25e0995d\",\"start\":13,\"end\":20,\"text\":\"A medium shot of @Catwoman as she gently squeezes her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed. A medium shot of @Catwoman as she continues to gently squeeze her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null}],\"audio\":[],\"audio_lanes\":[],\"look\":\"3D CG, seaside at golden hour with warm amber light and soft sea mist.\",\"part_prompts\":[{\"index\":0,\"key\":\"cc5f503c0758\",\"text\":\"subject_definitions:\\n<Subject 1> is a stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment presents a stylized 3D CG character in a black catsuit under golden-hour seaside lighting, shifting from a medium full-body pose to an intimate close-up where she playfully interacts with her chest while maintaining direct eye contact. <Picture 1> informs the costume and silhouette details, while <Subject 1> embodies the character’s movement and expression.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, seaside at golden hour with warm amber light and soft sea mist. [Shot 1] A medium shot of <Subject 1> stands on a sunlit beach, her black catsuit gleaming under the golden hour glow. She faces the camera, her expression playful and alluring, hands resting lightly on her chest. The camera holds a static shot. [Shot 2] At 00:07.000, the camera cuts to a new shot. 7–8.8s: A close-up of <Subject 1> as she begins to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed. 8.8–13s: A close-up of <Subject 1> as she continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed.\\n\\noverall_soundscape: Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.\\n\\nnon_diegetic_music: A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.\",\"by\":\"ai\"},{\"index\":1,\"key\":\"e92e9bf6a428\",\"text\":\"subject_definitions:\\n<Subject 1> is a stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment continues the intimate close-up of <Subject 1> in her black catsuit, focusing on her tactile interaction with her chest and her direct, engaging gaze into the lens. <Picture 1> provides the specific costume details and facial expressions that define her character.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, intimate close-up with soft, directional lighting highlighting the texture of the catsuit and skin. [Shot 1] 0–3.8s: The camera holds a static shot on a close-up of <Subject 1>, who continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera holds a static shot, keeping the framing of the preceding video. [Shot 2] At 00:03.792, the camera cuts to a medium shot of <Subject 1> as she gently squeezes her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed. A medium shot of <Subject 1> as she continues to gently squeeze her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed.\\n\\noverall_soundscape: Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.\\n\\nnon_diegetic_music: A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.\",\"by\":\"ai\"}]}",
+        20,
+        0,
+        768,
+        1344,
+        "ref2va",
+        "video_audio",
+        "22",
+        "Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.",
+        "A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.",
+        "None",
+        82145618,
+        "fixed",
+        8,
+        "euler",
+        "beta57",
+        12,
+        3,
+        false,
+        "none",
+        "none",
+        "crop",
+        "max",
+        "",
+        true,
+        true,
+        1,
+        0,
+        1,
+        "{\"qwen_encoder\":\"qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors\"}",
+        "video",
+        false,
+        ""
+      ],
+      "widgets_values_named": {
+        "idea": "@Catwoman __pmp/rndm/lctns-nsfw__, __mmh3/nsfw/act/breastplay__",
+        "shots": "{\"format\":\"h3-director-shots\",\"schema_version\":1,\"shots\":[{\"id\":\"13e29970-4e43-480f-9c0d-36d8183a0743\",\"start\":0,\"end\":7,\"text\":\"A medium shot of @Catwoman standing on a sunlit beach, her black catsuit gleaming under the golden hour glow. She faces the camera, her expression playful and alluring, hands resting lightly on her chest. The camera holds a static shot.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"a86edfda-b9fc-4e7a-95ad-9a5e93a10205\",\"start\":7,\"end\":13,\"text\":\"0–1.8s: A close-up of @Catwoman as she begins to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed. 1.8–6s: A close-up of @Catwoman as she continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null},{\"id\":\"62ef0ab5-93dd-48d3-8d56-fb3d25e0995d\",\"start\":13,\"end\":20,\"text\":\"A medium shot of @Catwoman as she gently squeezes her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed. A medium shot of @Catwoman as she continues to gently squeeze her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed.\",\"media\":[],\"spoken\":[],\"locked_fields\":[],\"draft\":null}],\"audio\":[],\"audio_lanes\":[],\"look\":\"3D CG, seaside at golden hour with warm amber light and soft sea mist.\",\"part_prompts\":[{\"index\":0,\"key\":\"cc5f503c0758\",\"text\":\"subject_definitions:\\n<Subject 1> is a stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment presents a stylized 3D CG character in a black catsuit under golden-hour seaside lighting, shifting from a medium full-body pose to an intimate close-up where she playfully interacts with her chest while maintaining direct eye contact. <Picture 1> informs the costume and silhouette details, while <Subject 1> embodies the character’s movement and expression.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, seaside at golden hour with warm amber light and soft sea mist. [Shot 1] A medium shot of <Subject 1> stands on a sunlit beach, her black catsuit gleaming under the golden hour glow. She faces the camera, her expression playful and alluring, hands resting lightly on her chest. The camera holds a static shot. [Shot 2] At 00:07.000, the camera cuts to a new shot. 7–8.8s: A close-up of <Subject 1> as she begins to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed. 8.8–13s: A close-up of <Subject 1> as she continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera slowly pushes in with small amplitude at slow speed.\\n\\noverall_soundscape: Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.\\n\\nnon_diegetic_music: A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.\",\"by\":\"ai\"},{\"index\":1,\"key\":\"e92e9bf6a428\",\"text\":\"subject_definitions:\\n<Subject 1> is a stylized female character in a black catsuit with cat ears, goggles, and exaggerated curves, shown from multiple angles including front, side, back, and close-up facial expressions, shown in <Picture 1>.\\n\\nsummary: [reference generation] This segment continues the intimate close-up of <Subject 1> in her black catsuit, focusing on her tactile interaction with her chest and her direct, engaging gaze into the lens. <Picture 1> provides the specific costume details and facial expressions that define her character.\\n\\nretention_analysis:\\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the identity, face and clothing of <Subject 1> are retained.\\n\\ndetailed_description: 3D CG, intimate close-up with soft, directional lighting highlighting the texture of the catsuit and skin. [Shot 1] 0–3.8s: The camera holds a static shot on a close-up of <Subject 1>, who continues to play with her breasts, her fingers gently teasing her nipples which are now erect. She looks directly into the lens with a sultry smile, her black gloves contrasting against her skin. The camera holds a static shot, keeping the framing of the preceding video. [Shot 2] At 00:03.792, the camera cuts to a medium shot of <Subject 1> as she gently squeezes her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed. A medium shot of <Subject 1> as she continues to gently squeeze her breasts, her expression one of pure pleasure. The camera pulls back slightly to reveal more of the beach setting behind her. The camera pulls out with small amplitude at slow speed.\\n\\noverall_soundscape: Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.\\n\\nnon_diegetic_music: A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.\",\"by\":\"ai\"}]}",
+        "project_seconds": 20,
+        "chunk_seconds": 0,
+        "width": 768,
+        "height": 1344,
+        "mode": "ref2va",
+        "continuity": "video_audio",
+        "pin_frames": "22",
+        "soundscape": "Soft waves lapping at the shore, gentle seagull cries in the distance, and the subtle rustle of her catsuit as she moves.",
+        "music": "A sultry, mid-tempo electronic track with soft synth pads and a subtle heartbeat rhythm.",
+        "style": "None",
+        "seed": 82145618,
+        "control_after_generate": "fixed",
+        "steps": 8,
+        "sampler_name": "euler",
+        "scheduler": "beta57",
+        "shift_video": 12,
+        "shift_audio": 3,
+        "turbo": false,
+        "turbo_lora_fl2va": "none",
+        "turbo_lora_ref2va": "none",
+        "resize_method": "crop",
+        "ref_image_size": "max",
+        "prompt_override": "",
+        "resume": true,
+        "resume_delete_done": true,
+        "control_strength": 1,
+        "control_start": 0,
+        "control_end": 1,
+        "models": "{\"qwen_encoder\":\"qwen3-vl-8b-heretic-1.3.0-int8convrot.safetensors\"}",
+        "output": "video",
+        "spectrum": false,
+        "h3_director": ""
+      },
+      "color": "#172a48",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 10,
+      "type": "NGProjectRender",
+      "pos": [
+        3387.943054722991,
+        5.251164258011376
+      ],
+      "size": [
+        480,
+        520
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGProjectRender"
+      },
+      "inputs": [
+        {
+          "name": "sequence",
+          "type": "NG_DIRECTOR_RESULT",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": []
+        },
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            940
+          ]
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "links": [
+            942,
+            944
+          ]
+        },
+        {
+          "name": "render_warnings",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "ng_product": ""
+      },
+      "color": "#162b45",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 12,
+      "type": "NGGuide",
+      "pos": [
+        -282.5095397224484,
+        708.7893400442375
+      ],
+      "size": [
+        701.8225757343755,
+        902.5746999179689
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGGuide"
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "wf9-advanced",
+        ""
+      ],
+      "widgets_values_named": {
+        "chapter": "wf9-advanced",
+        "h3_guide": ""
+      }
+    },
+    {
+      "id": 19,
+      "type": "NGAIProvider",
+      "pos": [
+        1231.0861977814714,
+        489.62397769920034
+      ],
+      "size": [
+        660,
+        672
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "minimaxh3-director",
+        "ver": "90325669a6f447855b75a4da2a6b01e127b62e31",
+        "Node name for S&R": "NGAIProvider"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "shape": 7,
+          "type": "CLIP",
+          "link": 28
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AI provider",
+          "type": "NG_AI_PROVIDER",
+          "links": [
+            17,
+            20
+          ]
+        }
+      ],
+      "widgets_values": [
+        "local",
+        "qwenvl",
+        "",
+        "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
+        "",
+        true,
+        false,
+        600,
+        2048,
+        0,
+        0.3,
+        0.9,
+        40,
+        0,
+        0,
+        0,
+        0,
+        false,
+        "",
+        "stable_diffusion",
+        ""
+      ],
+      "widgets_values_named": {
+        "source": "local",
+        "provider": "qwenvl",
+        "base_url": "",
+        "model": "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
+        "api_key_env": "",
+        "vision": true,
+        "audio": false,
+        "timeout_seconds": 600,
+        "max_tokens": 2048,
+        "keep_alive": 0,
+        "temperature": 0.3,
+        "top_p": 0.9,
+        "top_k": 40,
+        "min_p": 0,
+        "frequency_penalty": 0,
+        "presence_penalty": 0,
+        "seed": 0,
+        "fixed_seed": false,
+        "local_model": "",
+        "local_type": "stable_diffusion",
+        "ng_product": ""
+      },
+      "color": "#162b45",
+      "bgcolor": "#101a2c"
+    },
+    {
+      "id": 23,
+      "type": "PixaromaLabel",
+      "pos": [
+        -295.4576566740048,
+        -307.68417254430176
+      ],
+      "size": [
+        560,
+        118
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaLabel",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#ec4899\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"MiniMax H3\",\"fontSize\":98,\"fontFamily\":\"Arial\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"#ec4899\",\"padding\":10,\"borderRadius\":6,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 24,
+      "type": "PixaromaLabel",
+      "pos": [
+        -299.5904691740048,
+        -187.68417254430153
+      ],
+      "size": [
+        227,
+        73
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaLabel",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "{\"text\":\"DIRECTOR\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#f472b6\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"DIRECTOR\",\"fontSize\":53,\"fontFamily\":\"Impact\",\"fontColor\":\"#f472b6\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 25,
+      "type": "PixaromaLabel",
+      "pos": [
+        -60.820937924003154,
+        -174.89901629430153
+      ],
+      "size": [
+        336,
+        55
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaLabel",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+      },
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "{\"text\":\"Next Generation\",\"fontSize\":35,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      ],
+      "widgets_values_named": {
+        "label_json": "{\"text\":\"Next Generation\",\"fontSize\":35,\"fontFamily\":\"Courier New\",\"fontColor\":\"#ffffff\",\"textAlign\":\"left\",\"backgroundColor\":\"transparent\",\"padding\":10,\"borderRadius\":9,\"opacity\":1,\"fontWeight\":\"bold\",\"lineHeight\":1}"
+      },
+      "color": "rgba(0,0,0,0)",
+      "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 26,
+      "type": "PixaromaMonitor",
+      "pos": [
+        484.21246382115635,
+        -292.5036293525622
+      ],
+      "size": [
+        376.00975871618766,
+        177
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "c8740b64fd09d93b89273b489791ac6ca42512f2",
+        "Node name for S&R": "PixaromaMonitor",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "monitorState": {
+          "version": 1,
+          "layout": "bars",
+          "scale": 1.27,
+          "device": 0,
+          "show": {
+            "vram": true,
+            "ram": true,
+            "gpu": true,
+            "cpu": true,
+            "comfy": false,
+            "sysram": false,
+            "temp": true,
+            "power": true,
+            "peak": true
+          },
+          "buttons": {
+            "free": true,
+            "unload": false,
+            "reset": true,
+            "settings": true
+          },
+          "interval": 1000,
+          "fastWhileRunning": true,
+          "warn": true,
+          "pauseHidden": true,
+          "showTitle": true
+        }
+      },
+      "inputs": [],
+      "outputs": [],
+      "color": "#1d1d1d",
+      "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 27,
+      "type": "PixaromaRunTimer",
+      "pos": [
+        890.7433377416489,
+        -223.89500699550763
+      ],
+      "size": [
+        294,
+        98
+      ],
+      "flags": {
+        "no_title": true
+      },
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "c8740b64fd09d93b89273b489791ac6ca42512f2",
+        "Node name for S&R": "PixaromaRunTimer",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "runTimerLastMs": 12233
+      },
+      "inputs": [],
+      "outputs": [],
+      "color": "#1d1d1d",
+      "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 28,
+      "type": "31c4e7e7-747b-47e4-9978-2ea202c8bc60",
+      "pos": [
+        -280.6886718750002,
+        11.4125
+      ],
+      "size": [
+        680.4398828124995,
+        313.0348046874998
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.47.1",
+        "previewExposures": []
+      },
+      "inputs": [
+        {
+          "label": "FL2VA",
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "label": "R2VA",
+          "name": "unet_name_1",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name_1"
+          },
+          "link": null
+        },
+        {
+          "label": "vae",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        },
+        {
+          "label": "vae_audio",
+          "name": "vae_name_1",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name_1"
+          },
+          "link": null
+        },
+        {
+          "label": "vae_preview",
+          "name": "vae_name_2",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name_2"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "FLV2VA",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            25
+          ]
+        },
+        {
+          "label": "R2VA",
+          "name": "MODEL_1",
+          "type": "MODEL",
+          "links": [
+            26
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            27,
+            28
+          ]
+        },
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            29
+          ]
+        },
+        {
+          "label": "VAE_AUDIO",
+          "name": "VAE_1",
+          "type": "VAE",
+          "links": [
+            30
+          ]
+        },
+        {
+          "label": "VAE_PREVIEW",
+          "name": "VAE_2",
+          "type": "VAE",
+          "links": [
+            31
+          ]
+        }
+      ],
+      "widgets_values": [
+        "PRISM_DMAD_PDMD_int8.safetensors",
+        "PRISM_DMAD_PDMD_int8.safetensors",
+        "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+        "minimax_h3_video_vae_fp16.safetensors",
+        "minimax_h3_audio_vae_fp32.safetensors",
+        "taeh3.safetensors"
+      ],
+      "widgets_values_named": {
+        "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
+        "unet_name_1": "PRISM_DMAD_PDMD_int8.safetensors",
+        "clip_name": "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors",
+        "vae_name_1": "minimax_h3_audio_vae_fp32.safetensors",
+        "vae_name_2": "taeh3.safetensors"
+      },
+      "color": "#2a55cf",
+      "bgcolor": "#252b3e"
+    },
+    {
+      "id": 436,
+      "type": "PixaromaGroupSwitch",
+      "pos": [
+        -309.1060660499544,
+        410.76066738293537
+      ],
+      "size": [
+        734.3488398437496,
+        173
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
+        "Node name for S&R": "PixaromaGroupSwitch",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "groupSwitchState": {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:56",
+            "ng:57",
+            "ng:58",
+            "ng:61",
+            "ng:62"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 173
+        },
+        "pixAccent": "#059669"
+      },
+      "inputs": [],
+      "outputs": [],
+      "title": "OPTIONS",
+      "widgets_values": [
+        {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:56",
+            "ng:57",
+            "ng:58",
+            "ng:61",
+            "ng:62"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 173
+        }
+      ],
+      "widgets_values_named": {
+        "group_switch_ui": {
+          "version": 1,
+          "action": "bypass",
+          "scope": "pick",
+          "picked": [
+            "ng:20",
+            "ng:19",
+            "ng:28",
+            "ng:32",
+            "ng:52",
+            "ng:46",
+            "ng:53",
+            "ng:54",
+            "ng:56",
+            "ng:57",
+            "ng:58",
+            "ng:61",
+            "ng:62"
+          ],
+          "sort": "name",
+          "restriction": "any",
+          "nested": "follow",
+          "height": 173
+        }
+      },
+      "color": "#1f9e6a",
+      "bgcolor": "#23362f"
+    },
+    {
+      "id": 443,
+      "type": "ForgeEnhance",
+      "pos": [
+        3377.943054722991,
+        597.3857914868927
+      ],
+      "size": [
+        490.0000000000001,
+        280.2883203125
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-ForgePack",
+        "ver": "7b91ed6273e1810e71cce263afcdeb57b93260d6",
+        "Node name for S&R": "ForgeEnhance",
+        "aux_id": "huchukato/ComfyUI-ForgePack",
+        "fxThemeColors": "#1d1d1d|#2a2a2a"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 940
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            941,
+            943
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Upscale + RIFE",
+        "relayvsr_x2_lightx2v_int8_convrot.safetensors",
+        "relayvsr_flash_vae_x2_fp32.safetensors",
+        1,
+        654490439277102,
+        "randomize",
+        "rife_v4.26.safetensors",
+        2,
+        ""
+      ],
+      "widgets_values_named": {
+        "mode": "Upscale + RIFE",
+        "upscale_model": "relayvsr_x2_lightx2v_int8_convrot.safetensors",
+        "upscale_vae": "relayvsr_flash_vae_x2_fp32.safetensors",
+        "detail": 1,
+        "seed": 654490439277102,
+        "control_after_generate": "randomize",
+        "rife_model": "rife_v4.26.safetensors",
+        "multiplier": 2,
+        "multiplier_list": ""
+      },
+      "color": "#6a5fd3",
+      "bgcolor": "#2f2d3e"
+    },
+    {
+      "id": 444,
+      "type": "PixaromaSaveVideo",
+      "pos": [
+        3930.5335138681016,
+        5.251164258012878
+      ],
+      "size": [
+        474,
+        700
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+        "Node name for S&R": "PixaromaSaveVideo",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "saveVideoState": "{\"version\":1,\"folder\":\"MMH3\",\"pattern\":\"DNG_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
+        "pixSvLastRun": {
+          "filename": "R2VA_2026-12-26_001.mp4",
+          "subfolder": "MMH3",
+          "type": "output",
+          "token": "",
+          "status": {
+            "saved": 1,
+            "folder": "/workspace/runpod-slim/ComfyUI/output/MMH3",
+            "w": 768,
+            "h": 1344,
+            "frames": 243,
+            "fps": 24,
+            "duration": 10.12,
+            "format": "mp4",
+            "depth": "8-bit",
+            "crf": 19,
+            "inside_output": true,
+            "saved_to_disk": true,
+            "encoder": "NVIDIA"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "name": "video_frames",
+          "type": "IMAGE",
+          "link": 941
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 942
+        },
+        {
+          "name": "name",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "title": "24FPS",
+      "widgets_values": [
+        24,
+        ""
+      ],
+      "widgets_values_named": {
+        "fps": 24,
+        "pixaroma_save_video": ""
+      },
+      "color": "#9c7bd5",
+      "bgcolor": "#36313f"
+    },
+    {
+      "id": 445,
+      "type": "PixaromaSaveVideo",
+      "pos": [
+        4458.482892349652,
+        6.465842176021965
+      ],
+      "size": [
+        474,
+        700
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+        "Node name for S&R": "PixaromaSaveVideo",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "saveVideoState": "{\"version\":1,\"folder\":\"MMH3\",\"pattern\":\"DNG_48FPS_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
+        "pixSvLastRun": {
+          "filename": "FL2VA_48FPS_2026-12-26_003.mp4",
+          "subfolder": "MMH3",
+          "type": "output",
+          "token": "",
+          "status": {
+            "saved": 1,
+            "folder": "/workspace/runpod-slim/ComfyUI/output/MMH3",
+            "w": 1536,
+            "h": 2688,
+            "frames": 485,
+            "fps": 48,
+            "duration": 10.1,
+            "format": "mp4",
+            "depth": "8-bit",
+            "crf": 19,
+            "inside_output": true,
+            "saved_to_disk": true,
+            "encoder": "NVIDIA"
+          }
+        }
+      },
+      "inputs": [
+        {
+          "name": "video_frames",
+          "type": "IMAGE",
+          "link": 943
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 944
+        },
+        {
+          "name": "name",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "title": "48FPS",
+      "widgets_values": [
+        48,
+        ""
+      ],
+      "widgets_values_named": {
+        "fps": 48,
+        "pixaroma_save_video": ""
+      },
+      "color": "#9c7bd5",
+      "bgcolor": "#36313f"
+    }
+  ],
+  "links": [
+    [
+      8,
+      6,
+      0,
+      9,
+      0,
+      "NG_DIRECTOR_INPUT"
+    ],
+    [
+      9,
+      9,
+      0,
+      10,
+      0,
+      "NG_DIRECTOR_RESULT"
+    ],
+    [
+      17,
+      19,
+      0,
+      7,
+      0,
+      "NG_AI_PROVIDER"
+    ],
+    [
+      28,
+      28,
+      2,
+      19,
+      0,
+      "CLIP"
+    ],
+    [
+      27,
+      28,
+      2,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      29,
+      28,
+      3,
+      6,
+      1,
+      "VAE"
+    ],
+    [
+      30,
+      28,
+      4,
+      6,
+      2,
+      "VAE"
+    ],
+    [
+      25,
+      28,
+      0,
+      6,
+      3,
+      "MODEL"
+    ],
+    [
+      26,
+      28,
+      1,
+      6,
+      4,
+      "MODEL"
+    ],
+    [
+      20,
+      19,
+      0,
+      6,
+      5,
+      "NG_AI_PROVIDER"
+    ],
+    [
+      6,
+      7,
+      0,
+      6,
+      9,
+      "NG_CONTEXT"
+    ],
+    [
+      31,
+      28,
+      5,
+      6,
+      15,
+      "VAE"
+    ],
+    [
+      940,
+      10,
+      1,
+      443,
+      0,
+      "IMAGE"
+    ],
+    [
+      941,
+      443,
+      0,
+      444,
+      0,
+      "IMAGE"
+    ],
+    [
+      942,
+      10,
+      2,
+      444,
+      1,
+      "AUDIO"
+    ],
+    [
+      943,
+      443,
+      0,
+      445,
+      0,
+      "IMAGE"
+    ],
+    [
+      944,
+      10,
+      2,
+      445,
+      1,
+      "AUDIO"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "📖 Guide: read me first",
+      "bounding": [
+        -301.06276237869855,
+        630.7910392629877,
+        730.26046875,
+        1009.1078140625002
+      ],
+      "color": "#5a4a1f",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "REF1",
+      "bounding": [
+        470,
+        -80,
+        715.8038665234376,
+        905.9163582421875
+      ],
+      "color": "#2c3e48",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "🎬 3 · Director: shots, timeline and Run",
+      "bounding": [
+        1205.692021645108,
+        -55.645908664436845,
+        2126.5590114327747,
+        8057.59733250747
+      ],
+      "color": "#2a2f4a",
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "🧩 1 · Models (load once)",
+      "bounding": [
+        -310,
+        -70,
+        744.7454625703124,
+        418.34027178906285
+      ],
+      "color": "#2c3e48",
+      "flags": {}
+    },
+    {
+      "id": 8,
+      "title": "🖼️ PREVIEW",
+      "bounding": [
+        3377.943054722991,
+        -64.74883574198843,
+        500,
+        600
+      ],
+      "color": "#88A",
+      "flags": {}
+    },
+    {
+      "id": 61,
+      "title": "24FPS",
+      "bounding": [
+        3913.635076368099,
+        -64.74883574198842,
+        507.796875,
+        1153.2497858636416
+      ],
+      "color": "#cf2a9e",
+      "flags": {}
+    },
+    {
+      "id": 62,
+      "title": "48FPS",
+      "bounding": [
+        4441.584454849652,
+        -64.74883574198844,
+        507.796875,
+        1153.2497858636407
+      ],
+      "color": "#cf2a9e",
+      "flags": {}
+    }
+  ],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "31c4e7e7-747b-47e4-9978-2ea202c8bc60",
+        "version": 1,
+        "state": {
+          "lastGroupId": 62,
+          "lastNodeId": 445,
+          "lastLinkId": 944,
+          "lastRerouteId": 0
+        },
+        "revision": 0,
+        "config": {},
+        "name": "MODELS",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            -248,
+            336,
+            128,
+            168
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            906.1208333333342,
+            254.5708333333333,
+            129.966796875,
+            168.00000000000003
+          ]
+        },
+        "inputs": [
+          {
+            "id": "de3ac4b4-3a2c-4845-b794-7a91fc1c79ec",
+            "name": "unet_name",
+            "type": "COMBO",
+            "linkIds": [
+              32
+            ],
+            "label": "FL2VA",
+            "pos": [
+              -144,
+              360
+            ]
+          },
+          {
+            "id": "bfdf5183-6daf-41f4-90c4-6719fafa0c83",
+            "name": "unet_name_1",
+            "type": "COMBO",
+            "linkIds": [
+              33
+            ],
+            "label": "R2VA",
+            "pos": [
+              -144,
+              380
+            ]
+          },
+          {
+            "id": "ecc795f7-2caa-48ce-93df-d3d0d8a1c994",
+            "name": "clip_name",
+            "type": "COMBO",
+            "linkIds": [
+              34
+            ],
+            "pos": [
+              -144,
+              400
+            ]
+          },
+          {
+            "id": "827c5a78-47e2-4009-992c-4e8331856286",
+            "name": "vae_name",
+            "type": "COMBO",
+            "linkIds": [
+              35
+            ],
+            "label": "vae",
+            "pos": [
+              -144,
+              420
+            ]
+          },
+          {
+            "id": "0b9109d5-5723-4656-ae78-c961fc15f6d2",
+            "name": "vae_name_1",
+            "type": "COMBO",
+            "linkIds": [
+              36
+            ],
+            "label": "vae_audio",
+            "pos": [
+              -144,
+              440
+            ]
+          },
+          {
+            "id": "a2ace511-6edc-4c82-a03c-925d203566f3",
+            "name": "vae_name_2",
+            "type": "COMBO",
+            "linkIds": [
+              37
+            ],
+            "label": "vae_preview",
+            "pos": [
+              -144,
+              460
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "be63bebb-ccc7-4d22-9fab-1abbfa8fda5b",
+            "name": "MODEL",
+            "type": "MODEL",
+            "linkIds": [
+              41
+            ],
+            "localized_name": "MODELLO",
+            "label": "FLV2VA",
+            "pos": [
+              930.1208333333342,
+              278.5708333333333
+            ]
+          },
+          {
+            "id": "d4b42bd9-df2c-4270-8099-e04416585e84",
+            "name": "MODEL_1",
+            "type": "MODEL",
+            "linkIds": [
+              43
+            ],
+            "localized_name": "MODELLO_1",
+            "label": "R2VA",
+            "pos": [
+              930.1208333333342,
+              298.5708333333333
+            ]
+          },
+          {
+            "id": "5a8dcd7f-9acb-47a9-bd34-4f1c96f5a531",
+            "name": "CLIP",
+            "type": "CLIP",
+            "linkIds": [
+              13
+            ],
+            "localized_name": "CLIP",
+            "pos": [
+              930.1208333333342,
+              318.5708333333333
+            ]
+          },
+          {
+            "id": "075e1d00-113d-400d-973d-f4f1bf2e8c46",
+            "name": "VAE",
+            "type": "VAE",
+            "linkIds": [
+              14
+            ],
+            "localized_name": "VAE",
+            "pos": [
+              930.1208333333342,
+              338.5708333333333
+            ]
+          },
+          {
+            "id": "8b0c1696-f179-4d8d-a288-4c5b9896f86b",
+            "name": "VAE_1",
+            "type": "VAE",
+            "linkIds": [
+              15
+            ],
+            "localized_name": "VAE_1",
+            "label": "VAE_AUDIO",
+            "pos": [
+              930.1208333333342,
+              358.5708333333333
+            ]
+          },
+          {
+            "id": "6b820481-e226-42b5-be36-f728e34e4671",
+            "name": "VAE_2",
+            "type": "VAE",
+            "linkIds": [
+              16
+            ],
+            "localized_name": "VAE_2",
+            "label": "VAE_PREVIEW",
+            "pos": [
+              930.1208333333342,
+              378.5708333333333
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 13,
+            "type": "UNETLoader",
+            "pos": [
+              -60,
+              0
+            ],
+            "size": [
+              490,
+              90
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
+            "inputs": [
+              {
+                "localized_name": "unet_name",
+                "name": "unet_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "unet_name"
+                },
+                "link": 32
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODELLO",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  40
+                ]
+              }
+            ],
+            "title": "Model: First / last frame (fl2va)",
+            "widgets_values": [
+              "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
+              "default"
+            ],
+            "widgets_values_named": {
+              "unet_name": "Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors",
+              "weight_dtype": "default"
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 14,
+            "type": "UNETLoader",
+            "pos": [
+              -60,
+              140
+            ],
+            "size": [
+              490,
+              90
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "UNETLoader",
+              "models": [
+                {
+                  "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+                  "directory": "diffusion_models"
+                }
+              ]
+            },
+            "inputs": [
+              {
+                "localized_name": "unet_name",
+                "name": "unet_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "unet_name"
+                },
+                "link": 33
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODELLO",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  42
+                ]
+              }
+            ],
+            "title": "Model: References (ref2va)",
+            "widgets_values": [
+              "PRISM_DMAD_PDMD_int8.safetensors",
+              "default"
+            ],
+            "widgets_values_named": {
+              "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
+              "weight_dtype": "default"
+            },
+            "color": "#223",
+            "bgcolor": "#335"
+          },
+          {
+            "id": 15,
+            "type": "CLIPLoader",
+            "pos": [
+              -60,
+              280
+            ],
+            "size": [
+              490,
+              120
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "CLIPLoader",
+              "models": [
+                {
+                  "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+                  "directory": "text_encoders"
+                }
+              ]
+            },
+            "inputs": [
+              {
+                "localized_name": "clip_name",
+                "name": "clip_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name"
+                },
+                "link": 34
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  13
+                ]
+              }
+            ],
+            "title": "Text encoder",
+            "widgets_values": [
+              "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+              "minimax",
+              "default"
+            ],
+            "widgets_values_named": {
+              "clip_name": "qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+              "type": "minimax",
+              "device": "default"
+            },
+            "color": "#432",
+            "bgcolor": "#653"
+          },
+          {
+            "id": 16,
+            "type": "VAELoader",
+            "pos": [
+              -60,
+              450
+            ],
+            "size": [
+              490,
+              70
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "minimax_h3_video_vae_fp16.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
+            "inputs": [
+              {
+                "localized_name": "nome_vae",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": 35
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  14
+                ]
+              }
+            ],
+            "title": "Video VAE",
+            "widgets_values": [
+              "minimax_h3_video_vae_fp16.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+            },
+            "color": "#322",
+            "bgcolor": "#533"
+          },
+          {
+            "id": 17,
+            "type": "VAELoader",
+            "pos": [
+              -60,
+              570
+            ],
+            "size": [
+              490,
+              70
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "minimax_h3_audio_vae_fp32.safetensors",
+                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors",
+                  "directory": "vae"
+                }
+              ]
+            },
+            "inputs": [
+              {
+                "localized_name": "nome_vae",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": 36
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  15
+                ]
+              }
+            ],
+            "title": "Audio VAE",
+            "widgets_values": [
+              "minimax_h3_audio_vae_fp32.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+            },
+            "color": "#332922",
+            "bgcolor": "#593930"
+          },
+          {
+            "id": 18,
+            "type": "VAELoader",
+            "pos": [
+              -60,
+              680
+            ],
+            "size": [
+              490,
+              70
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.42.0",
+              "Node name for S&R": "VAELoader",
+              "models": [
+                {
+                  "name": "taeh3.safetensors",
+                  "url": "https://huggingface.co/Kijai/MiniMax-H3-TAE/resolve/main/vae_approx/taeh3.safetensors",
+                  "directory": "vae_approx"
+                }
+              ]
+            },
+            "inputs": [
+              {
+                "localized_name": "nome_vae",
+                "name": "vae_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "vae_name"
+                },
+                "link": 37
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "VAE",
+                "name": "VAE",
+                "type": "VAE",
+                "links": [
+                  16
+                ]
+              }
+            ],
+            "title": "Preview VAE",
+            "widgets_values": [
+              "taeh3.safetensors"
+            ],
+            "widgets_values_named": {
+              "vae_name": "taeh3.safetensors"
+            },
+            "color": "#323",
+            "bgcolor": "#535"
+          },
+          {
+            "id": 29,
+            "type": "ModelAttentionBackend",
+            "pos": [
+              499.4224827479344,
+              3.650091632231204
+            ],
+            "size": [
+              270.72746212121206,
+              68.69015151515151
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 40
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  38
+                ]
+              }
+            ],
+            "widgets_values": [
+              "comfy kitchen attention"
+            ],
+            "widgets_values_named": {
+              "attention": "comfy kitchen attention"
+            },
+            "color": "#d350ac",
+            "bgcolor": "#3e2b38"
+          },
+          {
+            "id": 30,
+            "type": "BlockSparseAttention",
+            "pos": [
+              502.30884579436747,
+              119.26056590530521
+            ],
+            "size": [
+              270,
+              250
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "BlockSparseAttention"
+            },
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 38
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  41
+                ]
+              }
+            ],
+            "widgets_values": [
+              "sol-attn",
+              1,
+              0.2,
+              1,
+              "",
+              12288,
+              256,
+              "exact_kv_and_rows",
+              false
+            ],
+            "widgets_values_named": {
+              "selection": "sol-attn",
+              "selection.tau": 1,
+              "start_percent": 0.2,
+              "end_percent": 1,
+              "dense_blocks": "",
+              "min_tokens": 12288,
+              "extra_tokens": 256,
+              "sink_conditioning": "exact_kv_and_rows",
+              "verbose": false
+            },
+            "color": "#d350ac",
+            "bgcolor": "#3e2b38"
+          },
+          {
+            "id": 31,
+            "type": "ModelAttentionBackend",
+            "pos": [
+              502.4703727412643,
+              486.7169363476193
+            ],
+            "size": [
+              269.5382575757576,
+              70.29318181818178
+            ],
+            "flags": {},
+            "order": 8,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 42
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  39
+                ]
+              }
+            ],
+            "widgets_values": [
+              "comfy kitchen attention"
+            ],
+            "widgets_values_named": {
+              "attention": "comfy kitchen attention"
+            },
+            "color": "#d350ac",
+            "bgcolor": "#3e2b38"
+          },
+          {
+            "id": 32,
+            "type": "BlockSparseAttention",
+            "pos": [
+              508.25351609072726,
+              606.6486227419061
+            ],
+            "size": [
+              270,
+              250
+            ],
+            "flags": {},
+            "order": 9,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.41.2",
+              "Node name for S&R": "BlockSparseAttention"
+            },
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 39
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  43
+                ]
+              }
+            ],
+            "widgets_values": [
+              "sol-attn",
+              1,
+              0.2,
+              1,
+              "",
+              12288,
+              256,
+              "exact_kv_and_rows",
+              false
+            ],
+            "widgets_values_named": {
+              "selection": "sol-attn",
+              "selection.tau": 1,
+              "start_percent": 0.2,
+              "end_percent": 1,
+              "dense_blocks": "",
+              "min_tokens": 12288,
+              "extra_tokens": 256,
+              "sink_conditioning": "exact_kv_and_rows",
+              "verbose": false
+            },
+            "color": "#d350ac",
+            "bgcolor": "#3e2b38"
+          }
+        ],
+        "groups": [
+          {
+            "id": 6,
+            "title": "FL2VA ATTN",
+            "bounding": [
+              489.4224827479344,
+              -66.3499083677683,
+              294.1583327434025,
+              454.3313076064075
+            ],
+            "color": "#88A",
+            "flags": {}
+          },
+          {
+            "id": 7,
+            "title": "R2VA ATTN",
+            "bounding": [
+              492.47037274126455,
+              416.71693634761925,
+              295.2821963797662,
+              462.1155879094378
+            ],
+            "color": "#88A",
+            "flags": {}
+          }
+        ],
+        "links": [
+          {
+            "id": 13,
+            "origin_id": 15,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "CLIP"
+          },
+          {
+            "id": 14,
+            "origin_id": 16,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 3,
+            "type": "VAE"
+          },
+          {
+            "id": 15,
+            "origin_id": 17,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 4,
+            "type": "VAE"
+          },
+          {
+            "id": 16,
+            "origin_id": 18,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 5,
+            "type": "VAE"
+          },
+          {
+            "id": 40,
+            "origin_id": 13,
+            "origin_slot": 0,
+            "target_id": 29,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 41,
+            "origin_id": 30,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 42,
+            "origin_id": 14,
+            "origin_slot": 0,
+            "target_id": 31,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 43,
+            "origin_id": 32,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 1,
+            "type": "MODEL"
+          },
+          {
+            "id": 38,
+            "origin_id": 29,
+            "origin_slot": 0,
+            "target_id": 30,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 39,
+            "origin_id": 31,
+            "origin_slot": 0,
+            "target_id": 32,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 32,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 13,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 33,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 14,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 34,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 15,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 35,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 16,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 36,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 17,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 37,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 18,
+            "target_slot": 0,
+            "type": "COMBO"
+          }
+        ],
+        "extra": {
+          "pixaromaGroups": []
+        }
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.35049389948139237,
+      "offset": [
+        1549.429670466236,
+        1507.3818517619147
+      ]
+    },
+    "frontendVersion": "1.62.3",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "extensions": {
+    "seed_widgets": {
+      "9": 12,
+      "19": 16
+    },
+    "models": []
+  },
+  "version": 0.4
+}

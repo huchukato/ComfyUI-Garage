@@ -15,26 +15,17 @@ LLAMA_CPP_WHEEL="${LLAMA_CPP_WHEEL:-https://github.com/JamePeng/llama-cpp-python
 PIP_PACKAGES=(
     "--upgrade --force-reinstall --no-cache-dir $LLAMA_CPP_WHEEL"
     "huggingface_hub"
-    "tensorrt-cu13==10.15.1.29"
-    "tensorrt-cu13-bindings==10.15.1.29"
-    "tensorrt-cu13-libs==10.15.1.29"
 )
 
 NODES=(
     "https://github.com/ltdrdata/ComfyUI-Manager"
     "https://github.com/huchukato/ComfyUI-TagForge"
     "https://github.com/huchukato/ComfyUI-QwenVL-Mod"
-    "https://github.com/huchukato/ComfyUI-RIFE-TensorRT-Auto"
-    "https://github.com/huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+    "https://github.com/huchukato/ComfyUI-ForgePack"
     "https://github.com/Koishi-Star/Euler-Smea-Dyn-Sampler"
     "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
-    "https://github.com/rgthree/rgthree-comfy"
-    "https://github.com/yolain/ComfyUI-Easy-Use"
     "https://github.com/MoonGoblinDev/Civicomfy"
     "https://github.com/pixaroma/ComfyUI-Pixaroma"
-    "https://github.com/ltdrdata/ComfyUI-Impact-Pack"
-    "https://github.com/ltdrdata/ComfyUI-Impact-Subpack"
-    "https://github.com/kijai/ComfyUI-KJNodes"
     "https://github.com/huchukato/ComfyUI-PerfectVideoResolution"
     "https://github.com/huchukato/ComfyUI-MiniMaxH3-Director-Enhanced"
     "https://github.com/huchukato/ComfyUI-CharSheet"
@@ -42,22 +33,16 @@ NODES=(
 )
 
 WORKFLOWS=(
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-I2VA-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-FL2VA-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-T2VA-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Singularity-R2VA-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Director-Legacy-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Director-NG-R2VA-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Make-Picture-Talk.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Picture-Talk-from-Typed-Words.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-CharSheet-Turnaround.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax-image/MiniMaxH3-Image-Txt2Img-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax-image/MiniMaxH3-Image-Edit-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/PimpMyPony-2in1-LoRaStack-Merge.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/PimpMyPony-LoRaMerge.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/Pony-XL-Outpaint.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/RIFE-Upscale-TensorRT.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/pony/PimpMyPony-Wildcards-HiResFix-FaceDet.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-I2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-FL2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-T2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Singularity-R2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Director-Legacy-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Director-NG-R2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-CharSheet-Turnaround-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax-image/MiniMaxH3-Image-Txt2Img-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax-image/MiniMaxH3-Image-Edit-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/pony/PimpMyPony-HiResFix-Detailer-Forge.json"
 )
 
 CHECKPOINT_MODELS=(
@@ -93,31 +78,22 @@ MINIMAX_MODELS=(
     # ── Pure INT8 ConvRot DiT (Comfy-Org official) — better quality than NVFP4 hybrid ──
     # ── Singularity fusion (T2V/I2V/R2V/V2V in un unet solo) — sostituisce ref2va nativo ──
     "diffusion_models|PRISM_DMAD_PDMD_int8.safetensors|https://huggingface.co/OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM/resolve/main/PRISM_DMAD_PDMD_int8.safetensors|19000000000"
-    "diffusion_models|Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors|https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism/resolve/main/Sulphur3_10ErosMax_SingularityV2_TriPRISM_dmad_pdmd_realism_int8_convrot.safetensors|20000000000"
+    "diffusion_models|relayvsr_x2_lightx2v_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/RelayVSR/resolve/main/diffusion_models/relayvsr_x2_lightx2v_int8_convrot.safetensors|5163295248"
     # ── Full H3 conditioning TE: Ultra Heretic INT8 ConvRot (uncensored, ethanfel) ──
     "text_encoders|qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors|https://huggingface.co/Momoking/Qwen3-VL-32B-Heretic-MiniMax-H3-NVFP4/resolve/main/qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors|15000000000"
-    # ── lightx2v Turbo LoRA 8-step 768p (Apache-2.0, trained at 1344×768) — no custom node needed ──
-    # ── akatz Character-Swap LoRA — ref2v character swap ──
-    # ── TenStrip combined turbo LoRA (4.4GB) — the exact delta fused into the TURBO checkpoint; use with 10Eros non-turbo ──
-    # ── Prebuilt TensorRT engines (RTX PRO 6000, TRT 10.15.1.29) — skips ~1min compile at first use ──
-    "tensorrt/rife|rife425_ensemble_False_scale_1_sim_fp16_large_1x3x720x720_1x3x1440x1440_1x3x1920x1920_10.15.1.29.trt|https://huggingface.co/huchukato/garage/resolve/main/tensorrt/rife/rife425_ensemble_False_scale_1_sim_fp16_large_1x3x720x720_1x3x1440x1440_1x3x1920x1920_10.15.1.29.trt|40000000"
-    "onnx/rife|rife425_ensemble_False_scale_1_sim.onnx|https://huggingface.co/huchukato/garage/resolve/main/onnx/rife/rife425_ensemble_False_scale_1_sim.onnx|25000000"
-    "tensorrt/upscaler|2xLexicaRRDBNet_fp16_1x3x256x256_2x3x512x512_2x3x2048x2048_10.15.1.29.trt|https://huggingface.co/huchukato/garage/resolve/main/tensorrt/upscaler/2xLexicaRRDBNet_fp16_1x3x256x256_2x3x512x512_2x3x2048x2048_10.15.1.29.trt|30000000"
-    # ── H3 LoRA style (serverless manifest parity) ──
-    "loras|h3_character_swap_v1.5.safetensors|https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA/resolve/main/h3_character_swap_v1.5.safetensors|140000000"
-    "loras|mmh3-cinematic-lora-v2.safetensors|https://huggingface.co/huchukato/garage/resolve/main/loras/mmh3/mmh3-cinematic-lora-v2.safetensors|150000000"
+    # ── ForgeEnhance: RelayVSR flash VAE + RIFE interpolation ──
+    "vae|relayvsr_flash_vae_x2_fp32.safetensors|https://huggingface.co/Comfy-Org/RelayVSR/resolve/main/vae/relayvsr_flash_vae_x2_fp32.safetensors|127759464"
+    "frame_interpolation|rife_v4.26.safetensors|https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/rife_v4.26.safetensors|22674688"
+    # ── Forge Detailer (SAM3) + PimpMyPony checkpoint ──
+    "checkpoints|sam3.1_multiplex_fp16.safetensors|https://huggingface.co/Comfy-Org/sam3.1/resolve/main/checkpoints/sam3.1_multiplex_fp16.safetensors|1745546848"
+    "checkpoints|pimpmypony_pmpReforged.safetensors|https://huggingface.co/huchukato/garage/resolve/main/checkpoints/pmp/pimpmypony_pmpReforged.safetensors|7105359768"
     # ── BiRefNet background removal (CharSheet workflow input prep) ──
     "background_removal|birefnet_v2_dis5k_bf16.safetensors|https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/main/background_removal/birefnet_v2_dis5k_bf16.safetensors|600000000"
+    # ── LLM/GGUF (QwenVL-Mod enhancer: Heretic Forge Q6_K + mmproj) ──
+    "LLM/GGUF|qwen35-9b-heretic-forge-Q6_K.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/qwen35-9b-heretic-forge-Q6_K.gguf|8300000000"
+    "LLM/GGUF|mmproj-BF16.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/mmproj-BF16.gguf|900000000"
 )
 
-
-YOLO_MODELS=(
-    "https://huggingface.co/huchukato/garage/resolve/main/ultralytics/bbox/face_yolov8m.pt"
-)
-
-SAM_MODELS=(
-    "https://huggingface.co/huchukato/garage/resolve/main/sams/sam_vit_b_01ec64.pth"
-)
 
 ### DO NOT EDIT BELOW HERE UNLESS YOU KNOW WHAT YOU ARE DOING ###
 
@@ -144,27 +120,6 @@ function provisioning_start() {
     done
 
     echo "✅ Workflows downloaded to: $WF_BASE"
-
-    # ── Director NG example workflows (fork upstream) → cartella dedicata ──
-    echo "🔄 Downloading Director NG workflows..."
-    NG_WF_BASE="https://raw.githubusercontent.com/huchukato/ComfyUI-MiniMaxH3-Director-Enhanced/main/example_workflows"
-    NG_WF_FILES=(
-        "H3 Director - 1 Text to video.json"
-        "H3 Director - 2 Characters and voice.json"
-        "H3 Director - 3 Music video.json"
-        "H3 Director - 4 Shots from pictures.json"
-        "H3 Director - 5 Pictures.json"
-        "H3 Director - 6 Storyboard.json"
-        "H3 Director - 7 Control video.json"
-        "H3 Director - 8 Inpaint (replace a figure).json"
-        "H3 Director - 9 Custom sampling (advanced).json"
-    )
-    mkdir -p "$WF_BASE/Director NG"
-    for wf in "${NG_WF_FILES[@]}"; do
-        wf_enc=$(printf '%s' "$wf" | sed 's/ /%20/g')
-        wget -q --tries=3 --timeout=30 "$NG_WF_BASE/$wf_enc" -O "$WF_BASE/Director NG/$wf" || echo "⚠️ NG workflow $wf download failed"
-    done
-    echo "✅ Director NG workflows downloaded"
 
     # ── Download PMP wildcards from Garage (yaml files) ──
     echo "🔄 Downloading PMP wildcards from Garage..."
@@ -216,14 +171,6 @@ function provisioning_start() {
     echo "🎬 Downloading MiniMax H3 models (large files via hf)..."
     download_minimax_models
 
-    echo "🔍 Downloading YOLO models..."
-    mkdir -p "${COMFYUI_DIR}/models/ultralytics/bbox"
-    provisioning_get_files         "${COMFYUI_DIR}/models/ultralytics/bbox"         "${YOLO_MODELS[@]}"
-        
-    echo "🧩 Downloading SAM models..."
-    mkdir -p "${COMFYUI_DIR}/models/sams"
-    provisioning_get_files         "${COMFYUI_DIR}/models/sams"         "${SAM_MODELS[@]}"
-        
     provisioning_print_end
 }
 
@@ -380,7 +327,7 @@ function monitor_progress() {
 
 function download_minimax_models() {
     local base_dir="${COMFYUI_DIR}/models"
-    mkdir -p "$base_dir"/{vae,vae_approx,diffusion_models,text_encoders,clip_projections,loras,LLM/GGUF,background_removal}
+    mkdir -p "$base_dir"/{vae,vae_approx,diffusion_models,text_encoders,checkpoints,loras,LLM/GGUF,background_removal,frame_interpolation}
 
     local hf_cmd="hf"
     command -v hf >/dev/null 2>&1 || hf_cmd="huggingface-cli"
@@ -397,7 +344,7 @@ function download_minimax_models() {
         echo "📥 Downloading $name ..."
         local repo_id repo_path tmp_dir
         repo_id=$(echo "$url" | awk -F/ '{print $4"/"$5}')
-        repo_path=$(echo "$url" | sed -E 's#https?://[^/]+/[^/]+/[^/]+/resolve/main/(.+)#\1#')
+        repo_path=$(echo "$url" | sed -E 's#https?://[^/]+/[^/]+/[^/]+/resolve/main/(.+)#\1#' | sed 's/%20/ /g')
         tmp_dir="$base_dir/.tmp_download_${name//\//_}"
         rm -rf "$tmp_dir"
         mkdir -p "$tmp_dir" "$(dirname "$dest")"
