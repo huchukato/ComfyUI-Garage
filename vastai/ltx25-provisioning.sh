@@ -18,9 +18,6 @@ PIP_PACKAGES=(
     "hf-transfer"
     "sageattention"
     "kornia==0.8.2"
-    "tensorrt-cu13==10.15.1.29"
-    "tensorrt-cu13-bindings==10.15.1.29"
-    "tensorrt-cu13-libs==10.15.1.29"
 )
 
 NODES=(
@@ -29,31 +26,20 @@ NODES=(
     "https://github.com/huchukato/ComfyUI-QwenVL-Mod"
     "https://github.com/Lightricks/ComfyUI-LTXVideo"
     "https://github.com/domprosys/ComfyUI-LTXVideo-Extra"
-    "https://github.com/huchukato/ComfyUI-RIFE-TensorRT-Auto"
-    "https://github.com/huchukato/ComfyUI-Upscaler-TensorRT-Auto"
     "https://github.com/Koishi-Star/Euler-Smea-Dyn-Sampler"
-    "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
-    "https://github.com/rgthree/rgthree-comfy"
-    "https://github.com/yolain/ComfyUI-Easy-Use"
-    "https://github.com/ashtar1984/comfyui-find-perfect-resolution"
+    "https://github.com/huchukato/ComfyUI-ForgePack"
+    "https://github.com/huchukato/ComfyUI-GalleryPro"
     "https://github.com/MoonGoblinDev/Civicomfy"
     "https://github.com/huchukato/ComfyUI-PerfectVideoResolution"
     "https://github.com/pixaroma/ComfyUI-Pixaroma"
-    "https://github.com/kijai/ComfyUI-KJNodes"
-    "https://github.com/ltdrdata/ComfyUI-Impact-Pack"
-    "https://github.com/ltdrdata/ComfyUI-Impact-Subpack"
+    "https://github.com/huchukato/ComfyUI-LTX-Director-Enhanced"
 )
 
 WORKFLOWS=(
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-I2VA-T2VA-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-FL2VA-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-Loop-ABCBA-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-Director-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/PimpMyPony-2in1-LoRaStack-Merge.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/PimpMyPony-LoRaMerge.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/Pony-XL-Outpaint.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/RIFE-Upscale-TensorRT.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/pony/PimpMyPony-Wildcards-HiResFix-FaceDet.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-I2VA-T2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-FL2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-Director-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/pony/PimpMyPony-HiResFix-Detailer-Forge.json"
 )
 
 CHECKPOINT_MODELS=(
@@ -82,21 +68,22 @@ CONTROLNET_MODELS=(
 LTX_MODELS=(
     "diffusion_models|ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors|https://huggingface.co/huchukato/garage/resolve/main/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors|21000000000"
     "text_encoders|gemma4-12b-uncensored-heretic-ltx2.5-comfy-int8-convrot.safetensors|https://huggingface.co/DeepNeuralNerd/Gemma-4-12B-it-uncensored-heretic-DeepNeuralNerd-LTX_2.5_ComfyUI/resolve/main/Gemma-4-12B-it-uncensored-heretic%20-%20DeepNeuralNerd%20-LTX%202.5-ComfyUI-int8convrot.safetensors|13000000000"
-    "vae|taeltx2_3.safetensors|https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/vae/taeltx2_3.safetensors|45000000"
+    "vae_approx|taeltx2_3.safetensors|https://huggingface.co/Kijai/LTX2.3_comfy/resolve/main/vae/taeltx2_3.safetensors|45000000"
     "vae|ltx-2.5-video-vae-bf16.safetensors|https://huggingface.co/huchukato/garage/resolve/main/vae/ltx-2.5-video-vae-bf16.safetensors|1400000000"
     "vae|ltx-2.5-audio-vae-bf16.safetensors|https://huggingface.co/huchukato/garage/resolve/main/vae/ltx-2.5-audio-vae-bf16.safetensors|350000000"
     "latent_upscale_models|ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors|https://huggingface.co/huchukato/garage/resolve/main/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors|990000000"
     "latent_upscale_models|ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors|https://huggingface.co/huchukato/garage/resolve/main/latent_upscale_models/ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors|250000000"
     "loras|LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors|https://huggingface.co/maximsobolev275/LTX-10Eros-LoRA-r768/resolve/main/LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors|3400000000"
-)
-
-
-YOLO_MODELS=(
-    "https://huggingface.co/Bingsu/adetailer/resolve/main/face_yolov8m.pt"
-)
-
-SAM_MODELS=(
-    "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth"
+    # ── ForgeEnhance post-processing: RelayVSR x2 + RIFE ──
+    "diffusion_models|relayvsr_x2_lightx2v_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/RelayVSR/resolve/main/diffusion_models/relayvsr_x2_lightx2v_int8_convrot.safetensors|5163295248"
+    "vae|relayvsr_flash_vae_x2_fp32.safetensors|https://huggingface.co/Comfy-Org/RelayVSR/resolve/main/vae/relayvsr_flash_vae_x2_fp32.safetensors|127759464"
+    "frame_interpolation|rife_v4.26.safetensors|https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/rife_v4.26.safetensors|22674688"
+    # ── Forge Detailer (SAM3) + PimpMyPony checkpoint ──
+    "checkpoints|sam3.1_multiplex_fp16.safetensors|https://huggingface.co/Comfy-Org/sam3.1/resolve/main/checkpoints/sam3.1_multiplex_fp16.safetensors|1745546848"
+    "checkpoints|pimpmypony_pmpReforged.safetensors|https://huggingface.co/huchukato/garage/resolve/main/checkpoints/pmp/pimpmypony_pmpReforged.safetensors|7105359768"
+    # ── LLM/GGUF (QwenVL-Mod enhancer: Heretic Forge Q6_K + mmproj) ──
+    "LLM/GGUF|qwen35-9b-heretic-forge-Q6_K.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/qwen35-9b-heretic-forge-Q6_K.gguf|8300000000"
+    "LLM/GGUF|mmproj-BF16.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/mmproj-BF16.gguf|900000000"
 )
 
 ### DO NOT EDIT BELOW HERE UNLESS YOU KNOW WHAT YOU ARE DOING ###
@@ -129,7 +116,7 @@ function provisioning_start() {
     echo "🔄 Downloading PMP wildcards from Garage..."
     WILDCARD_DIR="${COMFYUI_DIR}/custom_nodes/ComfyUI-TagForge/wildcards"
     WILDCARD_BASE="https://github.com/huchukato/ComfyUI-Garage/raw/master/wildcards"
-    WILDCARD_FILES="pmp/act.yaml pmp/actff.yaml pmp/actffm.yaml pmp/actmmf.yaml pmp/actsolo.yaml pmp/blwjob.yaml pmp/blwjobclean.yaml pmp/rndm.yaml pmp/prmpt/acc.yaml pmp/prmpt/artstyle.yaml pmp/prmpt/camera.yaml pmp/prmpt/char.yaml pmp/prmpt/clths.yaml pmp/prmpt/dynmc.yaml pmp/prmpt/exprss.yaml pmp/prmpt/eyes.yaml pmp/prmpt/hair.yaml pmp/prmpt/lctns.yaml pmp/prmpt/lens.yaml pmp/prmpt/light.yaml pmp/prmpt/pose.yaml qwen21/edit.yaml"
+    WILDCARD_FILES="pmp/act.yaml pmp/actff.yaml pmp/actffm.yaml pmp/actmmf.yaml pmp/actsolo.yaml pmp/blwjob.yaml pmp/blwjobclean.yaml pmp/rndm.yaml pmp/prmpt/acc.yaml pmp/prmpt/artstyle.yaml pmp/prmpt/camera.yaml pmp/prmpt/char.yaml pmp/prmpt/clths.yaml pmp/prmpt/dynmc.yaml pmp/prmpt/exprss.yaml pmp/prmpt/eyes.yaml pmp/prmpt/hair.yaml pmp/prmpt/lctns.yaml pmp/prmpt/lens.yaml pmp/prmpt/light.yaml pmp/prmpt/pose.yaml qwen21/edit.yaml ltx/camera.yaml ltx/music.yaml ltx/nsfw.yaml ltx/style.yaml ltx/vfx.yaml"
     for wf in $WILDCARD_FILES; do
         mkdir -p "$WILDCARD_DIR/$(dirname "$wf")"
         wget -q --tries=3 --timeout=30 "$WILDCARD_BASE/$wf" -O "$WILDCARD_DIR/$wf" || echo "⚠️ wildcard $wf download failed"
@@ -175,14 +162,6 @@ function provisioning_start() {
     echo "🎬 Downloading LTX 2.5 models (large files via hf)..."
     download_ltx_models
 
-    echo "🔍 Downloading YOLO models..."
-    mkdir -p "${COMFYUI_DIR}/models/ultralytics/bbox"
-    provisioning_get_files         "${COMFYUI_DIR}/models/ultralytics/bbox"         "${YOLO_MODELS[@]}"
-        
-    echo "🧩 Downloading SAM models..."
-    mkdir -p "${COMFYUI_DIR}/models/sams"
-    provisioning_get_files         "${COMFYUI_DIR}/models/sams"         "${SAM_MODELS[@]}"
-        
     provisioning_print_end
 }
 

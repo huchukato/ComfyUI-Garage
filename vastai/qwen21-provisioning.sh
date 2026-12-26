@@ -15,41 +15,26 @@ LLAMA_CPP_WHEEL="${LLAMA_CPP_WHEEL:-https://github.com/JamePeng/llama-cpp-python
 PIP_PACKAGES=(
     "--upgrade --force-reinstall --no-cache-dir $LLAMA_CPP_WHEEL"
     "huggingface_hub"
-    "tensorrt-cu13==10.15.1.29"
-    "tensorrt-cu13-bindings==10.15.1.29"
-    "tensorrt-cu13-libs==10.15.1.29"
 )
 
 NODES=(
     "https://github.com/ltdrdata/ComfyUI-Manager"
     "https://github.com/huchukato/ComfyUI-TagForge"
     "https://github.com/huchukato/ComfyUI-QwenVL-Mod"
-    "https://github.com/huchukato/ComfyUI-RIFE-TensorRT-Auto"
-    "https://github.com/huchukato/ComfyUI-Upscaler-TensorRT-Auto"
+    "https://github.com/huchukato/ComfyUI-ForgePack"
     "https://github.com/Koishi-Star/Euler-Smea-Dyn-Sampler"
-    "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
-    "https://github.com/rgthree/rgthree-comfy"
     "https://github.com/MoonGoblinDev/Civicomfy"
     "https://github.com/pixaroma/ComfyUI-Pixaroma"
-    "https://github.com/kijai/ComfyUI-KJNodes"
-    "https://github.com/huchukato/ComfyUI-PerfectVideoResolution"
     "https://github.com/huchukato/ComfyUI-GalleryPro"
-    "https://github.com/yolain/ComfyUI-Easy-Use"
-    "https://github.com/ltdrdata/ComfyUI-Impact-Pack"
-    "https://github.com/ltdrdata/ComfyUI-Impact-Subpack"
     "https://github.com/lbouaraba/comfyui-krea2edit"
 )
 
 WORKFLOWS=(
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/PimpMyPony-2in1-LoRaStack-Merge.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/PimpMyPony-LoRaMerge.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/Pony-XL-Outpaint.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/utils/RIFE-Upscale-TensorRT.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-Turbo-T2I-Wildcards-Qwen3.5.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-Turbo-Edit-Wildcards-Qwen3.5.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/krea2/Krea2-Turbo-T2I-Qwen3.5.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/krea2/Krea2-Turbo-Edit-Lora-Qwen3.5.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/pony/PimpMyPony-Wildcards-HiResFix-FaceDet.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/pony/PimpMyPony-HiResFix-Detailer-Forge.json"
 )
 
 CHECKPOINT_MODELS=(
@@ -92,18 +77,11 @@ QWEN21_MODELS=(
     "vae|qwen_image_vae.safetensors|https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors|254000000"
     "loras|krea2_identity_edit_v2.safetensors|https://huggingface.co/conradlocke/krea2-identity-edit/resolve/main/krea2_identity_edit_v2.safetensors|1830000000"
     "loras|krea2_general_edit_v2.safetensors|https://huggingface.co/conradlocke/krea2-identity-edit/resolve/main/krea2_general_edit_v2.safetensors|1830000000"
-    # ── Pony checkpoint: PMP Reforged (default model of the PimpMyPony workflows) ──
-    "checkpoints|pimpmypony_pmpReforged.safetensors|https://huggingface.co/huchukato/garage/resolve/main/checkpoints/pmp/pimpmypony_pmpReforged.safetensors|7100000000"
+    # ── Forge Detailer (SAM3) + Pony checkpoint: PMP Reforged ──
+    "checkpoints|sam3.1_multiplex_fp16.safetensors|https://huggingface.co/Comfy-Org/sam3.1/resolve/main/checkpoints/sam3.1_multiplex_fp16.safetensors|1745546848"
+    "checkpoints|pimpmypony_pmpReforged.safetensors|https://huggingface.co/huchukato/garage/resolve/main/checkpoints/pmp/pimpmypony_pmpReforged.safetensors|7105359768"
 )
 
-
-YOLO_MODELS=(
-    "https://huggingface.co/Bingsu/adetailer/resolve/main/face_yolov8m.pt"
-)
-
-SAM_MODELS=(
-    "https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth"
-)
 
 ### DO NOT EDIT BELOW HERE UNLESS YOU KNOW WHAT YOU ARE DOING ###
 
@@ -180,14 +158,6 @@ function provisioning_start() {
 
     echo "🎬 Downloading Qwen 2.1 models (large files via hf)..."
     download_qwen21_models
-
-    echo "🔍 Downloading YOLO models..."
-    mkdir -p "${COMFYUI_DIR}/models/ultralytics/bbox"
-    provisioning_get_files         "${COMFYUI_DIR}/models/ultralytics/bbox"         "${YOLO_MODELS[@]}"
-
-    echo "🧩 Downloading SAM models..."
-    mkdir -p "${COMFYUI_DIR}/models/sams"
-    provisioning_get_files         "${COMFYUI_DIR}/models/sams"         "${SAM_MODELS[@]}"
 
     provisioning_print_end
 }
