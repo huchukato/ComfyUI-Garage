@@ -242,15 +242,6 @@
           "link": 623
         },
         {
-          "label": "duration",
-          "name": "value",
-          "type": "FLOAT",
-          "widget": {
-            "name": "value"
-          },
-          "link": 624
-        },
-        {
           "name": "text",
           "type": "STRING",
           "widget": {
@@ -293,6 +284,11 @@
             "name": "strength_model_1"
           },
           "link": null
+        },
+        {
+          "name": "length",
+          "type": "INT",
+          "link": 654
         }
       ],
       "outputs": [
@@ -308,7 +304,6 @@
         5,
         2,
         0,
-        5,
         "",
         "wan22RemixT2VI2V_i2vHighV30.safetensors",
         "Wan_2_2_I2V_A14B_HIGH_lightx2v_4step_lora_260412_rank_256_fp16.safetensors",
@@ -1045,6 +1040,126 @@
       },
       "color": "rgba(0,0,0,0)",
       "bgcolor": "rgba(0,0,0,0)"
+    },
+    {
+      "id": 271,
+      "type": "ComfyMathExpression",
+      "pos": [
+        -981.7415042596338,
+        613.1099804334899
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 9,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.3",
+        "Node name for S&R": "ComfyMathExpression"
+      },
+      "inputs": [
+        {
+          "name": "values",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "localized_name": "a",
+          "name": "values.a",
+          "shape": 7,
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": 624
+        },
+        {
+          "localized_name": "b",
+          "name": "values.b",
+          "shape": 7,
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": 653
+        },
+        {
+          "localized_name": "c",
+          "name": "values.c",
+          "shape": 7,
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "FLOAT",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        },
+        {
+          "localized_name": "INTERO",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            663
+          ]
+        },
+        {
+          "localized_name": "BOOL",
+          "name": "BOOL",
+          "type": "BOOLEAN",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "a * b + 1"
+      ],
+      "widgets_values_named": {
+        "expression": "a * b + 1"
+      }
+    },
+    {
+      "id": 272,
+      "type": "PrimitiveInt",
+      "pos": [
+        -981.7415042596338,
+        613.1099804334899
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.49.3",
+        "Node name for S&R": "PrimitiveInt"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "INTERO",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            653
+          ]
+        }
+      ],
+      "title": "Frame Rate",
+      "widgets_values": [
+        16,
+        "fixed"
+      ],
+      "widgets_values_named": {
+        "value": 16,
+        "control_after_generate": "fixed"
+      }
     }
   ],
   "links": [
@@ -1140,8 +1255,8 @@
       624,
       274,
       1,
-      161,
-      4,
+      271,
+      1,
       "FLOAT"
     ],
     [
@@ -1151,6 +1266,22 @@
       161,
       5,
       "STRING"
+    ],
+    [
+      653,
+      272,
+      0,
+      271,
+      2,
+      "INT"
+    ],
+    [
+      654,
+      271,
+      1,
+      161,
+      10,
+      "INT"
     ]
   ],
   "groups": [
@@ -1258,18 +1389,6 @@
             "pos": [
               -2134.234501306269,
               1034.4816552984664
-            ]
-          },
-          {
-            "id": "30a27399-ae03-47a8-80eb-0a5e9f209c5b",
-            "name": "value",
-            "type": "FLOAT",
-            "linkIds": [
-              622
-            ],
-            "pos": [
-              -2134.234501306269,
-              1054.4816174080427
             ]
           },
           {
@@ -1403,6 +1522,10 @@
               -2134.234501306269,
               1350.4815795176191
             ]
+          },
+          {
+            "name": "length",
+            "type": "INT"
           }
         ],
         "outputs": [
@@ -1771,126 +1894,6 @@
             },
             "color": "#475569",
             "bgcolor": "#1e293b"
-          },
-          {
-            "id": 271,
-            "type": "ComfyMathExpression",
-            "pos": [
-              -1167.99656200997,
-              1663.0706204146418
-            ],
-            "size": [
-              400,
-              200
-            ],
-            "flags": {
-              "collapsed": true
-            },
-            "order": 9,
-            "mode": 0,
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.49.3",
-              "Node name for S&R": "ComfyMathExpression"
-            },
-            "inputs": [
-              {
-                "name": "values",
-                "type": "COMFY_AUTOGROW_V3",
-                "link": null
-              },
-              {
-                "localized_name": "a",
-                "name": "values.a",
-                "shape": 7,
-                "type": "FLOAT,INT,BOOLEAN",
-                "link": 619
-              },
-              {
-                "localized_name": "b",
-                "name": "values.b",
-                "shape": 7,
-                "type": "FLOAT,INT,BOOLEAN",
-                "link": 621
-              },
-              {
-                "localized_name": "c",
-                "name": "values.c",
-                "shape": 7,
-                "type": "FLOAT,INT,BOOLEAN",
-                "link": null
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "FLOAT",
-                "name": "FLOAT",
-                "type": "FLOAT",
-                "links": null
-              },
-              {
-                "localized_name": "INTERO",
-                "name": "INT",
-                "type": "INT",
-                "links": [
-                  663
-                ]
-              },
-              {
-                "localized_name": "BOOL",
-                "name": "BOOL",
-                "type": "BOOLEAN",
-                "links": null
-              }
-            ],
-            "widgets_values": [
-              "a * b + 1"
-            ],
-            "widgets_values_named": {
-              "expression": "a * b + 1"
-            }
-          },
-          {
-            "id": 272,
-            "type": "PrimitiveInt",
-            "pos": [
-              -1344.1078591035289,
-              1611.2003548279138
-            ],
-            "size": [
-              270,
-              82
-            ],
-            "flags": {
-              "collapsed": true
-            },
-            "order": 0,
-            "mode": 0,
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.49.3",
-              "Node name for S&R": "PrimitiveInt"
-            },
-            "inputs": [],
-            "outputs": [
-              {
-                "localized_name": "INTERO",
-                "name": "INT",
-                "type": "INT",
-                "links": [
-                  621
-                ]
-              }
-            ],
-            "title": "Frame Rate",
-            "widgets_values": [
-              16,
-              "fixed"
-            ],
-            "widgets_values_named": {
-              "value": 16,
-              "control_after_generate": "fixed"
-            }
           },
           {
             "id": 285,
@@ -2454,14 +2457,6 @@
             "type": "VAE"
           },
           {
-            "id": 621,
-            "origin_id": 272,
-            "origin_slot": 0,
-            "target_id": 271,
-            "target_slot": 2,
-            "type": "INT"
-          },
-          {
             "id": 654,
             "origin_id": 90,
             "origin_slot": 0,
@@ -2542,17 +2537,9 @@
             "type": "INT"
           },
           {
-            "id": 622,
-            "origin_id": -10,
-            "origin_slot": 4,
-            "target_id": 271,
-            "target_slot": 1,
-            "type": "FLOAT"
-          },
-          {
             "id": 625,
             "origin_id": -10,
-            "origin_slot": 5,
+            "origin_slot": 4,
             "target_id": 90,
             "target_slot": 0,
             "type": "STRING"
@@ -2560,7 +2547,7 @@
           {
             "id": 644,
             "origin_id": -10,
-            "origin_slot": 6,
+            "origin_slot": 5,
             "target_id": 285,
             "target_slot": 0,
             "type": "COMBO"
@@ -2568,7 +2555,7 @@
           {
             "id": 645,
             "origin_id": -10,
-            "origin_slot": 7,
+            "origin_slot": 6,
             "target_id": 286,
             "target_slot": 1,
             "type": "COMBO"
@@ -2576,7 +2563,7 @@
           {
             "id": 646,
             "origin_id": -10,
-            "origin_slot": 8,
+            "origin_slot": 7,
             "target_id": 286,
             "target_slot": 2,
             "type": "FLOAT"
@@ -2584,7 +2571,7 @@
           {
             "id": 647,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 8,
             "target_id": 287,
             "target_slot": 0,
             "type": "COMBO"
@@ -2592,7 +2579,7 @@
           {
             "id": 648,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 9,
             "target_id": 288,
             "target_slot": 1,
             "type": "COMBO"
@@ -2600,7 +2587,7 @@
           {
             "id": 649,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 10,
             "target_id": 288,
             "target_slot": 2,
             "type": "FLOAT"
@@ -2608,7 +2595,7 @@
           {
             "id": 425,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 11,
             "target_id": 191,
             "target_slot": 3,
             "type": "INT"
@@ -2616,7 +2603,7 @@
           {
             "id": 426,
             "origin_id": -10,
-            "origin_slot": 13,
+            "origin_slot": 12,
             "target_id": 191,
             "target_slot": 4,
             "type": "COMBO"
@@ -2624,7 +2611,7 @@
           {
             "id": 427,
             "origin_id": -10,
-            "origin_slot": 14,
+            "origin_slot": 13,
             "target_id": 191,
             "target_slot": 5,
             "type": "COMBO"
@@ -2632,15 +2619,15 @@
           {
             "id": 471,
             "origin_id": -10,
-            "origin_slot": 15,
+            "origin_slot": 14,
             "target_id": 191,
             "target_slot": 6,
             "type": "FLOAT"
           },
           {
             "id": 663,
-            "origin_id": 271,
-            "origin_slot": 1,
+            "origin_id": -10,
+            "origin_slot": 15,
             "target_id": 296,
             "target_slot": 5,
             "type": "INT"
