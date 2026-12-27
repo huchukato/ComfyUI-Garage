@@ -1,8 +1,8 @@
 {
   "id": "c0033410-f90d-46e0-9e2a-7228d5a7b623",
   "revision": 0,
-  "last_node_id": 302,
-  "last_link_id": 712,
+  "last_node_id": 303,
+  "last_link_id": 720,
   "nodes": [
     {
       "id": 116,
@@ -223,7 +223,8 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            700
+            718,
+            720
           ]
         },
         {
@@ -234,12 +235,12 @@
       ],
       "title": "Last Frame",
       "widgets_values": [
-        "S02_EP11_New_Features-Twins_Novaksus_656_1_v01.jpg",
+        "PMP/PMP_DET_2026-12-27_015.jpg [output]",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "S02_EP11_New_Features-Twins_Novaksus_656_1_v01.jpg",
+        "image": "PMP/PMP_DET_2026-12-27_015.jpg [output]",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -273,7 +274,8 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            699
+            717,
+            719
           ]
         },
         {
@@ -284,12 +286,12 @@
       ],
       "title": "First Frame",
       "widgets_values": [
-        "S02_EP11_New_Features-Twins_Novaksus_656_2_v01.jpg",
+        "PMP/PMP_DET_2026-12-27_015.jpg [output]",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "S02_EP11_New_Features-Twins_Novaksus_656_2_v01.jpg",
+        "image": "PMP/PMP_DET_2026-12-27_015.jpg [output]",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -308,7 +310,7 @@
         388
       ],
       "flags": {},
-      "order": 13,
+      "order": 14,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -325,12 +327,12 @@
           "name": "first_frame",
           "shape": 7,
           "type": "IMAGE",
-          "link": 703
+          "link": 719
         },
         {
           "name": "last_frame",
           "type": "IMAGE",
-          "link": 704
+          "link": 720
         },
         {
           "name": "noise_seed",
@@ -365,13 +367,12 @@
           "link": 668
         },
         {
-          "label": "duration",
-          "name": "value_1",
-          "type": "FLOAT",
+          "name": "length",
+          "type": "INT",
           "widget": {
-            "name": "value_1"
+            "name": "length"
           },
-          "link": 673
+          "link": 715
         }
       ],
       "outputs": [
@@ -410,26 +411,26 @@
         "",
         1344,
         "",
-        5,
         "PRISM_DMAD_PDMD_int8.safetensors",
         8,
         "euler",
         "beta57",
         12,
-        3
+        3,
+        73
       ],
       "widgets_values_named": {
         "noise_seed": 624274085956692,
         "width": "",
         "height": 1344,
         "prompt": "",
-        "value_1": 5,
         "unet_name": "PRISM_DMAD_PDMD_int8.safetensors",
         "steps": 8,
         "sampler_name": "euler",
         "scheduler": "beta57",
         "shift_video": 12,
-        "shift_audio": 3
+        "shift_audio": 3,
+        "length": 73
       },
       "color": "#6a3fcf",
       "bgcolor": "#2f283e"
@@ -438,8 +439,8 @@
       "id": 274,
       "type": "PixaromaSeed",
       "pos": [
-        -1224.8111632776397,
-        5488.412132168556
+        -1238.6158507776397,
+        5488.900413418556
       ],
       "size": [
         332.6710150200074,
@@ -496,7 +497,7 @@
         954.0538593749998
       ],
       "flags": {},
-      "order": 14,
+      "order": 15,
       "mode": 4,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -636,7 +637,7 @@
         954.0538593749998
       ],
       "flags": {},
-      "order": 15,
+      "order": 16,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -645,7 +646,7 @@
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "saveVideoState": "{\"version\":1,\"folder\":\"MMH3\",\"pattern\":\"FL2VA_48FPS_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
         "pixSvLastRun": {
-          "filename": "FL2VA_48FPS_2026-12-26_003.mp4",
+          "filename": "FL2VA_48FPS_2026-12-27_001.mp4",
           "subfolder": "MMH3",
           "type": "output",
           "token": "",
@@ -723,13 +724,13 @@
           "name": "image",
           "shape": 7,
           "type": "IMAGE",
-          "link": 701
+          "link": 717
         },
         {
           "name": "image2",
           "shape": 7,
           "type": "IMAGE",
-          "link": 702
+          "link": 718
         },
         {
           "name": "image3",
@@ -755,7 +756,7 @@
           "name": "duration",
           "type": "FLOAT",
           "links": [
-            673
+            714
           ]
         }
       ],
@@ -764,10 +765,10 @@
         "MiniMax › NSFW FL2VA",
         "None",
         "None",
-        "",
+        "__mmh3/nsfw/act/breastplay__",
         8192,
         false,
-        855742483,
+        3997486967,
         "randomize",
         false,
         false,
@@ -780,10 +781,10 @@
         "preset_prompt": "MiniMax › NSFW FL2VA",
         "camera_tag": "None",
         "style_tag": "None",
-        "prompt": "",
+        "prompt": "__mmh3/nsfw/act/breastplay__",
         "max_tokens": 8192,
         "keep_model_loaded": false,
-        "seed": 855742483,
+        "seed": 3997486967,
         "control_after_generate": "randomize",
         "keep_last_prompt": false,
         "passthrough": false,
@@ -806,8 +807,8 @@
         615.5379258109406
       ],
       "flags": {},
-      "order": 16,
-      "mode": 0,
+      "order": 17,
+      "mode": 4,
       "properties": {
         "cnr_id": "minimaxh3-director-enhanced",
         "ver": "cb9ecf29698b86ff5515d0dcf39878941c42c2b5",
@@ -858,12 +859,12 @@
       "id": 301,
       "type": "ComfyUI-PerfectVideoResolution",
       "pos": [
-        -1228.252024268692,
-        4898.785322081989
+        -1239.5528709664218,
+        4919
       ],
       "size": [
         340,
-        536
+        450
       ],
       "flags": {},
       "order": 11,
@@ -876,17 +877,6 @@
       "inputs": [
         {
           "name": "image1",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 699
-        },
-        {
-          "name": "image2",
-          "type": "IMAGE",
-          "link": 700
-        },
-        {
-          "name": "image3",
           "type": "IMAGE",
           "link": null
         },
@@ -920,29 +910,13 @@
         {
           "name": "IMAGE1",
           "type": "IMAGE",
-          "links": [
-            701,
-            703
-          ]
-        },
-        {
-          "name": "IMAGE2",
-          "type": "IMAGE",
-          "links": [
-            702,
-            704
-          ]
-        },
-        {
-          "name": "IMAGE3",
-          "type": "IMAGE",
-          "links": null
+          "links": []
         }
       ],
       "widgets_values": [
         "MiniMax H3",
-        "16:9",
-        "Native — 1344×768",
+        "9:16",
+        "Native — 768×1344",
         16,
         false,
         "lanczos",
@@ -953,8 +927,8 @@
       ],
       "widgets_values_named": {
         "model": "MiniMax H3",
-        "aspect_ratio": "16:9",
-        "resolution": "Native — 1344×768",
+        "aspect_ratio": "9:16",
+        "resolution": "Native — 768×1344",
         "divisible_by": 16,
         "upscale": false,
         "upscale_method": "lanczos",
@@ -978,12 +952,14 @@
         334
       ],
       "flags": {},
-      "order": 17,
+      "order": 18,
       "mode": 0,
       "properties": {
-        "aux_id": "huchukato/ComfyUI-ForgePack",
+        "cnr_id": "ComfyUI-ForgePack",
         "ver": "7b91ed6273e1810e71cce263afcdeb57b93260d6",
-        "Node name for S&R": "ForgeEnhance"
+        "Node name for S&R": "ForgeEnhance",
+        "aux_id": "huchukato/ComfyUI-ForgePack",
+        "fxThemeColors": "#1d1d1d|#2a2a2a"
       },
       "inputs": [
         {
@@ -1007,7 +983,7 @@
         "relayvsr_x2_lightx2v_int8_convrot.safetensors",
         "relayvsr_flash_vae_x2_fp32.safetensors",
         1,
-        263727250740412,
+        669124554602839,
         "randomize",
         "rife_v4.26.safetensors",
         2,
@@ -1018,7 +994,7 @@
         "upscale_model": "relayvsr_x2_lightx2v_int8_convrot.safetensors",
         "upscale_vae": "relayvsr_flash_vae_x2_fp32.safetensors",
         "detail": 1,
-        "seed": 263727250740412,
+        "seed": 669124554602839,
         "control_after_generate": "randomize",
         "rife_model": "rife_v4.26.safetensors",
         "multiplier": 2,
@@ -1026,48 +1002,91 @@
       },
       "color": "#6a5fd3",
       "bgcolor": "#2f2d3e"
+    },
+    {
+      "id": 303,
+      "type": "ComfyMathExpression",
+      "pos": [
+        -724.5566618409152,
+        5678.4910466246565
+      ],
+      "size": [
+        360,
+        160
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.30.1",
+        "Node name for S&R": "ComfyMathExpression"
+      },
+      "inputs": [
+        {
+          "name": "values",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "a",
+          "name": "values.a",
+          "shape": 7,
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": 714
+        },
+        {
+          "name": "values.b",
+          "shape": 7,
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": []
+        },
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            715
+          ]
+        },
+        {
+          "name": "BOOL",
+          "type": "BOOLEAN",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+      ],
+      "widgets_values_named": {
+        "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+      }
     }
   ],
   "links": [
     [
-      567,
-      274,
+      711,
+      302,
       0,
-      105,
-      3,
-      "INT"
+      276,
+      0,
+      "IMAGE"
     ],
     [
-      668,
-      297,
+      712,
+      302,
       0,
-      105,
-      6,
-      "STRING"
-    ],
-    [
-      673,
-      297,
-      1,
-      105,
-      7,
-      "FLOAT"
-    ],
-    [
-      692,
-      300,
+      290,
       0,
-      105,
-      0,
-      "MODEL"
-    ],
-    [
-      695,
-      105,
-      2,
-      300,
-      0,
-      "MODEL"
+      "IMAGE"
     ],
     [
       571,
@@ -1086,44 +1105,28 @@
       "AUDIO"
     ],
     [
-      696,
+      710,
       105,
-      3,
-      300,
-      1,
-      "VAE"
-    ],
-    [
-      701,
-      301,
-      3,
-      297,
+      0,
+      302,
       0,
       "IMAGE"
     ],
     [
-      702,
-      301,
-      4,
-      297,
-      1,
-      "IMAGE"
+      692,
+      300,
+      0,
+      105,
+      0,
+      "MODEL"
     ],
     [
-      703,
-      301,
+      567,
+      274,
+      0,
+      105,
       3,
-      105,
-      1,
-      "IMAGE"
-    ],
-    [
-      704,
-      301,
-      4,
-      105,
-      2,
-      "IMAGE"
+      "INT"
     ],
     [
       705,
@@ -1142,43 +1145,75 @@
       "INT"
     ],
     [
-      699,
+      668,
+      297,
+      0,
+      105,
+      6,
+      "STRING"
+    ],
+    [
+      715,
+      303,
+      1,
+      105,
+      7,
+      "INT"
+    ],
+    [
+      695,
+      105,
+      2,
+      300,
+      0,
+      "MODEL"
+    ],
+    [
+      714,
+      297,
+      1,
+      303,
+      1,
+      "FLOAT"
+    ],
+    [
+      696,
+      105,
+      3,
+      300,
+      1,
+      "VAE"
+    ],
+    [
+      717,
       261,
       0,
-      301,
+      297,
       0,
       "IMAGE"
     ],
     [
-      700,
+      718,
       263,
       0,
-      301,
+      297,
       1,
       "IMAGE"
     ],
     [
-      710,
+      719,
+      261,
+      0,
       105,
-      0,
-      302,
-      0,
+      1,
       "IMAGE"
     ],
     [
-      711,
-      302,
+      720,
+      263,
       0,
-      276,
-      0,
-      "IMAGE"
-    ],
-    [
-      712,
-      302,
-      0,
-      290,
-      0,
+      105,
+      2,
       "IMAGE"
     ]
   ],
@@ -1227,8 +1262,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 32,
-          "lastNodeId": 302,
-          "lastLinkId": 712,
+          "lastNodeId": 303,
+          "lastLinkId": 720,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1261,8 +1296,8 @@
               693
             ],
             "pos": [
-              -2412.0390676420634,
-              4749.999993671307
+              -2412.039097005964,
+              4749.999999677083
             ]
           },
           {
@@ -1273,8 +1308,8 @@
               195
             ],
             "pos": [
-              -2412.0390676420634,
-              4770.00000355989
+              -2412.039097005964,
+              4770.000001107142
             ]
           },
           {
@@ -1286,8 +1321,8 @@
               541
             ],
             "pos": [
-              -2412.0390676420634,
-              4789.999971125336
+              -2412.039097005964,
+              4789.9999976011895
             ]
           },
           {
@@ -1298,8 +1333,8 @@
               566
             ],
             "pos": [
-              -2412.0390676420634,
-              4810.0000233370565
+              -2412.039097005964,
+              4809.999994095236
             ]
           },
           {
@@ -1310,8 +1345,8 @@
               647
             ],
             "pos": [
-              -2412.0390676420634,
-              4829.999990902503
+              -2412.039097005964,
+              4829.999990589282
             ]
           },
           {
@@ -1322,8 +1357,8 @@
               648
             ],
             "pos": [
-              -2412.0390676420634,
-              4849.99995846795
+              -2412.039097005964,
+              4849.999996955356
             ]
           },
           {
@@ -1334,21 +1369,8 @@
               592
             ],
             "pos": [
-              -2412.0390676420634,
-              4870.00001067967
-            ]
-          },
-          {
-            "id": "a40e5e96-4307-4a8e-a4f8-13a27d4bc9d3",
-            "name": "value_1",
-            "type": "FLOAT",
-            "linkIds": [
-              206
-            ],
-            "label": "duration",
-            "pos": [
-              -2412.0390676420634,
-              4889.999978245116
+              -2412.039097005964,
+              4869.999983577375
             ]
           },
           {
@@ -1359,8 +1381,8 @@
               221
             ],
             "pos": [
-              -2412.0390676420634,
-              4913.999990111416
+              -2412.039097005964,
+              4893.999987267853
             ]
           },
           {
@@ -1371,8 +1393,8 @@
               277
             ],
             "pos": [
-              -2412.0390676420634,
-              4942.000003955433
+              -2412.039097005964,
+              4921.999988282734
             ]
           },
           {
@@ -1383,8 +1405,8 @@
               463
             ],
             "pos": [
-              -2412.0390676420634,
-              4970.00001779945
+              -2412.039097005964,
+              4949.999999169642
             ]
           },
           {
@@ -1395,8 +1417,8 @@
               466
             ],
             "pos": [
-              -2412.0390676420634,
-              4997.999989320329
+              -2412.039097005964,
+              4978.000000184524
             ]
           },
           {
@@ -1407,8 +1429,8 @@
               467
             ],
             "pos": [
-              -2412.0390676420634,
-              5026.000003164347
+              -2412.039097005964,
+              5005.999991327378
             ]
           },
           {
@@ -1419,8 +1441,20 @@
               468
             ],
             "pos": [
-              -2412.0390676420634,
-              5054.000017008363
+              -2412.039097005964,
+              5033.999982470232
+            ]
+          },
+          {
+            "id": "33b6c7ff-f95d-48ce-ad2e-fc66a3cde0a5",
+            "name": "length",
+            "type": "INT",
+            "linkIds": [
+              713
+            ],
+            "pos": [
+              -2412.039097005964,
+              5057.999986160709
             ]
           }
         ],
@@ -1434,7 +1468,7 @@
             ],
             "pos": [
               690,
-              4839.9999939538375
+              4840.000010577174
             ]
           },
           {
@@ -1446,7 +1480,7 @@
             ],
             "pos": [
               690,
-              4860.000004030775
+              4860.00001104727
             ]
           },
           {
@@ -1458,7 +1492,7 @@
             ],
             "pos": [
               690,
-              4879.999971784575
+              4880.000011517367
             ]
           },
           {
@@ -1470,7 +1504,7 @@
             ],
             "pos": [
               690,
-              4900.00002418465
+              4900.000011987464
             ]
           }
         ],
@@ -1773,7 +1807,7 @@
                 "widget": {
                   "name": "length"
                 },
-                "link": 199
+                "link": 713
               },
               {
                 "localized_name": "primo fotogramma",
@@ -1819,78 +1853,6 @@
               "width": 1344,
               "height": 768,
               "length": 73
-            }
-          },
-          {
-            "id": 107,
-            "type": "ComfyMathExpression",
-            "pos": [
-              -1670.3272210187358,
-              5410.582652063175
-            ],
-            "size": [
-              360,
-              160
-            ],
-            "flags": {
-              "collapsed": false
-            },
-            "order": 11,
-            "mode": 0,
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.1",
-              "Node name for S&R": "ComfyMathExpression"
-            },
-            "inputs": [
-              {
-                "name": "values",
-                "type": "COMFY_AUTOGROW_V3",
-                "link": null
-              },
-              {
-                "label": "a",
-                "localized_name": "a",
-                "name": "values.a",
-                "shape": 7,
-                "type": "FLOAT,INT,BOOLEAN",
-                "link": 205
-              },
-              {
-                "localized_name": "b",
-                "name": "values.b",
-                "shape": 7,
-                "type": "FLOAT,INT,BOOLEAN",
-                "link": null
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "FLOAT",
-                "name": "FLOAT",
-                "type": "FLOAT",
-                "links": null
-              },
-              {
-                "localized_name": "INTERO",
-                "name": "INT",
-                "type": "INT",
-                "links": [
-                  199
-                ]
-              },
-              {
-                "localized_name": "BOOL",
-                "name": "BOOL",
-                "type": "BOOLEAN",
-                "links": null
-              }
-            ],
-            "widgets_values": [
-              "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
-            ],
-            "widgets_values_named": {
-              "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
             }
           },
           {
@@ -1961,7 +1923,7 @@
               90
             ],
             "flags": {},
-            "order": 13,
+            "order": 11,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2074,7 +2036,7 @@
               82
             ],
             "flags": {},
-            "order": 14,
+            "order": 12,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2254,7 +2216,7 @@
               250
             ],
             "flags": {},
-            "order": 15,
+            "order": 13,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2362,7 +2324,7 @@
               58
             ],
             "flags": {},
-            "order": 16,
+            "order": 14,
             "mode": 0,
             "properties": {
               "cnr_id": "comfy-core",
@@ -2577,14 +2539,6 @@
             "type": "AUDIO"
           },
           {
-            "id": 199,
-            "origin_id": 107,
-            "origin_slot": 1,
-            "target_id": 104,
-            "target_slot": 5,
-            "type": "INT"
-          },
-          {
             "id": 690,
             "origin_id": 254,
             "origin_slot": 0,
@@ -2673,17 +2627,9 @@
             "type": "STRING"
           },
           {
-            "id": 206,
-            "origin_id": -10,
-            "origin_slot": 7,
-            "target_id": 107,
-            "target_slot": 1,
-            "type": "FLOAT"
-          },
-          {
             "id": 221,
             "origin_id": -10,
-            "origin_slot": 8,
+            "origin_slot": 7,
             "target_id": 6,
             "target_slot": 0,
             "type": "COMBO"
@@ -2691,7 +2637,7 @@
           {
             "id": 277,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 8,
             "target_id": 9,
             "target_slot": 2,
             "type": "INT"
@@ -2699,7 +2645,7 @@
           {
             "id": 463,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 9,
             "target_id": 202,
             "target_slot": 0,
             "type": "COMBO"
@@ -2707,7 +2653,7 @@
           {
             "id": 466,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 10,
             "target_id": 9,
             "target_slot": 1,
             "type": "COMBO"
@@ -2715,7 +2661,7 @@
           {
             "id": 467,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 11,
             "target_id": 203,
             "target_slot": 1,
             "type": "FLOAT"
@@ -2723,10 +2669,18 @@
           {
             "id": 468,
             "origin_id": -10,
-            "origin_slot": 13,
+            "origin_slot": 12,
             "target_id": 203,
             "target_slot": 2,
             "type": "FLOAT"
+          },
+          {
+            "id": 713,
+            "origin_id": -10,
+            "origin_slot": 13,
+            "target_id": 104,
+            "target_slot": 5,
+            "type": "INT"
           }
         ],
         "extra": {
@@ -2743,10 +2697,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6209213230591556,
+      "scale": 0.8264462809917354,
       "offset": [
-        2609.801396886352,
-        -4313.080361507467
+        2881.9354149500923,
+        -4601.2714068938285
       ]
     }
   },
