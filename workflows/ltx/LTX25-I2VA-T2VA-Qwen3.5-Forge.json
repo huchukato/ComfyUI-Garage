@@ -1,8 +1,8 @@
 {
   "id": "07824bbb-6672-4bb0-ac36-4313a519e35b",
   "revision": 0,
-  "last_node_id": 720,
-  "last_link_id": 888,
+  "last_node_id": 719,
+  "last_link_id": 881,
   "nodes": [
     {
       "id": 401,
@@ -90,12 +90,39 @@
           "link": 875
         },
         {
+          "label": "width",
+          "name": "value_3",
+          "type": "INT",
+          "widget": {
+            "name": "value_3"
+          },
+          "link": 879
+        },
+        {
+          "label": "height",
+          "name": "value_4",
+          "type": "INT",
+          "widget": {
+            "name": "value_4"
+          },
+          "link": 880
+        },
+        {
           "name": "noise_seed",
           "type": "INT",
           "widget": {
             "name": "noise_seed"
           },
           "link": 867
+        },
+        {
+          "label": "duration",
+          "name": "value_1",
+          "type": "FLOAT",
+          "widget": {
+            "name": "value_1"
+          },
+          "link": 878
         },
         {
           "label": "prompt",
@@ -116,6 +143,15 @@
           "link": null
         },
         {
+          "label": "frame_rate",
+          "name": "value_5",
+          "type": "INT",
+          "widget": {
+            "name": "value_5"
+          },
+          "link": null
+        },
+        {
           "label": "upscale_model",
           "name": "model_name",
           "type": "COMBO",
@@ -123,46 +159,6 @@
             "name": "model_name"
           },
           "link": null
-        },
-        {
-          "name": "frame_rate",
-          "type": "FLOAT",
-          "link": 884,
-          "widget": {
-            "name": "frame_rate"
-          }
-        },
-        {
-          "name": "width",
-          "type": "INT",
-          "link": 885,
-          "widget": {
-            "name": "width"
-          }
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "link": 886,
-          "widget": {
-            "name": "height"
-          }
-        },
-        {
-          "name": "length",
-          "type": "INT",
-          "link": 887,
-          "widget": {
-            "name": "length"
-          }
-        },
-        {
-          "name": "frame_rate_1",
-          "type": "INT",
-          "link": 888,
-          "widget": {
-            "name": "frame_rate_1"
-          }
         }
       ],
       "outputs": [
@@ -190,16 +186,15 @@
         }
       ],
       "widgets_values": [
+        1920,
+        768,
         690123432634415,
+        5,
         "",
         false,
+        25,
         "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
-        "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
-        24,
-        768,
-        512,
-        97,
-        25
+        "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
       ],
       "widgets_values_named": {
         "value_3": 1920,
@@ -972,395 +967,6 @@
       },
       "color": "#9b8ad5",
       "bgcolor": "#36333f"
-    },
-    {
-      "id": 353,
-      "type": "ComfyMathExpression",
-      "pos": [
-        1817.0841374374554,
-        6890.114493997115
-      ],
-      "size": [
-        225,
-        94
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 17,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.16.3",
-        "Node name for S&R": "ComfyMathExpression",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65,
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.7",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "inputs": [
-        {
-          "name": "values",
-          "type": "COMFY_AUTOGROW_V3",
-          "link": null
-        },
-        {
-          "label": "a",
-          "localized_name": "a",
-          "name": "values.a",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": 879
-        },
-        {
-          "localized_name": "b",
-          "name": "values.b",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "localized_name": "FLOAT",
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": []
-        },
-        {
-          "localized_name": "INTERO",
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            689
-          ]
-        },
-        {
-          "localized_name": "BOOL",
-          "name": "BOOL",
-          "type": "BOOLEAN",
-          "links": []
-        }
-      ],
-      "widgets_values": [
-        "a/2"
-      ],
-      "widgets_values_named": {
-        "expression": "a/2"
-      }
-    },
-    {
-      "id": 355,
-      "type": "ComfyMathExpression",
-      "pos": [
-        1817.0841374374554,
-        6890.114493997115
-      ],
-      "size": [
-        225,
-        94
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 18,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.16.3",
-        "Node name for S&R": "ComfyMathExpression",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65,
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.7",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "inputs": [
-        {
-          "name": "values",
-          "type": "COMFY_AUTOGROW_V3",
-          "link": null
-        },
-        {
-          "label": "a",
-          "localized_name": "a",
-          "name": "values.a",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": 880
-        },
-        {
-          "localized_name": "b",
-          "name": "values.b",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "localized_name": "FLOAT",
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": []
-        },
-        {
-          "localized_name": "INTERO",
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            690
-          ]
-        },
-        {
-          "localized_name": "BOOL",
-          "name": "BOOL",
-          "type": "BOOLEAN",
-          "links": []
-        }
-      ],
-      "widgets_values": [
-        "a/2"
-      ],
-      "widgets_values_named": {
-        "expression": "a/2"
-      }
-    },
-    {
-      "id": 359,
-      "type": "ComfyMathExpression",
-      "pos": [
-        1817.0841374374554,
-        6890.114493997115
-      ],
-      "size": [
-        225,
-        94
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 22,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.16.3",
-        "Node name for S&R": "ComfyMathExpression",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65,
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.7",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "inputs": [
-        {
-          "name": "values",
-          "type": "COMFY_AUTOGROW_V3",
-          "link": null
-        },
-        {
-          "label": "a",
-          "localized_name": "a",
-          "name": "values.a",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": 882
-        },
-        {
-          "localized_name": "b",
-          "name": "values.b",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "localized_name": "FLOAT",
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": [
-            698
-          ]
-        },
-        {
-          "localized_name": "INTERO",
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            701
-          ]
-        },
-        {
-          "localized_name": "BOOL",
-          "name": "BOOL",
-          "type": "BOOLEAN",
-          "links": []
-        }
-      ],
-      "title": "Math Expression (fps)",
-      "widgets_values": [
-        "a"
-      ],
-      "widgets_values_named": {
-        "expression": "a"
-      }
-    },
-    {
-      "id": 378,
-      "type": "ComfyMathExpression",
-      "pos": [
-        1817.0841374374554,
-        6890.114493997115
-      ],
-      "size": [
-        225,
-        116
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 36,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.18.1",
-        "Node name for S&R": "ComfyMathExpression",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65,
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.7"
-        }
-      },
-      "inputs": [
-        {
-          "name": "values",
-          "type": "COMFY_AUTOGROW_V3",
-          "link": null
-        },
-        {
-          "label": "a",
-          "localized_name": "a",
-          "name": "values.a",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": 878
-        },
-        {
-          "localized_name": "b",
-          "name": "values.b",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": 883
-        },
-        {
-          "localized_name": "c",
-          "name": "values.c",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "localized_name": "FLOAT",
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": []
-        },
-        {
-          "localized_name": "INTERO",
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            717,
-            718
-          ]
-        },
-        {
-          "localized_name": "BOOL",
-          "name": "BOOL",
-          "type": "BOOLEAN",
-          "links": []
-        }
-      ],
-      "title": "Math Expression (length)",
-      "widgets_values": [
-        "a * b + 1"
-      ],
-      "widgets_values_named": {
-        "expression": "a * b + 1"
-      }
-    },
-    {
-      "id": 720,
-      "type": "PrimitiveNode",
-      "pos": [
-        1557.0841374374554,
-        6890.114493997115
-      ],
-      "size": [
-        210,
-        82
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 0,
-      "mode": 0,
-      "outputs": [
-        {
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            882,
-            883
-          ],
-          "slot_index": 0,
-          "widget": {
-            "name": "value_5"
-          }
-        }
-      ],
-      "title": "value_5",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.3.70",
-        "Run widget replace on values": false
-      },
-      "widgets_values": [
-        25,
-        "fixed"
-      ]
     }
   ],
   "links": [
@@ -1440,8 +1046,8 @@
       878,
       713,
       1,
-      378,
-      1,
+      398,
+      5,
       "FLOAT"
     ],
     [
@@ -1456,16 +1062,16 @@
       879,
       710,
       0,
-      353,
-      1,
+      398,
+      2,
       "INT"
     ],
     [
       880,
       710,
       1,
-      355,
-      1,
+      398,
+      3,
       "INT"
     ],
     [
@@ -1483,62 +1089,6 @@
       710,
       0,
       "IMAGE"
-    ],
-    [
-      882,
-      720,
-      0,
-      359,
-      1,
-      "INT"
-    ],
-    [
-      883,
-      720,
-      0,
-      378,
-      2,
-      "INT"
-    ],
-    [
-      884,
-      359,
-      0,
-      398,
-      10,
-      "FLOAT"
-    ],
-    [
-      885,
-      353,
-      1,
-      398,
-      11,
-      "INT"
-    ],
-    [
-      886,
-      355,
-      1,
-      398,
-      12,
-      "INT"
-    ],
-    [
-      887,
-      378,
-      1,
-      398,
-      13,
-      "INT"
-    ],
-    [
-      888,
-      359,
-      1,
-      398,
-      14,
-      "INT"
     ]
   ],
   "groups": [
@@ -1639,6 +1189,32 @@
             ]
           },
           {
+            "id": "5d05d885-6c96-43dd-9cdb-f1d0c48045b5",
+            "name": "value_3",
+            "type": "INT",
+            "linkIds": [
+              768
+            ],
+            "label": "width",
+            "pos": [
+              -455.3359497111982,
+              6534.000023312287
+            ]
+          },
+          {
+            "id": "c646ee59-a1e0-433e-b2f5-f1d8217fe526",
+            "name": "value_4",
+            "type": "INT",
+            "linkIds": [
+              769
+            ],
+            "label": "height",
+            "pos": [
+              -455.3359497111982,
+              6561.999963366406
+            ]
+          },
+          {
             "id": "ddb5ff77-ad92-49db-afcd-506f0e87ee0b",
             "name": "noise_seed",
             "type": "INT",
@@ -1648,6 +1224,18 @@
             "pos": [
               -455.3359497111982,
               6585.999995282037
+            ]
+          },
+          {
+            "id": "c2bdd533-1bc4-4717-867d-32c68973c8f4",
+            "name": "value_1",
+            "type": "FLOAT",
+            "linkIds": [
+              859
+            ],
+            "pos": [
+              -455.3359497111982,
+              6610.000027197669
             ]
           },
           {
@@ -1678,6 +1266,20 @@
             ]
           },
           {
+            "id": "85a2fb6d-1b63-40a7-adb6-5acc97a7cc99",
+            "name": "value_5",
+            "type": "INT",
+            "linkIds": [
+              776,
+              878
+            ],
+            "label": "frame_rate",
+            "pos": [
+              -455.3359497111982,
+              6732.000008325816
+            ]
+          },
+          {
             "id": "cbb7ddb9-95d0-4e63-a473-f37c329fbcda",
             "name": "unet_name",
             "type": "COMBO",
@@ -1701,26 +1303,6 @@
               -455.3359497111982,
               6787.999994449456
             ]
-          },
-          {
-            "name": "frame_rate",
-            "type": "FLOAT"
-          },
-          {
-            "name": "width",
-            "type": "INT"
-          },
-          {
-            "name": "height",
-            "type": "INT"
-          },
-          {
-            "name": "length",
-            "type": "INT"
-          },
-          {
-            "name": "frame_rate_1",
-            "type": "INT"
           }
         ],
         "outputs": [
@@ -2800,6 +2382,174 @@
             }
           },
           {
+            "id": 353,
+            "type": "ComfyMathExpression",
+            "pos": [
+              1170,
+              7470
+            ],
+            "size": [
+              225,
+              94
+            ],
+            "flags": {
+              "collapsed": true
+            },
+            "order": 17,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.16.3",
+              "Node name for S&R": "ComfyMathExpression",
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65,
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.7",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "inputs": [
+              {
+                "name": "values",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
+              },
+              {
+                "label": "a",
+                "localized_name": "a",
+                "name": "values.a",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 687
+              },
+              {
+                "localized_name": "b",
+                "name": "values.b",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "FLOAT",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": []
+              },
+              {
+                "localized_name": "INTERO",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  689
+                ]
+              },
+              {
+                "localized_name": "BOOL",
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": []
+              }
+            ],
+            "widgets_values": [
+              "a/2"
+            ],
+            "widgets_values_named": {
+              "expression": "a/2"
+            }
+          },
+          {
+            "id": 355,
+            "type": "ComfyMathExpression",
+            "pos": [
+              1170,
+              7530
+            ],
+            "size": [
+              225,
+              94
+            ],
+            "flags": {
+              "collapsed": true
+            },
+            "order": 18,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.16.3",
+              "Node name for S&R": "ComfyMathExpression",
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65,
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.7",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "inputs": [
+              {
+                "name": "values",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
+              },
+              {
+                "label": "a",
+                "localized_name": "a",
+                "name": "values.a",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 688
+              },
+              {
+                "localized_name": "b",
+                "name": "values.b",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "FLOAT",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": []
+              },
+              {
+                "localized_name": "INTERO",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  690
+                ]
+              },
+              {
+                "localized_name": "BOOL",
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": []
+              }
+            ],
+            "widgets_values": [
+              "a/2"
+            ],
+            "widgets_values_named": {
+              "expression": "a/2"
+            }
+          },
+          {
             "id": 350,
             "type": "LTXVPreprocess",
             "pos": [
@@ -3078,6 +2828,186 @@
             "widgets_values_named": {
               "strength": 1,
               "bypass": false
+            }
+          },
+          {
+            "id": 359,
+            "type": "ComfyMathExpression",
+            "pos": [
+              1170,
+              7670
+            ],
+            "size": [
+              225,
+              94
+            ],
+            "flags": {
+              "collapsed": true
+            },
+            "order": 22,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.16.3",
+              "Node name for S&R": "ComfyMathExpression",
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65,
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "version": "7.7",
+                "input_ue_unconnectable": {}
+              }
+            },
+            "inputs": [
+              {
+                "name": "values",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
+              },
+              {
+                "label": "a",
+                "localized_name": "a",
+                "name": "values.a",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 695
+              },
+              {
+                "localized_name": "b",
+                "name": "values.b",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "FLOAT",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": [
+                  698
+                ]
+              },
+              {
+                "localized_name": "INTERO",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  701
+                ]
+              },
+              {
+                "localized_name": "BOOL",
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": []
+              }
+            ],
+            "title": "Math Expression (fps)",
+            "widgets_values": [
+              "a"
+            ],
+            "widgets_values_named": {
+              "expression": "a"
+            }
+          },
+          {
+            "id": 378,
+            "type": "ComfyMathExpression",
+            "pos": [
+              1180,
+              7770
+            ],
+            "size": [
+              225,
+              116
+            ],
+            "flags": {
+              "collapsed": true
+            },
+            "order": 36,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.18.1",
+              "Node name for S&R": "ComfyMathExpression",
+              "enableTabs": false,
+              "tabWidth": 65,
+              "tabXOffset": 10,
+              "hasSecondTab": false,
+              "secondTabText": "Send Back",
+              "secondTabOffset": 80,
+              "secondTabWidth": 65,
+              "ue_properties": {
+                "widget_ue_connectable": {},
+                "input_ue_unconnectable": {},
+                "version": "7.7"
+              }
+            },
+            "inputs": [
+              {
+                "name": "values",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
+              },
+              {
+                "label": "a",
+                "localized_name": "a",
+                "name": "values.a",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 860
+              },
+              {
+                "localized_name": "b",
+                "name": "values.b",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 716
+              },
+              {
+                "localized_name": "c",
+                "name": "values.c",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "FLOAT",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": []
+              },
+              {
+                "localized_name": "INTERO",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  717,
+                  718
+                ]
+              },
+              {
+                "localized_name": "BOOL",
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": []
+              }
+            ],
+            "title": "Math Expression (length)",
+            "widgets_values": [
+              "a * b + 1"
+            ],
+            "widgets_values_named": {
+              "expression": "a * b + 1"
             }
           },
           {
@@ -3890,8 +3820,8 @@
           },
           {
             "id": 698,
-            "origin_id": -10,
-            "origin_slot": 7,
+            "origin_id": 359,
+            "origin_slot": 0,
             "target_id": 365,
             "target_slot": 2,
             "type": "FLOAT"
@@ -4010,24 +3940,24 @@
           },
           {
             "id": 689,
-            "origin_id": -10,
-            "origin_slot": 8,
+            "origin_id": 353,
+            "origin_slot": 1,
             "target_id": 356,
             "target_slot": 0,
             "type": "INT"
           },
           {
             "id": 690,
-            "origin_id": -10,
-            "origin_slot": 9,
+            "origin_id": 355,
+            "origin_slot": 1,
             "target_id": 356,
             "target_slot": 1,
             "type": "INT"
           },
           {
             "id": 718,
-            "origin_id": -10,
-            "origin_slot": 10,
+            "origin_id": 378,
+            "origin_slot": 1,
             "target_id": 356,
             "target_slot": 2,
             "type": "INT"
@@ -4210,16 +4140,16 @@
           },
           {
             "id": 717,
-            "origin_id": -10,
-            "origin_slot": 10,
+            "origin_id": 378,
+            "origin_slot": 1,
             "target_id": 366,
             "target_slot": 0,
             "type": "INT"
           },
           {
             "id": 701,
-            "origin_id": -10,
-            "origin_slot": 11,
+            "origin_id": 359,
+            "origin_slot": 1,
             "target_id": 366,
             "target_slot": 1,
             "type": "INT"
@@ -4297,17 +4227,41 @@
             "type": "MODEL"
           },
           {
-            "id": 850,
+            "id": 768,
             "origin_id": -10,
             "origin_slot": 2,
+            "target_id": 353,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 769,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 355,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 850,
+            "origin_id": -10,
+            "origin_slot": 4,
             "target_id": 339,
             "target_slot": 0,
             "type": "INT"
           },
           {
+            "id": 859,
+            "origin_id": -10,
+            "origin_slot": 5,
+            "target_id": 378,
+            "target_slot": 1,
+            "type": "FLOAT"
+          },
+          {
             "id": 849,
             "origin_id": -10,
-            "origin_slot": 3,
+            "origin_slot": 6,
             "target_id": 364,
             "target_slot": 0,
             "type": "STRING"
@@ -4315,15 +4269,23 @@
           {
             "id": 808,
             "origin_id": -10,
-            "origin_slot": 4,
+            "origin_slot": 7,
             "target_id": 349,
             "target_slot": 3,
             "type": "BOOLEAN"
           },
           {
+            "id": 776,
+            "origin_id": -10,
+            "origin_slot": 8,
+            "target_id": 359,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
             "id": 777,
             "origin_id": -10,
-            "origin_slot": 5,
+            "origin_slot": 9,
             "target_id": 384,
             "target_slot": 0,
             "type": "COMBO"
@@ -4331,7 +4293,7 @@
           {
             "id": 781,
             "origin_id": -10,
-            "origin_slot": 6,
+            "origin_slot": 10,
             "target_id": 371,
             "target_slot": 0,
             "type": "COMBO"
@@ -4339,10 +4301,18 @@
           {
             "id": 877,
             "origin_id": -10,
-            "origin_slot": 4,
+            "origin_slot": 7,
             "target_id": 357,
             "target_slot": 3,
             "type": "BOOLEAN"
+          },
+          {
+            "id": 878,
+            "origin_id": -10,
+            "origin_slot": 8,
+            "target_id": 378,
+            "target_slot": 2,
+            "type": "INT"
           }
         ],
         "extra": {

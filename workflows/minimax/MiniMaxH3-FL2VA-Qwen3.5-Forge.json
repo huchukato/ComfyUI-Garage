@@ -2,7 +2,7 @@
   "id": "c0033410-f90d-46e0-9e2a-7228d5a7b623",
   "revision": 0,
   "last_node_id": 302,
-  "last_link_id": 713,
+  "last_link_id": 712,
   "nodes": [
     {
       "id": 116,
@@ -365,12 +365,13 @@
           "link": 668
         },
         {
-          "name": "length",
-          "type": "INT",
-          "link": 713,
+          "label": "duration",
+          "name": "value_1",
+          "type": "FLOAT",
           "widget": {
-            "name": "length"
-          }
+            "name": "value_1"
+          },
+          "link": 673
         }
       ],
       "outputs": [
@@ -409,13 +410,13 @@
         "",
         1344,
         "",
+        5,
         "PRISM_DMAD_PDMD_int8.safetensors",
         8,
         "euler",
         "beta57",
         12,
-        3,
-        73
+        3
       ],
       "widgets_values_named": {
         "noise_seed": 624274085956692,
@@ -1025,78 +1026,6 @@
       },
       "color": "#6a5fd3",
       "bgcolor": "#2f2d3e"
-    },
-    {
-      "id": 107,
-      "type": "ComfyMathExpression",
-      "pos": [
-        -864.3935353334341,
-        5443.804070851101
-      ],
-      "size": [
-        360,
-        160
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 11,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.30.1",
-        "Node name for S&R": "ComfyMathExpression"
-      },
-      "inputs": [
-        {
-          "name": "values",
-          "type": "COMFY_AUTOGROW_V3",
-          "link": null
-        },
-        {
-          "label": "a",
-          "localized_name": "a",
-          "name": "values.a",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": 673
-        },
-        {
-          "localized_name": "b",
-          "name": "values.b",
-          "shape": 7,
-          "type": "FLOAT,INT,BOOLEAN",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "localized_name": "FLOAT",
-          "name": "FLOAT",
-          "type": "FLOAT",
-          "links": null
-        },
-        {
-          "localized_name": "INTERO",
-          "name": "INT",
-          "type": "INT",
-          "links": [
-            199
-          ]
-        },
-        {
-          "localized_name": "BOOL",
-          "name": "BOOL",
-          "type": "BOOLEAN",
-          "links": null
-        }
-      ],
-      "widgets_values": [
-        "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
-      ],
-      "widgets_values_named": {
-        "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
-      }
     }
   ],
   "links": [
@@ -1120,8 +1049,8 @@
       673,
       297,
       1,
-      107,
-      1,
+      105,
+      7,
       "FLOAT"
     ],
     [
@@ -1251,14 +1180,6 @@
       290,
       0,
       "IMAGE"
-    ],
-    [
-      713,
-      107,
-      1,
-      105,
-      8,
-      "INT"
     ]
   ],
   "groups": [
@@ -1418,6 +1339,19 @@
             ]
           },
           {
+            "id": "a40e5e96-4307-4a8e-a4f8-13a27d4bc9d3",
+            "name": "value_1",
+            "type": "FLOAT",
+            "linkIds": [
+              206
+            ],
+            "label": "duration",
+            "pos": [
+              -2412.0390676420634,
+              4889.999978245116
+            ]
+          },
+          {
             "id": "9a6d2811-673c-47e0-aa94-dda7c83621e4",
             "name": "unet_name",
             "type": "COMBO",
@@ -1488,10 +1422,6 @@
               -2412.0390676420634,
               5054.000017008363
             ]
-          },
-          {
-            "name": "length",
-            "type": "INT"
           }
         ],
         "outputs": [
@@ -1889,6 +1819,78 @@
               "width": 1344,
               "height": 768,
               "length": 73
+            }
+          },
+          {
+            "id": 107,
+            "type": "ComfyMathExpression",
+            "pos": [
+              -1670.3272210187358,
+              5410.582652063175
+            ],
+            "size": [
+              360,
+              160
+            ],
+            "flags": {
+              "collapsed": false
+            },
+            "order": 11,
+            "mode": 0,
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.30.1",
+              "Node name for S&R": "ComfyMathExpression"
+            },
+            "inputs": [
+              {
+                "name": "values",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
+              },
+              {
+                "label": "a",
+                "localized_name": "a",
+                "name": "values.a",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 205
+              },
+              {
+                "localized_name": "b",
+                "name": "values.b",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "FLOAT",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": null
+              },
+              {
+                "localized_name": "INTERO",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  199
+                ]
+              },
+              {
+                "localized_name": "BOOL",
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": null
+              }
+            ],
+            "widgets_values": [
+              "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+            ],
+            "widgets_values_named": {
+              "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
             }
           },
           {
@@ -2576,8 +2578,8 @@
           },
           {
             "id": 199,
-            "origin_id": -10,
-            "origin_slot": 13,
+            "origin_id": 107,
+            "origin_slot": 1,
             "target_id": 104,
             "target_slot": 5,
             "type": "INT"
@@ -2671,9 +2673,17 @@
             "type": "STRING"
           },
           {
-            "id": 221,
+            "id": 206,
             "origin_id": -10,
             "origin_slot": 7,
+            "target_id": 107,
+            "target_slot": 1,
+            "type": "FLOAT"
+          },
+          {
+            "id": 221,
+            "origin_id": -10,
+            "origin_slot": 8,
             "target_id": 6,
             "target_slot": 0,
             "type": "COMBO"
@@ -2681,7 +2691,7 @@
           {
             "id": 277,
             "origin_id": -10,
-            "origin_slot": 8,
+            "origin_slot": 9,
             "target_id": 9,
             "target_slot": 2,
             "type": "INT"
@@ -2689,7 +2699,7 @@
           {
             "id": 463,
             "origin_id": -10,
-            "origin_slot": 9,
+            "origin_slot": 10,
             "target_id": 202,
             "target_slot": 0,
             "type": "COMBO"
@@ -2697,7 +2707,7 @@
           {
             "id": 466,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 11,
             "target_id": 9,
             "target_slot": 1,
             "type": "COMBO"
@@ -2705,7 +2715,7 @@
           {
             "id": 467,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 12,
             "target_id": 203,
             "target_slot": 1,
             "type": "FLOAT"
@@ -2713,7 +2723,7 @@
           {
             "id": 468,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 13,
             "target_id": 203,
             "target_slot": 2,
             "type": "FLOAT"
