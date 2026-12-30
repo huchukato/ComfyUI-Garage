@@ -74,7 +74,6 @@ LTX_MODELS=(
     "vae|ltx-2.5-audio-vae-bf16.safetensors|https://huggingface.co/huchukato/garage/resolve/main/vae/ltx-2.5-audio-vae-bf16.safetensors|350000000"
     "vae|ltx-2.5-video-vae-bf16.safetensors|https://huggingface.co/huchukato/garage/resolve/main/vae/ltx-2.5-video-vae-bf16.safetensors|1400000000"
     "latent_upscale_models|ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors|https://huggingface.co/huchukato/garage/resolve/main/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors|990000000"
-    "latent_upscale_models|ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors|https://huggingface.co/huchukato/garage/resolve/main/latent_upscale_models/ltx-2.5-latent-temporal-upscaler-x2-bf16-1.0.safetensors|250000000"
     "loras|LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors|https://huggingface.co/maximsobolev275/LTX-10Eros-LoRA-r768/resolve/main/LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors|3400000000"
     # ── ForgeEnhance post-processing: RelayVSR x2 + RIFE ──
     "diffusion_models|relayvsr_x2_lightx2v_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/RelayVSR/resolve/main/diffusion_models/relayvsr_x2_lightx2v_int8_convrot.safetensors|5163295248"

@@ -2,7 +2,7 @@
   "id": "0112e9af-5129-48ba-af78-92c40ac40b40",
   "revision": 0,
   "last_node_id": 743,
-  "last_link_id": 922,
+  "last_link_id": 924,
   "nodes": [
     {
       "id": 208,
@@ -329,11 +329,13 @@
       "inputs": [
         {
           "name": "image1",
+          "shape": 7,
           "type": "IMAGE",
           "link": 917
         },
         {
           "name": "image2",
+          "shape": 7,
           "type": "IMAGE",
           "link": 918
         },
@@ -384,7 +386,7 @@
       "widgets_values": [
         "LTX",
         "9:16",
-        "Native — 736×1312",
+        "Native — 768×1344",
         16,
         false,
         "lanczos",
@@ -396,7 +398,7 @@
       "widgets_values_named": {
         "model": "LTX",
         "aspect_ratio": "9:16",
-        "resolution": "Native — 736×1312",
+        "resolution": "Native — 768×1344",
         "divisible_by": 16,
         "upscale": false,
         "upscale_method": "lanczos",
@@ -843,7 +845,7 @@
         "LTX › NSFW FL2VA",
         "None",
         "None",
-        "A young woman with auburn hair sits at a rainy café window at dusk, neon signs bleeding color through the glass. She looks directly into the camera and says quietly, \"I knew you'd come. You always do.\" Her voice is soft but steady, rain pattering against the window, distant jazz from a back room, the clink of a ceramic cup. Warm interior light on her face, shallow depth of field, slow subtle push-in.",
+        "",
         8192,
         false,
         660458961,
@@ -859,7 +861,7 @@
         "preset_prompt": "LTX › NSFW FL2VA",
         "camera_tag": "None",
         "style_tag": "None",
-        "prompt": "A young woman with auburn hair sits at a rainy café window at dusk, neon signs bleeding color through the glass. She looks directly into the camera and says quietly, \"I knew you'd come. You always do.\" Her voice is soft but steady, rain pattering against the window, distant jazz from a back room, the clink of a ceramic cup. Warm interior light on her face, shallow depth of field, slow subtle push-in.",
+        "prompt": "",
         "max_tokens": 8192,
         "keep_model_loaded": false,
         "seed": 660458961,
@@ -882,7 +884,7 @@
       ],
       "size": [
         520,
-        300
+        340
       ],
       "flags": {},
       "order": 15,
@@ -996,7 +998,9 @@
         25,
         "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
         "gemma4-12b-uncensored-heretic-ltx2.5-comfy-int8-convrot.safetensors",
-        5
+        5,
+        "LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors",
+        1
       ],
       "widgets_values_named": {
         "noise_seed": 873293130933086,
@@ -1006,21 +1010,15 @@
         "value_5": 25,
         "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
         "clip_name": "gemma4-12b-uncensored-heretic-ltx2.5-comfy-int8-convrot.safetensors",
-        "value_1": 5
+        "value_1": 5,
+        "lora_name": "LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors",
+        "strength_model": 1
       },
       "color": "#6a3fcf",
       "bgcolor": "#2f283e"
     }
   ],
   "links": [
-    [
-      895,
-      740,
-      0,
-      715,
-      0,
-      "IMAGE"
-    ],
     [
       896,
       715,
@@ -1034,6 +1032,22 @@
       715,
       0,
       717,
+      0,
+      "IMAGE"
+    ],
+    [
+      904,
+      740,
+      2,
+      714,
+      0,
+      "MODEL"
+    ],
+    [
+      895,
+      740,
+      0,
+      715,
       0,
       "IMAGE"
     ],
@@ -1054,11 +1068,59 @@
       "AUDIO"
     ],
     [
-      904,
+      917,
+      229,
+      0,
+      712,
+      0,
+      "IMAGE"
+    ],
+    [
+      918,
+      230,
+      0,
+      712,
+      1,
+      "IMAGE"
+    ],
+    [
+      919,
+      712,
+      3,
+      718,
+      0,
+      "IMAGE"
+    ],
+    [
+      920,
+      712,
+      4,
+      718,
+      1,
+      "IMAGE"
+    ],
+    [
+      921,
+      712,
+      3,
       740,
-      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      922,
+      712,
+      4,
+      740,
+      1,
+      "IMAGE"
+    ],
+    [
+      906,
       714,
       0,
+      740,
+      2,
       "MODEL"
     ],
     [
@@ -1100,62 +1162,6 @@
       740,
       8,
       "FLOAT"
-    ],
-    [
-      906,
-      714,
-      0,
-      740,
-      2,
-      "MODEL"
-    ],
-    [
-      919,
-      712,
-      3,
-      718,
-      0,
-      "IMAGE"
-    ],
-    [
-      920,
-      712,
-      4,
-      718,
-      1,
-      "IMAGE"
-    ],
-    [
-      921,
-      712,
-      3,
-      740,
-      0,
-      "IMAGE"
-    ],
-    [
-      922,
-      712,
-      4,
-      740,
-      1,
-      "IMAGE"
-    ],
-    [
-      917,
-      229,
-      0,
-      712,
-      0,
-      "IMAGE"
-    ],
-    [
-      918,
-      230,
-      0,
-      712,
-      1,
-      "IMAGE"
     ]
   ],
   "groups": [
@@ -1204,7 +1210,7 @@
         "state": {
           "lastGroupId": 39,
           "lastNodeId": 743,
-          "lastLinkId": 922,
+          "lastLinkId": 924,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1239,8 +1245,8 @@
             "localized_name": "input",
             "label": "first_frame",
             "pos": [
-              -96.0044389204545,
-              2251.747159090909
+              -96.00445711912943,
+              2251.7471651571336
             ]
           },
           {
@@ -1253,8 +1259,8 @@
             "localized_name": "input_1",
             "label": "last_frame",
             "pos": [
-              -96.0044389204545,
-              2271.747159090909
+              -96.00445711912943,
+              2271.747144936384
             ]
           },
           {
@@ -1265,8 +1271,8 @@
               905
             ],
             "pos": [
-              -96.0044389204545,
-              2291.747159090909
+              -96.00445711912943,
+              2291.747124715634
             ]
           },
           {
@@ -1277,8 +1283,8 @@
               378
             ],
             "pos": [
-              -96.0044389204545,
-              2311.747159090909
+              -96.00445711912943,
+              2311.7471772895838
             ]
           },
           {
@@ -1290,8 +1296,8 @@
             ],
             "label": "width",
             "pos": [
-              -96.0044389204545,
-              2331.747159090909
+              -96.00445711912943,
+              2331.747157068834
             ]
           },
           {
@@ -1303,8 +1309,8 @@
             ],
             "label": "height",
             "pos": [
-              -96.0044389204545,
-              2351.747159090909
+              -96.00445711912943,
+              2351.7471368480838
             ]
           },
           {
@@ -1316,8 +1322,8 @@
             ],
             "label": "prompt",
             "pos": [
-              -96.0044389204545,
-              2371.747159090909
+              -96.00445711912943,
+              2371.747153024684
             ]
           },
           {
@@ -1329,8 +1335,8 @@
             ],
             "label": "fram_rate",
             "pos": [
-              -96.0044389204545,
-              2395.747159090909
+              -96.00445711912943,
+              2395.7471651571336
             ]
           },
           {
@@ -1341,8 +1347,8 @@
               380
             ],
             "pos": [
-              -96.0044389204545,
-              2423.747159090909
+              -96.00445711912943,
+              2423.7471368480838
             ]
           },
           {
@@ -1353,8 +1359,8 @@
               383
             ],
             "pos": [
-              -96.0044389204545,
-              2451.747159090909
+              -96.00445711912943,
+              2451.747108539034
             ]
           },
           {
@@ -1366,8 +1372,32 @@
             ],
             "label": "duration",
             "pos": [
-              -96.0044389204545,
-              2475.747159090909
+              -96.00445711912943,
+              2475.747120671484
+            ]
+          },
+          {
+            "id": "58b8dbc2-ce6e-4219-8d08-36119a6a60d7",
+            "name": "lora_name",
+            "type": "COMBO",
+            "linkIds": [
+              923
+            ],
+            "pos": [
+              -96.00445711912943,
+              2499.7471328039337
+            ]
+          },
+          {
+            "id": "2aee3c88-b6f1-4ca1-9a0f-e792d5a1bd7f",
+            "name": "strength_model",
+            "type": "FLOAT",
+            "linkIds": [
+              924
+            ],
+            "pos": [
+              -96.00445711912943,
+              2527.747104494884
             ]
           }
         ],
@@ -1393,7 +1423,7 @@
             ],
             "pos": [
               3540,
-              2311
+              2310.999975735105
             ]
           },
           {
@@ -1405,7 +1435,7 @@
             ],
             "pos": [
               3540,
-              2331
+              2330.9999878675526
             ]
           }
         ],
@@ -3699,6 +3729,24 @@
                 "name": "model",
                 "type": "MODEL",
                 "link": 901
+              },
+              {
+                "localized_name": "lora_name",
+                "name": "lora_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "lora_name"
+                },
+                "link": 923
+              },
+              {
+                "localized_name": "strength_model",
+                "name": "strength_model",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "strength_model"
+                },
+                "link": 924
               }
             ],
             "outputs": [
@@ -4109,14 +4157,6 @@
             "type": "IMAGE"
           },
           {
-            "id": 332,
-            "origin_id": 738,
-            "origin_slot": 0,
-            "target_id": 197,
-            "target_slot": 2,
-            "type": "VAE"
-          },
-          {
             "id": 330,
             "origin_id": 226,
             "origin_slot": 1,
@@ -4131,14 +4171,6 @@
             "target_id": 197,
             "target_slot": 1,
             "type": "INT"
-          },
-          {
-            "id": 337,
-            "origin_id": 739,
-            "origin_slot": 0,
-            "target_id": 217,
-            "target_slot": 0,
-            "type": "CLIP"
           },
           {
             "id": 338,
@@ -4253,6 +4285,22 @@
             "type": "INT"
           },
           {
+            "id": 332,
+            "origin_id": 738,
+            "origin_slot": 0,
+            "target_id": 197,
+            "target_slot": 2,
+            "type": "VAE"
+          },
+          {
+            "id": 337,
+            "origin_id": 739,
+            "origin_slot": 0,
+            "target_id": 217,
+            "target_slot": 0,
+            "type": "CLIP"
+          },
+          {
             "id": 325,
             "origin_id": -10,
             "origin_slot": 0,
@@ -4339,6 +4387,22 @@
             "target_id": 741,
             "target_slot": 0,
             "type": "FLOAT"
+          },
+          {
+            "id": 923,
+            "origin_id": -10,
+            "origin_slot": 11,
+            "target_id": 743,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 924,
+            "origin_id": -10,
+            "origin_slot": 12,
+            "target_id": 743,
+            "target_slot": 2,
+            "type": "FLOAT"
           }
         ],
         "extra": {
@@ -4359,8 +4423,8 @@
     "ds": {
       "scale": 0.7179097380789666,
       "offset": [
-        1165.3798583085902,
-        -1841.8127215464558
+        1251.6438393932194,
+        -1784.2553598720147
       ]
     }
   },
