@@ -25,7 +25,6 @@ NODES=(
     "https://github.com/huchukato/ComfyUI-TagForge"
     "https://github.com/huchukato/ComfyUI-QwenVL-Mod"
     "https://github.com/Lightricks/ComfyUI-LTXVideo"
-    "https://github.com/domprosys/ComfyUI-LTXVideo-Extra"
     "https://github.com/Koishi-Star/Euler-Smea-Dyn-Sampler"
     "https://github.com/huchukato/ComfyUI-ForgePack"
     "https://github.com/huchukato/ComfyUI-GalleryPro"
