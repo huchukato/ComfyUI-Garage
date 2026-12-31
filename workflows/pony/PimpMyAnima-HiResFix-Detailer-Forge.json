@@ -1,8 +1,8 @@
 {
   "id": "8254bf89-4c46-491b-bc10-17b313057af3",
   "revision": 0,
-  "last_node_id": 218,
-  "last_link_id": 457,
+  "last_node_id": 221,
+  "last_link_id": 498,
   "nodes": [
     {
       "id": 139,
@@ -21,10 +21,10 @@
       "order": 0,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaMonitor",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "monitorState": {
           "version": 1,
           "layout": "bars",
@@ -76,11 +76,11 @@
       "order": 1,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaRunTimer",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 16681.79999999702
+        "cnr_id": "ComfyUI-Pixaroma",
+        "runTimerLastMs": 12627.29999999702
       },
       "inputs": [],
       "outputs": [],
@@ -104,10 +104,10 @@
       "order": 2,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -137,10 +137,10 @@
       "order": 3,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -165,13 +165,13 @@
         1477.4434459417603
       ],
       "flags": {},
-      "order": 21,
+      "order": 18,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaSaveImage",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "saveImageState": "{\"version\":1,\"folder\":\"ANIMA\",\"pattern\":\"ANIMA_DET_%date:yyyy-MM-dd%_%counter%\",\"format\":\"jpg\",\"quality\":100,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"webpLossless\":false,\"print300\":false,\"inputSubfolders\":false,\"showOpen\":true,\"showCopy\":true,\"showFolder\":true,\"showPng\":true,\"showJpg\":true,\"showWebp\":true}",
         "pixSiLastRun": {
           "ok": true,
@@ -179,24 +179,24 @@
           "folder": "/workspace/runpod-slim/ComfyUI/output/ANIMA",
           "entries": [
             {
-              "filename": "ANIMA_DET_2026-12-31_004.jpg",
+              "filename": "ANIMA_DET_2026-12-31_003.jpg",
               "subfolder": "ANIMA",
               "type": "output",
               "token": "",
               "path": "",
-              "bust": "1798677360694"
+              "bust": "1798679340972"
             }
           ],
           "n": 1,
-          "w": 1056,
-          "h": 1584
+          "w": 768,
+          "h": 1344
         }
       },
       "inputs": [
         {
           "name": "images",
           "type": "IMAGE",
-          "link": 447
+          "link": 497
         },
         {
           "name": "name",
@@ -230,10 +230,10 @@
       "order": 4,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaNote",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma"
+        "cnr_id": "ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -253,36 +253,28 @@
       "id": 173,
       "type": "PixaromaCompare",
       "pos": [
-        6.03445472656238,
-        229.49597847656253
+        6.523181289062393,
+        300.28854097656244
       ],
       "size": [
         458.2682394921877,
-        689.515014630682
+        643.4744482634945
       ],
       "flags": {},
-      "order": 16,
-      "mode": 4,
+      "order": 17,
+      "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaCompare",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "compareState": {
           "mode": 1,
           "showWhich": 0,
           "opacity": 0.6185995807658896,
           "images": [
-            {
-              "filename": "pixaroma_compare_pixcmp_evhfe_00005_.png",
-              "subfolder": "",
-              "type": "temp"
-            },
-            {
-              "filename": "pixaroma_compare_pixcmp_evhfe_00006_.png",
-              "subfolder": "",
-              "type": "temp"
-            }
+            null,
+            null
           ]
         }
       },
@@ -291,13 +283,13 @@
           "name": "image1",
           "shape": 7,
           "type": "IMAGE",
-          "link": 425
+          "link": 495
         },
         {
           "name": "image2",
           "shape": 7,
           "type": "IMAGE",
-          "link": 431
+          "link": 496
         }
       ],
       "outputs": [],
@@ -309,21 +301,21 @@
       "id": 176,
       "type": "PixaromaCompare",
       "pos": [
-        579.6539919921875,
-        229.49597847656253
+        580.1427185546875,
+        300.28854097656244
       ],
       "size": [
         458.2682394921877,
-        689.515014630682
+        643.4744482634945
       ],
       "flags": {},
-      "order": 14,
-      "mode": 4,
+      "order": 15,
+      "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaCompare",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "compareState": {
           "mode": 1,
           "showWhich": 0,
@@ -347,13 +339,13 @@
           "name": "image1",
           "shape": 7,
           "type": "IMAGE",
-          "link": null
+          "link": 493
         },
         {
           "name": "image2",
           "shape": 7,
           "type": "IMAGE",
-          "link": 433
+          "link": 494
         }
       ],
       "outputs": [],
@@ -376,10 +368,10 @@
       "order": 5,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "7a1cf573034fe14e29c1200d884531231a003e2e",
         "Node name for S&R": "PixaromaGroupSwitch",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "groupSwitchState": {
           "version": 1,
           "action": "bypass",
@@ -422,131 +414,24 @@
       "bgcolor": "#3e2536"
     },
     {
-      "id": 197,
-      "type": "PixaromaSizes",
-      "pos": [
-        393.3686527960351,
-        -509.7175697485769
-      ],
-      "size": [
-        240,
-        254
-      ],
-      "flags": {},
-      "order": 6,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
-        "Node name for S&R": "PixaromaSizes",
-        "sizesState": "{\"version\":1,\"sizes\":[[1328,1328],[1472,1140],[1664,928],[1584,1056]],\"selected\":3,\"orientation\":\"portrait\",\"snap\":0,\"accent\":null,\"collapsed\":false,\"starred\":[],\"tags\":{},\"w\":1056,\"h\":1584}"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "width",
-          "type": "INT",
-          "links": []
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": []
-        },
-        {
-          "name": "latent",
-          "type": "LATENT",
-          "links": [
-            445
-          ]
-        }
-      ],
-      "widgets_values": [
-        {
-          "version": 1,
-          "sizes": [
-            [
-              1328,
-              1328
-            ],
-            [
-              1472,
-              1140
-            ],
-            [
-              1664,
-              928
-            ],
-            [
-              1584,
-              1056
-            ]
-          ],
-          "selected": 3,
-          "orientation": "portrait",
-          "snap": 0,
-          "accent": null,
-          "collapsed": false,
-          "starred": [],
-          "tags": {},
-          "w": 1056,
-          "h": 1584
-        }
-      ],
-      "widgets_values_named": {
-        "sizes_ui": {
-          "version": 1,
-          "sizes": [
-            [
-              1328,
-              1328
-            ],
-            [
-              1472,
-              1140
-            ],
-            [
-              1664,
-              928
-            ],
-            [
-              1584,
-              1056
-            ]
-          ],
-          "selected": 3,
-          "orientation": "portrait",
-          "snap": 0,
-          "accent": null,
-          "collapsed": false,
-          "starred": [],
-          "tags": {},
-          "w": 1056,
-          "h": 1584
-        }
-      },
-      "color": "#6a5fd3",
-      "bgcolor": "#2f2d3e"
-    },
-    {
       "id": 198,
       "type": "PixaromaSeed",
       "pos": [
         393.3686527960351,
-        -192.89208624567772
+        -170.12255499567772
       ],
       "size": [
         243.26194118473722,
         86
       ],
       "flags": {},
-      "order": 7,
+      "order": 6,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSeed",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "seedState": "{\"seed\":6966003939327150,\"mode\":\"random\",\"compact\":true,\"digits\":16}"
       },
       "inputs": [],
@@ -554,7 +439,9 @@
         {
           "name": "seed",
           "type": "INT",
-          "links": []
+          "links": [
+            478
+          ]
         }
       ],
       "widgets_values": [
@@ -581,33 +468,33 @@
       "type": "ForgeHiRes",
       "pos": [
         1132.9280642962674,
-        -454.8243036938894
+        -451.1375849438896
       ],
       "size": [
         340,
         398
       ],
       "flags": {},
-      "order": 8,
-      "mode": 4,
+      "order": 14,
+      "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-ForgePack",
+        "aux_id": "huchukato/ComfyUI-ForgePack",
         "ver": "5e54e33a4e379e701ad3d6e9405619f026761009",
         "Node name for S&R": "ForgeHiRes",
-        "aux_id": "huchukato/ComfyUI-ForgePack",
+        "cnr_id": "ComfyUI-ForgePack",
         "fxThemeColors": "#1d1d1d|#2a2a2a"
       },
       "inputs": [
         {
           "name": "image",
           "type": "IMAGE",
-          "link": null
+          "link": 486
         },
         {
           "name": "pipe",
           "shape": 7,
           "type": "FORGE_PIPE",
-          "link": null
+          "link": 469
         },
         {
           "name": "model",
@@ -639,9 +526,9 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            423,
-            425,
-            433
+            494,
+            495,
+            498
           ]
         }
       ],
@@ -652,10 +539,10 @@
         "lanczos",
         0.4,
         15,
-        5,
-        "euler",
+        4,
+        "er_sde",
         "simple",
-        632968671028370,
+        63575423211459,
         "randomize"
       ],
       "widgets_values_named": {
@@ -665,10 +552,10 @@
         "upscale_method": "lanczos",
         "denoise": 0.4,
         "steps": 15,
-        "cfg": 5,
-        "sampler_name": "euler",
+        "cfg": 4,
+        "sampler_name": "er_sde",
         "scheduler": "simple",
-        "seed": 632968671028370,
+        "seed": 63575423211459,
         "control_after_generate": "randomize"
       },
       "color": "#9b8ad5",
@@ -686,26 +573,26 @@
         542
       ],
       "flags": {},
-      "order": 13,
-      "mode": 4,
+      "order": 16,
+      "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-ForgePack",
+        "aux_id": "huchukato/ComfyUI-ForgePack",
         "ver": "5e54e33a4e379e701ad3d6e9405619f026761009",
         "Node name for S&R": "ForgeDetailer",
-        "aux_id": "huchukato/ComfyUI-ForgePack",
+        "cnr_id": "ComfyUI-ForgePack",
         "fxThemeColors": "#1d1d1d|#2a2a2a"
       },
       "inputs": [
         {
           "name": "image",
           "type": "IMAGE",
-          "link": 423
+          "link": 498
         },
         {
           "name": "pipe",
           "shape": 7,
           "type": "FORGE_PIPE",
-          "link": null
+          "link": 470
         },
         {
           "name": "model",
@@ -737,7 +624,8 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            431
+            496,
+            497
           ]
         },
         {
@@ -753,14 +641,14 @@
         0.5,
         0.35,
         20,
-        5,
-        "euler",
+        4,
+        "er_sde",
         "simple",
         2,
         1024,
         1024,
         10,
-        1011892884777458,
+        283367338100457,
         "randomize",
         5,
         2
@@ -772,14 +660,14 @@
         "threshold": 0.5,
         "denoise": 0.35,
         "steps": 20,
-        "cfg": 5,
-        "sampler_name": "euler",
+        "cfg": 4,
+        "sampler_name": "er_sde",
         "scheduler": "simple",
         "crop_factor": 2,
         "guide_size": 1024,
         "max_size": 1024,
         "feather": 10,
-        "seed": 1011892884777458,
+        "seed": 283367338100457,
         "control_after_generate": "randomize",
         "max_detections": 5,
         "refine_iterations": 2
@@ -796,16 +684,17 @@
       ],
       "size": [
         417.8227929687498,
-        395
+        692
       ],
       "flags": {},
-      "order": 9,
+      "order": 7,
       "mode": 0,
       "properties": {
-        "cnr_id": "ComfyUI-TagForge",
+        "aux_id": "huchukato/ComfyUI-TagForge",
         "ver": "221c4685533bc045f2c97369d87720604f1df91b",
         "Node name for S&R": "WildcardProcessor",
-        "fxThemeColors": "#4D4091|#1A1632"
+        "fxThemeColors": "#4D4091|#1A1632",
+        "cnr_id": "ComfyUI-TagForge"
       },
       "inputs": [],
       "outputs": [
@@ -813,22 +702,22 @@
           "name": "positive",
           "type": "STRING",
           "links": [
-            448
+            471
           ]
         },
         {
           "name": "negative",
           "type": "STRING",
           "links": [
-            449
+            472
           ]
         }
       ],
       "widgets_values": [
         "__pmp/prmpt/char/favchar__, large breasts,  __pmp/rndm/scene/solo/brst__",
-        567683775168799,
+        10241707430586,
         "randomize",
-        "masterpiece, best quality, score_7, 1girl, tifa lockhart, final fantasy vii, black hair, red eyes, large breasts,  solo, portrait, dynamic angle, gym storeroom, night, ultraviolet light, underlighting, darkness, thong, bra lift, solo, breast tease, fingers tracing cleavage, biting lip, pleasure",
+        "masterpiece, best quality, score_7, 1girl, lara croft \\(tomb raider 2013\\), tomb raider, brown hair, ponytail, brown eyes, grey tank top, brown pants, boots, large breasts,  solo, upper body, dynamic angle, ocean, dawn, front lighting, underlighting, shade, pajamas, topless, solo, breast on glass, pressing against glass, nipple flatten, steam, pleasure",
         "populate",
         true,
         0.5,
@@ -837,9 +726,9 @@
       ],
       "widgets_values_named": {
         "text": "__pmp/prmpt/char/favchar__, large breasts,  __pmp/rndm/scene/solo/brst__",
-        "seed": 567683775168799,
+        "seed": 10241707430586,
         "control_after_generate": "randomize",
-        "populated_text": "masterpiece, best quality, score_7, 1girl, tifa lockhart, final fantasy vii, black hair, red eyes, large breasts,  solo, portrait, dynamic angle, gym storeroom, night, ultraviolet light, underlighting, darkness, thong, bra lift, solo, breast tease, fingers tracing cleavage, biting lip, pleasure",
+        "populated_text": "masterpiece, best quality, score_7, 1girl, lara croft \\(tomb raider 2013\\), tomb raider, brown hair, ponytail, brown eyes, grey tank top, brown pants, boots, large breasts,  solo, upper body, dynamic angle, ocean, dawn, front lighting, underlighting, shade, pajamas, topless, solo, breast on glass, pressing against glass, nipple flatten, steam, pleasure",
         "mode": "populate",
         "deduplicate": true,
         "downvote_factor": 0.5,
@@ -861,7 +750,7 @@
         82
       ],
       "flags": {},
-      "order": 10,
+      "order": 8,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -874,7 +763,7 @@
           "name": "MODEL",
           "type": "MODEL",
           "links": [
-            453
+            473
           ]
         }
       ],
@@ -885,7 +774,9 @@
       "widgets_values_named": {
         "unet_name": "anima-base-v1.0.safetensors",
         "weight_dtype": "default"
-      }
+      },
+      "color": "#d57bba",
+      "bgcolor": "#3f313b"
     },
     {
       "id": 212,
@@ -899,7 +790,7 @@
         106
       ],
       "flags": {},
-      "order": 11,
+      "order": 9,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -912,7 +803,7 @@
           "name": "CLIP",
           "type": "CLIP",
           "links": [
-            454
+            474
           ]
         }
       ],
@@ -925,7 +816,9 @@
         "clip_name": "qwen_3_06b_base.safetensors",
         "type": "qwen_image",
         "device": "default"
-      }
+      },
+      "color": "#d57bba",
+      "bgcolor": "#3f313b"
     },
     {
       "id": 213,
@@ -939,7 +832,7 @@
         58
       ],
       "flags": {},
-      "order": 12,
+      "order": 10,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -952,7 +845,7 @@
           "name": "VAE",
           "type": "VAE",
           "links": [
-            452
+            475
           ]
         }
       ],
@@ -961,324 +854,294 @@
       ],
       "widgets_values_named": {
         "vae_name": "qwen_image_vae.safetensors"
-      }
-    },
-    {
-      "id": 214,
-      "type": "KSampler",
-      "pos": [
-        1635.9754572546155,
-        -352.1385378192284
-      ],
-      "size": [
-        270,
-        262
-      ],
-      "flags": {},
-      "order": 19,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.50.0",
-        "Node name for S&R": "KSampler"
       },
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 455
-        },
-        {
-          "name": "positive",
-          "type": "CONDITIONING",
-          "link": 450
-        },
-        {
-          "name": "negative",
-          "type": "CONDITIONING",
-          "link": 451
-        },
-        {
-          "name": "latent_image",
-          "type": "LATENT",
-          "link": 445
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "links": [
-            446
-          ]
-        }
-      ],
-      "widgets_values": [
-        153146051630977,
-        "randomize",
-        30,
-        4,
-        "er_sde",
-        "simple",
-        1
-      ],
-      "widgets_values_named": {
-        "seed": 153146051630977,
-        "control_after_generate": "randomize",
-        "steps": 30,
-        "cfg": 4,
-        "sampler_name": "er_sde",
-        "scheduler": "simple",
-        "denoise": 1
-      }
+      "color": "#d57bba",
+      "bgcolor": "#3f313b"
     },
     {
-      "id": 215,
-      "type": "CLIPTextEncode",
+      "id": 219,
+      "type": "PixaromaSizes",
       "pos": [
-        1624.498816629615,
-        62.96161614847287
+        393.3686527960351,
+        -509.7175697485769
       ],
       "size": [
-        400,
-        200
+        240,
+        284
       ],
       "flags": {},
-      "order": 18,
+      "order": 11,
       "mode": 0,
       "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.50.0",
-        "Node name for S&R": "CLIPTextEncode"
-      },
-      "inputs": [
-        {
-          "name": "text",
-          "type": "STRING",
-          "widget": {
-            "name": "text"
-          },
-          "link": 449
-        },
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 457
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            451
-          ]
-        }
-      ],
-      "widgets_values": [
-        ""
-      ],
-      "widgets_values_named": {
-        "text": ""
-      }
-    },
-    {
-      "id": 216,
-      "type": "CLIPTextEncode",
-      "pos": [
-        1570.9754572546155,
-        -705.2386917869297
-      ],
-      "size": [
-        400,
-        200
-      ],
-      "flags": {},
-      "order": 17,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.50.0",
-        "Node name for S&R": "CLIPTextEncode"
-      },
-      "inputs": [
-        {
-          "name": "text",
-          "type": "STRING",
-          "widget": {
-            "name": "text"
-          },
-          "link": 448
-        },
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 456
-        }
-      ],
-      "outputs": [
-        {
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            450
-          ]
-        }
-      ],
-      "widgets_values": [
-        ""
-      ],
-      "widgets_values_named": {
-        "text": ""
-      }
-    },
-    {
-      "id": 217,
-      "type": "VAEDecode",
-      "pos": [
-        1969.4000666296151,
-        -282.5690088515271
-      ],
-      "size": [
-        157.869140625,
-        46
-      ],
-      "flags": {},
-      "order": 20,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.50.0",
-        "Node name for S&R": "VAEDecode"
-      },
-      "inputs": [
-        {
-          "name": "samples",
-          "type": "LATENT",
-          "link": 446
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 452
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            447
-          ]
-        }
-      ]
-    },
-    {
-      "id": 218,
-      "type": "PixaromaLoraLoader",
-      "pos": [
-        777.6160957548159,
-        -325.8809068984019
-      ],
-      "size": [
-        336,
-        128
-      ],
-      "flags": {},
-      "order": 15,
-      "mode": 0,
-      "properties": {
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
+        "Node name for S&R": "PixaromaSizes",
         "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "f1de92aa856cd050afcae1d8f5693a0c6248134c",
-        "Node name for S&R": "PixaromaLoraLoader",
-        "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"lde6b237b\",\"name\":\"pimpmyanima_v2.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}"
+        "sizesState": "{\"version\":1,\"sizes\":[[1024,1024],[832,1216],[896,1152],[768,1344],[1536,640]],\"selected\":3,\"orientation\":\"portrait\",\"snap\":0,\"accent\":null,\"collapsed\":false,\"starred\":[],\"tags\":{},\"w\":768,\"h\":1344}"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": []
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            462
+          ]
+        }
+      ],
+      "widgets_values": [
+        {
+          "version": 1,
+          "sizes": [
+            [
+              1024,
+              1024
+            ],
+            [
+              832,
+              1216
+            ],
+            [
+              896,
+              1152
+            ],
+            [
+              768,
+              1344
+            ],
+            [
+              1536,
+              640
+            ]
+          ],
+          "selected": 3,
+          "orientation": "portrait",
+          "snap": 0,
+          "accent": null,
+          "collapsed": false,
+          "starred": [],
+          "tags": {},
+          "w": 768,
+          "h": 1344
+        }
+      ],
+      "widgets_values_named": {
+        "sizes_ui": {
+          "version": 1,
+          "sizes": [
+            [
+              1024,
+              1024
+            ],
+            [
+              832,
+              1216
+            ],
+            [
+              896,
+              1152
+            ],
+            [
+              768,
+              1344
+            ],
+            [
+              1536,
+              640
+            ]
+          ],
+          "selected": 3,
+          "orientation": "portrait",
+          "snap": 0,
+          "accent": null,
+          "collapsed": false,
+          "starred": [],
+          "tags": {},
+          "w": 768,
+          "h": 1344
+        }
+      },
+      "color": "#6a5fd3",
+      "bgcolor": "#2f2d3e"
+    },
+    {
+      "id": 220,
+      "type": "ForgeSampler",
+      "pos": [
+        662.1764538080581,
+        -509.7175697485769
+      ],
+      "size": [
+        400,
+        438
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "aux_id": "huchukato/ComfyUI-ForgePack",
+        "ver": "c74dbe6cbf268d36073c518675e0a179785adf15",
+        "Node name for S&R": "ForgeSampler"
       },
       "inputs": [
         {
+          "name": "positive_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "positive_prompt"
+          },
+          "link": 471
+        },
+        {
+          "name": "negative_prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "negative_prompt"
+          },
+          "link": 472
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 478
+        },
+        {
+          "name": "latent",
+          "shape": 7,
+          "type": "LATENT",
+          "link": 462
+        },
+        {
+          "name": "lora_stack",
+          "shape": 7,
+          "type": "LORA_STACK",
+          "link": 463
+        },
+        {
           "name": "model",
+          "shape": 7,
           "type": "MODEL",
-          "link": 453
+          "link": 473
         },
         {
           "name": "clip",
           "shape": 7,
           "type": "CLIP",
-          "link": 454
+          "link": 474
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 475
         }
       ],
       "outputs": [
         {
-          "name": "MODEL",
-          "type": "MODEL",
+          "name": "image",
+          "type": "IMAGE",
           "links": [
-            455
+            486,
+            493
           ]
         },
         {
-          "name": "CLIP",
-          "type": "CLIP",
-          "links": [
-            456,
-            457
-          ]
-        },
-        {
-          "name": "triggers",
-          "type": "STRING",
+          "name": "latent",
+          "type": "LATENT",
           "links": null
+        },
+        {
+          "name": "pipe",
+          "type": "FORGE_PIPE",
+          "links": [
+            469,
+            470
+          ]
         }
       ],
       "widgets_values": [
-        {
-          "version": 1,
-          "loras": [
-            {
-              "id": "lde6b237b",
-              "name": "pimpmyanima_v2.safetensors",
-              "on": true,
-              "sm": 1,
-              "sc": 1,
-              "triggers": [],
-              "custom": [],
-              "at": true
-            }
-          ],
-          "sep": ", ",
-          "step": 0.05,
-          "defStrength": 1,
-          "linkStrength": true,
-          "civitai": true,
-          "thumbs": true,
-          "hideExt": true,
-          "accent": null,
-          "cacheMode": "last"
-        }
+        "pimpmypony_pmpReforged.safetensors",
+        "",
+        "",
+        832,
+        1216,
+        1,
+        30,
+        4,
+        "er_sde",
+        "simple",
+        1,
+        -1,
+        904273273262215,
+        "randomize"
       ],
       "widgets_values_named": {
-        "loras_ui": {
-          "version": 1,
-          "loras": [
-            {
-              "id": "lde6b237b",
-              "name": "pimpmyanima_v2.safetensors",
-              "on": true,
-              "sm": 1,
-              "sc": 1,
-              "triggers": [],
-              "custom": [],
-              "at": true
-            }
-          ],
-          "sep": ", ",
-          "step": 0.05,
-          "defStrength": 1,
-          "linkStrength": true,
-          "civitai": true,
-          "thumbs": true,
-          "hideExt": true,
-          "accent": null,
-          "cacheMode": "last"
+        "ckpt_name": "pimpmypony_pmpReforged.safetensors",
+        "positive_prompt": "",
+        "negative_prompt": "",
+        "width": 832,
+        "height": 1216,
+        "batch_size": 1,
+        "steps": 30,
+        "cfg": 4,
+        "sampler_name": "er_sde",
+        "scheduler": "simple",
+        "denoise": 1,
+        "clip_skip": -1,
+        "seed": 904273273262215,
+        "control_after_generate": "randomize"
+      },
+      "color": "#6a5fd3",
+      "bgcolor": "#2f2d3e"
+    },
+    {
+      "id": 221,
+      "type": "ForgeLoRAStack",
+      "pos": [
+        403.1197011754614,
+        -15.173106235934256
+      ],
+      "size": [
+        659.0567526325967,
+        130
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "aux_id": "huchukato/ComfyUI-ForgePack",
+        "ver": "c74dbe6cbf268d36073c518675e0a179785adf15",
+        "Node name for S&R": "ForgeLoRAStack",
+        "fxLoraStack": "[{\"name\":\"pimpmyanima_v2.safetensors\",\"strength\":1,\"on\":true}]"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "lora_stack",
+          "type": "LORA_STACK",
+          "links": [
+            463
+          ]
         }
+      ],
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "loras_ui": ""
       },
       "color": "#1d1d1d",
       "bgcolor": "#2a2a2a"
@@ -1286,31 +1149,103 @@
   ],
   "links": [
     [
-      423,
-      206,
-      0,
-      207,
-      0,
-      "IMAGE"
+      462,
+      219,
+      2,
+      220,
+      3,
+      "LATENT"
     ],
     [
-      425,
-      206,
+      463,
+      221,
       0,
-      173,
-      0,
-      "IMAGE"
+      220,
+      4,
+      "LORA_STACK"
     ],
     [
-      431,
-      207,
-      0,
-      173,
+      469,
+      220,
+      2,
+      206,
       1,
+      "FORGE_PIPE"
+    ],
+    [
+      470,
+      220,
+      2,
+      207,
+      1,
+      "FORGE_PIPE"
+    ],
+    [
+      471,
+      210,
+      0,
+      220,
+      0,
+      "STRING"
+    ],
+    [
+      472,
+      210,
+      1,
+      220,
+      1,
+      "STRING"
+    ],
+    [
+      473,
+      211,
+      0,
+      220,
+      5,
+      "MODEL"
+    ],
+    [
+      474,
+      212,
+      0,
+      220,
+      6,
+      "CLIP"
+    ],
+    [
+      475,
+      213,
+      0,
+      220,
+      7,
+      "VAE"
+    ],
+    [
+      478,
+      198,
+      0,
+      220,
+      2,
+      "INT"
+    ],
+    [
+      486,
+      220,
+      0,
+      206,
+      0,
       "IMAGE"
     ],
     [
-      433,
+      493,
+      220,
+      0,
+      176,
+      0,
+      "IMAGE"
+    ],
+    [
+      494,
       206,
       0,
       176,
@@ -1318,108 +1253,36 @@
       "IMAGE"
     ],
     [
-      445,
-      197,
-      2,
-      214,
-      3,
-      "LATENT"
+      495,
+      206,
+      0,
+      173,
+      0,
+      "IMAGE"
     ],
     [
-      446,
-      214,
+      496,
+      207,
       0,
-      217,
-      0,
-      "LATENT"
+      173,
+      1,
+      "IMAGE"
     ],
     [
-      447,
-      217,
+      497,
+      207,
       0,
       148,
       0,
       "IMAGE"
     ],
     [
-      448,
-      210,
+      498,
+      206,
       0,
-      216,
+      207,
       0,
-      "STRING"
-    ],
-    [
-      449,
-      210,
-      1,
-      215,
-      0,
-      "STRING"
-    ],
-    [
-      450,
-      216,
-      0,
-      214,
-      1,
-      "CONDITIONING"
-    ],
-    [
-      451,
-      215,
-      0,
-      214,
-      2,
-      "CONDITIONING"
-    ],
-    [
-      452,
-      213,
-      0,
-      217,
-      1,
-      "VAE"
-    ],
-    [
-      453,
-      211,
-      0,
-      218,
-      0,
-      "MODEL"
-    ],
-    [
-      454,
-      212,
-      0,
-      218,
-      1,
-      "CLIP"
-    ],
-    [
-      455,
-      218,
-      0,
-      214,
-      0,
-      "MODEL"
-    ],
-    [
-      456,
-      218,
-      1,
-      216,
-      1,
-      "CLIP"
-    ],
-    [
-      457,
-      218,
-      1,
-      215,
-      1,
-      "CLIP"
+      "IMAGE"
     ]
   ],
   "groups": [],
@@ -1438,10 +1301,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 0.6830134553650709,
+      "scale": 0.6209213230591557,
       "offset": [
-        1062.5366753870385,
-        957.8269175640594
+        1625.103131281092,
+        833.9448602074015
       ]
     },
     "pixaromaGroups": [
@@ -1474,10 +1337,10 @@
       {
         "id": "pg_my3xg22g_2_c1k6",
         "title": "Preview",
-        "x": -38.47036363281268,
-        "y": 144.48152657031267,
-        "w": 1100.098805216341,
-        "h": 809.8406834155471,
+        "x": -37.99186436585569,
+        "y": 215.27408907031258,
+        "w": 1100.109032511884,
+        "h": 750.7085937703682,
         "titleColor": "#6a3fcf",
         "bodyColor": "#2f283e",
         "titleAlpha": 0.92,
