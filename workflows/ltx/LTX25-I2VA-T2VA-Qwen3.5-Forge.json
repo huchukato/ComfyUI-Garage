@@ -1,8 +1,8 @@
 {
   "id": "07824bbb-6672-4bb0-ac36-4313a519e35b",
   "revision": 0,
-  "last_node_id": 723,
-  "last_link_id": 912,
+  "last_node_id": 728,
+  "last_link_id": 929,
   "nodes": [
     {
       "id": 401,
@@ -106,7 +106,7 @@
         "ver": "54da99b8925a0d478c327cca012bea5ce49a71ab",
         "Node name for S&R": "PixaromaRunTimer",
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "runTimerLastMs": 113714.79999999702
+        "runTimerLastMs": 67052.70000001788
       },
       "inputs": [],
       "outputs": [],
@@ -183,15 +183,15 @@
       "id": 710,
       "type": "ComfyUI-PerfectVideoResolution",
       "pos": [
-        1452.331416666661,
-        6401.372003208124
+        1449.9401796259317,
+        6403.9811082124725
       ],
       "size": [
         320,
         445
       ],
       "flags": {},
-      "order": 6,
+      "order": 9,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-PerfectVideoResolution",
@@ -203,6 +203,11 @@
         {
           "name": "image1",
           "shape": 7,
+          "type": "IMAGE",
+          "link": 925
+        },
+        {
+          "name": "image2",
           "type": "IMAGE",
           "link": null
         },
@@ -236,13 +241,21 @@
         {
           "name": "IMAGE1",
           "type": "IMAGE",
-          "links": []
+          "links": [
+            926,
+            927
+          ]
+        },
+        {
+          "name": "IMAGE2",
+          "type": "IMAGE",
+          "links": null
         }
       ],
       "widgets_values": [
         "LTX",
         "9:16",
-        "Full HD Output — 1088×1920",
+        "Native — 768×1344",
         16,
         false,
         "lanczos",
@@ -254,7 +267,7 @@
       "widgets_values_named": {
         "model": "LTX",
         "aspect_ratio": "9:16",
-        "resolution": "Full HD Output — 1088×1920",
+        "resolution": "Native — 768×1344",
         "divisible_by": 16,
         "upscale": false,
         "upscale_method": "lanczos",
@@ -278,7 +291,7 @@
         86
       ],
       "flags": {},
-      "order": 7,
+      "order": 6,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -328,7 +341,7 @@
         141
       ],
       "flags": {},
-      "order": 8,
+      "order": 7,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -411,97 +424,6 @@
       "bgcolor": "#36313f"
     },
     {
-      "id": 713,
-      "type": "QwenVL_Unified",
-      "pos": [
-        1804.6726184509912,
-        6389.21101688
-      ],
-      "size": [
-        550,
-        542
-      ],
-      "flags": {},
-      "order": 10,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "ComfyUI-QwenVL-Mod",
-        "ver": "ba86d649a0714eaa747938d4ef51d0a5a10182a0",
-        "Node name for S&R": "QwenVL_Unified",
-        "aux_id": "huchukato/ComfyUI-QwenVL-Mod",
-        "fxThemeColors": "#4D4091|#1A1632"
-      },
-      "inputs": [
-        {
-          "name": "image",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": 911
-        },
-        {
-          "name": "image2",
-          "type": "IMAGE",
-          "link": null
-        },
-        {
-          "name": "video",
-          "shape": 7,
-          "type": "IMAGE",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "prompt",
-          "type": "STRING",
-          "links": [
-            896
-          ]
-        },
-        {
-          "name": "duration",
-          "type": "FLOAT",
-          "links": [
-            895
-          ]
-        }
-      ],
-      "widgets_values": [
-        "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
-        "LTX › NSFW I2V",
-        "None",
-        "None",
-        "__ltx/style/matchimg__, She locks eyes with the camera and smirks, stepping closer with slow confidence. In a playful, teasing voice she says: \"You're really just gonna stand there and stare?\" She laughs softly, then leans in and whispers: \"Good. Keep looking.\" Upbeat city-pop plays in the background, bright synths over a bouncy bass line, while distant traffic and footsteps echo through the alley. The camera slowly dollies in as sunlight shifts across the wall behind her.",
-        8192,
-        false,
-        2298457368,
-        "randomize",
-        false,
-        false,
-        16,
-        "10s",
-        ""
-      ],
-      "widgets_values_named": {
-        "model_name": "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
-        "preset_prompt": "LTX › NSFW I2V",
-        "camera_tag": "None",
-        "style_tag": "None",
-        "prompt": "__ltx/style/matchimg__, She locks eyes with the camera and smirks, stepping closer with slow confidence. In a playful, teasing voice she says: \"You're really just gonna stand there and stare?\" She laughs softly, then leans in and whispers: \"Good. Keep looking.\" Upbeat city-pop plays in the background, bright synths over a bouncy bass line, while distant traffic and footsteps echo through the alley. The camera slowly dollies in as sunlight shifts across the wall behind her.",
-        "max_tokens": 8192,
-        "keep_model_loaded": false,
-        "seed": 2298457368,
-        "control_after_generate": "randomize",
-        "keep_last_prompt": false,
-        "passthrough": false,
-        "frame_count": 16,
-        "duration": "10s",
-        "forge_face": ""
-      },
-      "color": "#342b63",
-      "bgcolor": "#10101b"
-    },
-    {
       "id": 714,
       "type": "LTXPreviewOverride",
       "pos": [
@@ -568,11 +490,11 @@
       "id": 715,
       "type": "ForgeEnhance",
       "pos": [
-        2402.7529631537373,
-        7086.962004543989
+        2387.6013755160993,
+        7098.114493997115
       ],
       "size": [
-        480,
+        489.15158763763793,
         320
       ],
       "flags": {},
@@ -597,8 +519,8 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            864,
-            865
+            865,
+            923
           ]
         }
       ],
@@ -607,7 +529,7 @@
         "relayvsr_x2_lightx2v_int8_convrot.safetensors",
         "relayvsr_flash_vae_x2_fp32.safetensors",
         1,
-        1098349520468104,
+        317837194151565,
         "randomize",
         "rife_v4.26.safetensors",
         2,
@@ -618,85 +540,11 @@
         "upscale_model": "relayvsr_x2_lightx2v_int8_convrot.safetensors",
         "upscale_vae": "relayvsr_flash_vae_x2_fp32.safetensors",
         "detail": 1,
-        "seed": 1098349520468104,
+        "seed": 317837194151565,
         "control_after_generate": "randomize",
         "rife_model": "rife_v4.26.safetensors",
         "multiplier": 2,
         "multiplier_list": ""
-      },
-      "color": "#6a3fcf",
-      "bgcolor": "#2f283e"
-    },
-    {
-      "id": 716,
-      "type": "PixaromaSaveVideo",
-      "pos": [
-        2939.3051409001832,
-        6440
-      ],
-      "size": [
-        474,
-        950
-      ],
-      "flags": {},
-      "order": 13,
-      "mode": 0,
-      "properties": {
-        "cnr_id": "ComfyUI-Pixaroma",
-        "ver": "f1de92aa856cd050afcae1d8f5693a0c6248134c",
-        "Node name for S&R": "PixaromaSaveVideo",
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "saveVideoState": "{\"version\":1,\"folder\":\"LTX25\",\"pattern\":\"LTX25_FL2VA_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
-        "pixSvLastRun": {
-          "filename": "LTX25_FL2VA_2026-12-30_005.mp4",
-          "subfolder": "LTX25",
-          "type": "output",
-          "token": "",
-          "status": {
-            "saved": 1,
-            "folder": "/workspace/runpod-slim/ComfyUI/output/LTX25",
-            "w": 1088,
-            "h": 1920,
-            "frames": 249,
-            "fps": 25,
-            "duration": 9.96,
-            "format": "mp4",
-            "depth": "8-bit",
-            "crf": 19,
-            "inside_output": true,
-            "saved_to_disk": true,
-            "encoder": "NVIDIA"
-          }
-        }
-      },
-      "inputs": [
-        {
-          "name": "video_frames",
-          "type": "IMAGE",
-          "link": 864
-        },
-        {
-          "name": "audio",
-          "shape": 7,
-          "type": "AUDIO",
-          "link": 900
-        },
-        {
-          "name": "name",
-          "shape": 7,
-          "type": "STRING",
-          "link": null
-        }
-      ],
-      "outputs": [],
-      "title": "25FPS",
-      "widgets_values": [
-        25,
-        ""
-      ],
-      "widgets_values_named": {
-        "fps": 25,
-        "pixaroma_save_video": ""
       },
       "color": "#6a3fcf",
       "bgcolor": "#2f283e"
@@ -713,14 +561,14 @@
         940
       ],
       "flags": {},
-      "order": 14,
+      "order": 13,
       "mode": 4,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
         "ver": "f1de92aa856cd050afcae1d8f5693a0c6248134c",
         "Node name for S&R": "PixaromaSaveVideo",
         "aux_id": "pixaroma/ComfyUI-Pixaroma",
-        "saveVideoState": "{\"version\":1,\"folder\":\"LTX25\",\"pattern\":\"LTX25_FL2VA_50FPS_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"nvidia\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
+        "saveVideoState": "{\"version\":1,\"folder\":\"LTX25\",\"pattern\":\"LTX25_FL2VA_50FPS_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"cpu\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
         "pixSvLastRun": {
           "filename": "LTX25_FL2VA_50FPS_2026-12-27_003.mp4",
           "subfolder": "LTX25",
@@ -787,7 +635,7 @@
         1000
       ],
       "flags": {},
-      "order": 9,
+      "order": 8,
       "mode": 0,
       "properties": {
         "cnr_id": "ComfyUI-Pixaroma",
@@ -801,8 +649,7 @@
           "name": "image",
           "type": "IMAGE",
           "links": [
-            911,
-            912
+            925
           ]
         },
         {
@@ -813,12 +660,12 @@
       ],
       "title": "Load Image",
       "widgets_values": [
-        "001.jpg",
+        "ANIMA_DET_2026-12-31_002.jpg",
         "image",
         ""
       ],
       "widgets_values_named": {
-        "image": "001.jpg",
+        "image": "ANIMA_DET_2026-12-31_002.jpg",
         "upload": "image",
         "pixaroma_load_image_mini_ui": ""
       },
@@ -829,15 +676,15 @@
       "id": 721,
       "type": "ae54a6ee-de0b-48af-9000-7469608af2a8",
       "pos": [
-        1818.448853972699,
-        7030.114493997115
+        1808.6462385392997,
+        7038.114493997115
       ],
       "size": [
-        538.1866718750002,
-        368
+        540.3088984375004,
+        380
       ],
       "flags": {},
-      "order": 15,
+      "order": 14,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -849,7 +696,7 @@
           "label": "first_frame",
           "name": "input",
           "type": "IMAGE,MASK",
-          "link": 912
+          "link": 927
         },
         {
           "name": "model",
@@ -889,7 +736,7 @@
           "widget": {
             "name": "value"
           },
-          "link": 896
+          "link": 921
         },
         {
           "label": "Switch To Text To Video",
@@ -925,7 +772,7 @@
           "widget": {
             "name": "value_1"
           },
-          "link": 895
+          "link": 922
         }
       ],
       "outputs": [
@@ -940,8 +787,8 @@
           "name": "Audio",
           "type": "AUDIO",
           "links": [
-            900,
-            901
+            901,
+            924
           ]
         },
         {
@@ -958,8 +805,9 @@
         690123432634415,
         "",
         false,
-        25,
+        24,
         "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+        "gemma4-12b-uncensored-heretic-ltx2.5-comfy-int8-convrot.safetensors",
         "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
         5,
         "LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors",
@@ -971,8 +819,9 @@
         "noise_seed": 690123432634415,
         "value": "",
         "value_6": false,
-        "value_5": 25,
+        "value_5": 24,
         "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+        "clip_name": "gemma4-12b-uncensored-heretic-ltx2.5-comfy-int8-convrot.safetensors",
         "model_name": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
         "value_1": 5,
         "lora_name": "LTX_10Eros-v15_LoRA_fro99-avgrank103.safetensors",
@@ -980,17 +829,172 @@
       },
       "color": "#6a3fcf",
       "bgcolor": "#2f283e"
+    },
+    {
+      "id": 727,
+      "type": "QwenVL_Unified",
+      "pos": [
+        1809.981854854591,
+        6396.434341632232
+      ],
+      "size": [
+        550,
+        595
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-QwenVL-Mod",
+        "ver": "37fe39a44bed789d0ea8c497a2ec69400c0e9fc3",
+        "Node name for S&R": "QwenVL_Unified",
+        "fxThemeColors": "#4D4091|#1A1632"
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 926
+        },
+        {
+          "name": "image2",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "video",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            921
+          ]
+        },
+        {
+          "name": "duration",
+          "type": "FLOAT",
+          "links": [
+            922
+          ]
+        }
+      ],
+      "widgets_values": [
+        "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
+        "LTX › NSFW I2V",
+        "None",
+        "None",
+        "__pmp/rndm/scene/solo/brst__",
+        8192,
+        false,
+        2112574,
+        "randomize",
+        false,
+        false,
+        16,
+        "10s",
+        ""
+      ],
+      "widgets_values_named": {
+        "model_name": "GGUF: qwen35-9b-heretic-forge-Q6_K.gguf",
+        "preset_prompt": "LTX › NSFW I2V",
+        "camera_tag": "None",
+        "style_tag": "None",
+        "prompt": "__pmp/rndm/scene/solo/brst__",
+        "max_tokens": 8192,
+        "keep_model_loaded": false,
+        "seed": 2112574,
+        "control_after_generate": "randomize",
+        "keep_last_prompt": false,
+        "passthrough": false,
+        "frame_count": 16,
+        "duration": "10s",
+        "forge_face": ""
+      },
+      "color": "#342b63",
+      "bgcolor": "#10101b"
+    },
+    {
+      "id": 728,
+      "type": "PixaromaSaveVideo",
+      "pos": [
+        2945.3051409001837,
+        6446.028738801999
+      ],
+      "size": [
+        474,
+        926.5699218749996
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "properties": {
+        "cnr_id": "ComfyUI-Pixaroma",
+        "ver": "f1de92aa856cd050afcae1d8f5693a0c6248134c",
+        "Node name for S&R": "PixaromaSaveVideo",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "saveVideoState": "{\"version\":1,\"folder\":\"LTX25\",\"pattern\":\"LTX25_FL2VA_%date:yyyy-MM-dd%_%counter%\",\"format\":\"mp4\",\"quality\":75,\"rateMode\":\"quality\",\"bitrateMbps\":20,\"encoder\":\"cpu\",\"bitDepth\":10,\"trimToAudio\":false,\"audioFadeMs\":0,\"embedWorkflow\":true,\"civitaiMeta\":true,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"showOpen\":true,\"showDownload\":true,\"showFolder\":true,\"showMp4\":true,\"showMp4Hq\":true}",
+        "pixSvLastRun": {
+          "filename": "LTX25_FL2VA_2026-12-31_007.mp4",
+          "subfolder": "LTX25",
+          "type": "output",
+          "token": "",
+          "status": {
+            "saved": 1,
+            "folder": "/workspace/runpod-slim/ComfyUI/output/LTX25",
+            "w": 768,
+            "h": 1344,
+            "frames": 241,
+            "fps": 24,
+            "duration": 10.04,
+            "format": "mp4",
+            "depth": "8-bit",
+            "crf": 19,
+            "inside_output": true,
+            "saved_to_disk": true
+          }
+        }
+      },
+      "inputs": [
+        {
+          "name": "video_frames",
+          "type": "IMAGE",
+          "link": 923
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 924
+        },
+        {
+          "name": "name",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "title": "25FPS",
+      "widgets_values": [
+        24,
+        ""
+      ],
+      "widgets_values_named": {
+        "fps": 24,
+        "pixaroma_save_video": ""
+      },
+      "color": "#6a3fcf",
+      "bgcolor": "#2f283e"
     }
   ],
   "links": [
-    [
-      864,
-      715,
-      0,
-      716,
-      0,
-      "IMAGE"
-    ],
     [
       865,
       715,
@@ -1016,20 +1020,52 @@
       "IMAGE"
     ],
     [
-      900,
-      721,
-      1,
-      716,
-      1,
-      "AUDIO"
-    ],
-    [
       901,
       721,
       1,
       717,
       1,
       "AUDIO"
+    ],
+    [
+      923,
+      715,
+      0,
+      728,
+      0,
+      "IMAGE"
+    ],
+    [
+      924,
+      721,
+      1,
+      728,
+      1,
+      "AUDIO"
+    ],
+    [
+      925,
+      718,
+      0,
+      710,
+      0,
+      "IMAGE"
+    ],
+    [
+      926,
+      710,
+      3,
+      727,
+      0,
+      "IMAGE"
+    ],
+    [
+      927,
+      710,
+      3,
+      721,
+      0,
+      "IMAGE"
     ],
     [
       892,
@@ -1064,36 +1100,20 @@
       "INT"
     ],
     [
-      896,
-      713,
+      921,
+      727,
       0,
       721,
       5,
       "STRING"
     ],
     [
-      895,
-      713,
+      922,
+      727,
       1,
       721,
       9,
       "FLOAT"
-    ],
-    [
-      911,
-      718,
-      0,
-      713,
-      0,
-      "IMAGE"
-    ],
-    [
-      912,
-      718,
-      0,
-      721,
-      0,
-      "IMAGE"
     ]
   ],
   "groups": [
@@ -1115,8 +1135,8 @@
       "bounding": [
         2929.3051409001837,
         6370,
-        490,
-        1030
+        505.33984375,
+        1023.9811082124725
       ],
       "color": "#9b8ad5",
       "flags": {}
@@ -1141,8 +1161,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 36,
-          "lastNodeId": 723,
-          "lastLinkId": 912,
+          "lastNodeId": 728,
+          "lastLinkId": 929,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1176,8 +1196,8 @@
             ],
             "label": "first_frame",
             "pos": [
-              -455.33595261580575,
-              6489.999976170377
+              -455.33592626610346,
+              6490.000003328561
             ]
           },
           {
@@ -1189,8 +1209,8 @@
               893
             ],
             "pos": [
-              -455.33595261580575,
-              6510.000003912326
+              -455.33592626610346,
+              6510.000010124376
             ]
           },
           {
@@ -1202,8 +1222,8 @@
             ],
             "label": "width",
             "pos": [
-              -455.33595261580575,
-              6529.999966211728
+              -455.33592626610346,
+              6530.000003189873
             ]
           },
           {
@@ -1215,8 +1235,8 @@
             ],
             "label": "height",
             "pos": [
-              -455.33595261580575,
-              6549.999993953677
+              -455.33592626610346,
+              6550.000009985685
             ]
           },
           {
@@ -1227,8 +1247,8 @@
               850
             ],
             "pos": [
-              -455.33595261580575,
-              6570.000021695627
+              -455.33592626610346,
+              6570.000016781501
             ]
           },
           {
@@ -1240,8 +1260,8 @@
             ],
             "label": "prompt",
             "pos": [
-              -455.33595261580575,
-              6589.999983995029
+              -455.33592626610346,
+              6589.999996116678
             ]
           },
           {
@@ -1253,8 +1273,8 @@
             ],
             "label": "Switch To Text To Video",
             "pos": [
-              -455.33595261580575,
-              6613.99999110835
+              -455.33592626610346,
+              6614.000015255909
             ]
           },
           {
@@ -1266,8 +1286,8 @@
             ],
             "label": "frame_rate",
             "pos": [
-              -455.33595261580575,
-              6641.999977593041
+              -455.33592626610346,
+              6642.000005547603
             ]
           },
           {
@@ -1278,8 +1298,20 @@
               777
             ],
             "pos": [
-              -455.33595261580575,
-              6669.999996799005
+              -455.33592626610346,
+              6670.000023299933
+            ]
+          },
+          {
+            "id": "7e647247-bc98-4dd3-9022-6b13248e6a41",
+            "name": "clip_name",
+            "type": "COMBO",
+            "linkIds": [
+              929
+            ],
+            "pos": [
+              -455.33592626610346,
+              6698.000013591628
             ]
           },
           {
@@ -1291,8 +1323,8 @@
             ],
             "label": "upscale_model",
             "pos": [
-              -455.33595261580575,
-              6698.00001600497
+              -455.33592626610346,
+              6726.000003883322
             ]
           },
           {
@@ -1304,8 +1336,8 @@
             ],
             "label": "duration",
             "pos": [
-              -455.33595261580575,
-              6722.000023118291
+              -455.33592626610346,
+              6750.000023022553
             ]
           },
           {
@@ -1316,8 +1348,8 @@
               905
             ],
             "pos": [
-              -455.33595261580575,
-              6746.000030231611
+              -455.33592626610346,
+              6774.000042161784
             ]
           },
           {
@@ -1328,8 +1360,8 @@
               906
             ],
             "pos": [
-              -455.33595261580575,
-              6774.0000167163025
+              -455.33592626610346,
+              6802.000032453479
             ]
           }
         ],
@@ -1343,7 +1375,7 @@
             ],
             "pos": [
               5540,
-              6525.999977504123
+              6526.000000858145
             ]
           },
           {
@@ -1355,7 +1387,7 @@
             ],
             "pos": [
               5540,
-              6546.000006135239
+              6546.000006007013
             ]
           },
           {
@@ -1363,11 +1395,11 @@
             "name": "model",
             "type": "MODEL",
             "linkIds": [
-              885
+              928
             ],
             "pos": [
               5540,
-              6566.00000204508
+              6565.999983695249
             ]
           }
         ],
@@ -1759,7 +1791,17 @@
                 }
               ]
             },
-            "inputs": [],
+            "inputs": [
+              {
+                "localized_name": "clip_name",
+                "name": "clip_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name"
+                },
+                "link": 929
+              }
+            ],
             "outputs": [
               {
                 "localized_name": "CLIP",
@@ -3054,7 +3096,7 @@
             ],
             "size": [
               225,
-              94
+              116
             ],
             "flags": {
               "collapsed": true
@@ -3866,7 +3908,7 @@
                 "name": "MODEL",
                 "type": "MODEL",
                 "links": [
-                  862
+                  928
                 ]
               }
             ],
@@ -3986,50 +4028,6 @@
             ],
             "widgets_values_named": {
               "value": 5
-            }
-          },
-          {
-            "id": 720,
-            "type": "ModelAttentionBackend",
-            "pos": [
-              1343.2738532265585,
-              5896.140407794208
-            ],
-            "size": [
-              326.9693359375,
-              58
-            ],
-            "flags": {},
-            "order": 41,
-            "mode": 0,
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.50.0",
-              "Node name for S&R": "ModelAttentionBackend"
-            },
-            "inputs": [
-              {
-                "localized_name": "model",
-                "name": "model",
-                "type": "MODEL",
-                "link": 862
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "model",
-                "name": "model",
-                "type": "MODEL",
-                "links": [
-                  885
-                ]
-              }
-            ],
-            "widgets_values": [
-              "comfy kitchen attention"
-            ],
-            "widgets_values_named": {
-              "attention": "comfy kitchen attention"
             }
           }
         ],
@@ -4513,22 +4511,6 @@
             "type": "AUDIO"
           },
           {
-            "id": 862,
-            "origin_id": 416,
-            "origin_slot": 0,
-            "target_id": 720,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 885,
-            "origin_id": 720,
-            "origin_slot": 0,
-            "target_id": -20,
-            "target_slot": 2,
-            "type": "MODEL"
-          },
-          {
             "id": 731,
             "origin_id": 387,
             "origin_slot": 0,
@@ -4559,6 +4541,14 @@
             "target_id": 349,
             "target_slot": 3,
             "type": "BOOLEAN"
+          },
+          {
+            "id": 928,
+            "origin_id": 416,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 2,
+            "type": "MODEL"
           },
           {
             "id": 687,
@@ -4681,9 +4671,17 @@
             "type": "COMBO"
           },
           {
-            "id": 781,
+            "id": 929,
             "origin_id": -10,
             "origin_slot": 9,
+            "target_id": 387,
+            "target_slot": 0,
+            "type": "COMBO"
+          },
+          {
+            "id": 781,
+            "origin_id": -10,
+            "origin_slot": 10,
             "target_id": 371,
             "target_slot": 0,
             "type": "COMBO"
@@ -4691,7 +4689,7 @@
           {
             "id": 859,
             "origin_id": -10,
-            "origin_slot": 10,
+            "origin_slot": 11,
             "target_id": 709,
             "target_slot": 0,
             "type": "FLOAT"
@@ -4699,7 +4697,7 @@
           {
             "id": 905,
             "origin_id": -10,
-            "origin_slot": 11,
+            "origin_slot": 12,
             "target_id": 416,
             "target_slot": 1,
             "type": "COMBO"
@@ -4707,7 +4705,7 @@
           {
             "id": 906,
             "origin_id": -10,
-            "origin_slot": 12,
+            "origin_slot": 13,
             "target_id": 416,
             "target_slot": 2,
             "type": "FLOAT"
@@ -5121,10 +5119,10 @@
     "VHS_KeepIntermediate": true,
     "ue_links": [],
     "ds": {
-      "scale": 1.1,
+      "scale": 0.7513148009015777,
       "offset": [
-        -966.6384550377237,
-        -6328.121270750421
+        -318.0844591587936,
+        -5997.537047246541
       ]
     }
   },
