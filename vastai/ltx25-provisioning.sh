@@ -35,9 +35,9 @@ NODES=(
 )
 
 WORKFLOWS=(
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-I2VA-T2VA-Qwen3.5-Forge.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-FL2VA-Qwen3.5-Forge.json"
-    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx/LTX25-Director-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx25/LTX25-I2VA-T2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx25/LTX25-FL2VA-Qwen3.5-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/ltx25/LTX25-Director-Qwen3.5-Forge.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/pony/PimpMyPony-HiResFix-Detailer-Forge.json"
 )
 
