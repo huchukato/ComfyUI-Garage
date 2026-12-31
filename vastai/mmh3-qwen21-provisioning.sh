@@ -8,6 +8,7 @@ COMFYUI_DIR=${WORKSPACE}/ComfyUI
 
 APT_PACKAGES=(
     "aria2"
+    "ffmpeg"
 )
 
 # Latest llama-cpp-python wheel for the pod CUDA (pinned fallback if GitHub is unreachable)
@@ -33,6 +34,7 @@ NODES=(
     "https://github.com/huchukato/ComfyUI-GalleryPro"
     "https://github.com/huchukato/ComfyUI-MiniMaxH3-Director-Enhanced"
     "https://github.com/huchukato/ComfyUI-CharSheet"
+    "https://github.com/akatz-ai/h3-relay"
 )
 
 WORKFLOWS=(
@@ -43,6 +45,7 @@ WORKFLOWS=(
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Director-Legacy-Qwen3.5-Forge.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Director-NG-R2VA-Qwen3.5-Forge.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-CharSheet-Turnaround-Forge.json"
+    "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax/MiniMaxH3-Character-Swap-Relay-V2.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax-image/MiniMaxH3-Image-Txt2Img-Qwen3.5-Forge.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/minimax-image/MiniMaxH3-Image-Edit-Qwen3.5-Forge.json"
     "https://github.com/huchukato/ComfyUI-Garage/raw/master/workflows/qwen21/QwenImage21-Turbo-T2I-Wildcards-Qwen3.5.json"
@@ -91,6 +94,8 @@ LARGE_MODELS=(
     # ── Singularity fusion (T2V/I2V/R2V/V2V in un unet solo) — sostituisce ref2va nativo ──
     "diffusion_models|PRISM_DMAD_PDMD_int8.safetensors|https://huggingface.co/OliviaRossi/Minimax-h3_Singularity-x-10Eros-Max_PRISM/resolve/main/PRISM_DMAD_PDMD_int8.safetensors|19000000000"
     "diffusion_models|relayvsr_x2_lightx2v_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/RelayVSR/resolve/main/diffusion_models/relayvsr_x2_lightx2v_int8_convrot.safetensors|5163295248"
+    # ── Ref2VA DiT (Character-Swap-Relay workflow) ──
+    "diffusion_models|minimax_h3_ref2va_pruned_int8_convrot.safetensors|https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors|20970379616"
     # ── Full H3 conditioning TE: Ultra Heretic INT8 ConvRot (uncensored, ethanfel) ──
     "text_encoders|qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors|https://huggingface.co/Momoking/Qwen3-VL-32B-Heretic-MiniMax-H3-NVFP4/resolve/main/qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors|15000000000"
     # ── ForgeEnhance: RelayVSR flash VAE + RIFE interpolation ──
@@ -101,6 +106,9 @@ LARGE_MODELS=(
     "checkpoints|pimpmypony_pmpReforged.safetensors|https://huggingface.co/huchukato/garage/resolve/main/checkpoints/pmp/pimpmypony_pmpReforged.safetensors|7105359768"
     # ── BiRefNet background removal (CharSheet workflow input prep) ──
     "background_removal|birefnet_v2_dis5k_bf16.safetensors|https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/main/background_removal/birefnet_v2_dis5k_bf16.safetensors|600000000"
+    # ── LoRA: FL2V turbo + character swap (Char-Swap-Relay workflow) ──
+    "loras|minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors|https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors|1956193000"
+    "loras|h3_character_swap_v1.5.safetensors|https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA/resolve/main/h3_character_swap_v1.5.safetensors|155110792"
     # ── LLM/GGUF (QwenVL-Mod enhancer: Heretic Forge Q6_K + mmproj) ──
     "LLM/GGUF|qwen35-9b-heretic-forge-Q6_K.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/qwen35-9b-heretic-forge-Q6_K.gguf|8300000000"
     "LLM/GGUF|mmproj-BF16.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/mmproj-BF16.gguf|900000000"
