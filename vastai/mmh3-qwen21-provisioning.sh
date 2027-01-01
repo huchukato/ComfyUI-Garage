@@ -107,7 +107,6 @@ LARGE_MODELS=(
     # ── BiRefNet background removal (CharSheet workflow input prep) ──
     "background_removal|birefnet_v2_dis5k_bf16.safetensors|https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/main/background_removal/birefnet_v2_dis5k_bf16.safetensors|600000000"
     # ── LoRA: FL2V turbo + character swap (Char-Swap-Relay workflow) ──
-    "loras|minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors|https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors|1956193000"
     "loras|h3_character_swap_v1.5.safetensors|https://huggingface.co/akatz-ai/MiniMax-H3-Character-Swap-LoRA/resolve/main/h3_character_swap_v1.5.safetensors|155110792"
     # ── LLM/GGUF (QwenVL-Mod enhancer: Heretic Forge Q6_K + mmproj) ──
     "LLM/GGUF|qwen35-9b-heretic-forge-Q6_K.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/qwen35-9b-heretic-forge-Q6_K.gguf|8300000000"

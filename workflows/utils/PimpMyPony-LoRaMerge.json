@@ -2,7 +2,7 @@
   "id": "bdb48fa3-70c0-4964-9d97-928530d3bd32",
   "revision": 0,
   "last_node_id": 141,
-  "last_link_id": 286,
+  "last_link_id": 288,
   "nodes": [
     {
       "id": 36,
@@ -16,7 +16,7 @@
         98
       ],
       "flags": {},
-      "order": 16,
+      "order": 14,
       "mode": 2,
       "properties": {
         "cnr_id": "comfy-core",
@@ -117,7 +117,7 @@
         90
       ],
       "flags": {},
-      "order": 10,
+      "order": 8,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -162,7 +162,7 @@
         398.96492488723027
       ],
       "flags": {},
-      "order": 15,
+      "order": 13,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -222,25 +222,22 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            248,
-            258
+            258,
+            287,
+            288
           ]
         },
         {
           "label": "POS",
           "name": "CONDITIONING",
           "type": "CONDITIONING",
-          "links": [
-            255
-          ]
+          "links": []
         },
         {
           "label": "NEG",
           "name": "CONDITIONING_1",
           "type": "CONDITIONING",
-          "links": [
-            256
-          ]
+          "links": []
         }
       ],
       "widgets_values": [
@@ -248,7 +245,7 @@
         "",
         514115615484717,
         30,
-        5.000000000000007,
+        5,
         "dpmpp_2m_sde",
         "karras"
       ],
@@ -257,7 +254,7 @@
         "text_1": "",
         "seed": 514115615484717,
         "steps": 30,
-        "cfg": 5.000000000000007,
+        "cfg": 5,
         "sampler_name": "dpmpp_2m_sde",
         "scheduler": "karras"
       },
@@ -276,13 +273,13 @@
         820
       ],
       "flags": {},
-      "order": 18,
+      "order": 15,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaSaveImage",
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "saveImageState": "{\"version\":1,\"folder\":\"PMP\",\"pattern\":\"FD_%date:yyyy-MM-dd%_%counter%\",\"format\":\"jpg\",\"quality\":100,\"embedWorkflow\":true,\"civitaiMeta\":false,\"saveOnRun\":true,\"dateStyle\":\"yyyy-MM-dd\",\"counterDigits\":3,\"folded\":true,\"hideBarWhenFolded\":false,\"webpLossless\":false,\"print300\":false,\"inputSubfolders\":false,\"showOpen\":true,\"showCopy\":true,\"showFolder\":true,\"showPng\":true,\"showJpg\":true,\"showWebp\":true}",
         "pixSiLastRun": {
           "ok": true,
@@ -290,12 +287,12 @@
           "folder": "/workspace/runpod-slim/ComfyUI/output/PMP",
           "entries": [
             {
-              "filename": "FD_2026-12-24_011.jpg",
+              "filename": "FD_2027-01-01_001.jpg",
               "subfolder": "PMP",
               "type": "output",
               "token": "",
               "path": "",
-              "bust": "1798093920302"
+              "bust": "1798774039592"
             }
           ],
           "n": 1,
@@ -307,7 +304,7 @@
         {
           "name": "images",
           "type": "IMAGE",
-          "link": 252
+          "link": 287
         },
         {
           "name": "name",
@@ -341,10 +338,10 @@
       "order": 1,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "105f485dc3cf345c3bf26ab9837c6c295276a883",
         "Node name for S&R": "PixaromaSeed",
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "seedState": "{\"seed\":6966003939327150,\"mode\":\"random\",\"compact\":true,\"digits\":16}"
       },
       "inputs": [],
@@ -393,10 +390,10 @@
       "order": 2,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaMonitor",
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "monitorState": {
           "version": 1,
           "layout": "bars",
@@ -448,11 +445,11 @@
       "order": 3,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaRunTimer",
-        "cnr_id": "ComfyUI-Pixaroma",
-        "runTimerLastMs": 10287.199999988079
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "runTimerLastMs": 16247.59999999404
       },
       "inputs": [],
       "outputs": [],
@@ -476,10 +473,10 @@
       "order": 4,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "cnr_id": "ComfyUI-Pixaroma"
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -501,22 +498,23 @@
       ],
       "size": [
         437,
-        820
+        395
       ],
       "flags": {},
       "order": 5,
       "mode": 0,
       "properties": {
-        "aux_id": "huchukato/ComfyUI-TagForge",
+        "cnr_id": "ComfyUI-TagForge",
         "ver": "90a258b2fe5680be5ced65cef15de68f5e9556a3",
         "Node name for S&R": "WildcardProcessor",
-        "cnr_id": "ComfyUI-TagForge",
+        "fxThemeColors": "#4D4091|#1A1632",
+        "aux_id": "huchukato/ComfyUI-TagForge",
         "__fxUserResized": true
       },
       "inputs": [],
       "outputs": [
         {
-          "name": "processed_text",
+          "name": "positive",
           "type": "STRING",
           "links": [
             210
@@ -531,11 +529,10 @@
         }
       ],
       "widgets_values": [
-        "__pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/attire__",
-        35573720311781,
-        "",
+        "MixedByErry, InCaseStyleZ, __pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/attire__",
+        686560315316721,
         "randomize",
-        "score_9, score_8_up, score_7_up, 1girl, suicide girl, platinum blone hair, tail on back hair, straight hair, grey eyes, narrowed eyes, dyed hair, heavy makeup, winged eyeliner, crop top, slim body, short, neck piercing, text tattoo, hand tattoo, large breasts, solo, very wide shot, from above, ruins, morning, iridescent lighting, underlighting, colored shadow, lace teddy, cupless bra, on back, arms above head, legs spread, looking at viewer",
+        "score_9, score_8_up, score_7_up, MixedByErry, InCaseStyleZ, 1girl, punk, green hair, twin braids, messy hair, amber eyes, half-closed eyes, pale skin, smudged eyeliner, black nail polish, torn clothes, athletic body, ear chain, dog tattoo, tramp stamp, large breasts, solo, portrait, dynamic angle, office, evening, radiant god rays, sidelighting, window shadow, corset, dress pull, standing, arms raised, wrists crossed above head, hip swayed",
         "populate",
         true,
         0.5,
@@ -543,16 +540,15 @@
         ""
       ],
       "widgets_values_named": {
-        "text": "__pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/attire__",
-        "seed": 35573720311781,
-        "forge_controls": "",
+        "text": "MixedByErry, InCaseStyleZ, __pmp/rndm/char/female-lb__, __pmp/rndm/scene/solo/attire__",
+        "seed": 686560315316721,
         "control_after_generate": "randomize",
-        "populated_text": "score_9, score_8_up, score_7_up, 1girl, suicide girl, platinum blone hair, tail on back hair, straight hair, grey eyes, narrowed eyes, dyed hair, heavy makeup, winged eyeliner, crop top, slim body, short, neck piercing, text tattoo, hand tattoo, large breasts, solo, very wide shot, from above, ruins, morning, iridescent lighting, underlighting, colored shadow, lace teddy, cupless bra, on back, arms above head, legs spread, looking at viewer",
+        "populated_text": "score_9, score_8_up, score_7_up, MixedByErry, InCaseStyleZ, 1girl, punk, green hair, twin braids, messy hair, amber eyes, half-closed eyes, pale skin, smudged eyeliner, black nail polish, torn clothes, athletic body, ear chain, dog tattoo, tramp stamp, large breasts, solo, portrait, dynamic angle, office, evening, radiant god rays, sidelighting, window shadow, corset, dress pull, standing, arms raised, wrists crossed above head, hip swayed",
         "mode": "populate",
         "deduplicate": true,
         "downvote_factor": 0.5,
         "base_model": "Pony",
-        "forge_settings": ""
+        "forge_face": ""
       },
       "color": "#7c5cff",
       "bgcolor": "#221c3f"
@@ -572,10 +568,10 @@
       "order": 6,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
         "Node name for S&R": "PixaromaSizes",
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "sizesState": "{\"version\":1,\"sizes\":[[1024,1024],[832,1216],[896,1152],[768,1344]],\"selected\":3,\"orientation\":\"portrait\",\"snap\":0,\"accent\":null,\"collapsed\":false,\"starred\":[],\"tags\":{},\"w\":768,\"h\":1344}"
       },
       "inputs": [],
@@ -677,14 +673,14 @@
         128
       ],
       "flags": {},
-      "order": 12,
+      "order": 10,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
         "Node name for S&R": "PixaromaLoraLoader",
-        "cnr_id": "ComfyUI-Pixaroma",
-        "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"l21b97040\",\"name\":\"pmp-enhanced-lora.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}"
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "loraLoaderState": "{\"version\":1,\"loras\":[{\"id\":\"l21b97040\",\"name\":\"InCaseStyleZ-MixedByErri-PONYXL-v1.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[],\"custom\":[],\"at\":true}],\"sep\":\", \",\"step\":0.05,\"defStrength\":1,\"linkStrength\":true,\"civitai\":true,\"thumbs\":true,\"hideExt\":true,\"accent\":null,\"cacheMode\":\"last\"}"
       },
       "inputs": [
         {
@@ -726,8 +722,8 @@
           "loras": [
             {
               "id": "l21b97040",
-              "name": "pmp-enhanced-lora.safetensors",
-              "on": false,
+              "name": "InCaseStyleZ-MixedByErri-PONYXL-v1.safetensors",
+              "on": true,
               "sm": 1,
               "sc": 1,
               "triggers": [],
@@ -752,8 +748,8 @@
           "loras": [
             {
               "id": "l21b97040",
-              "name": "pmp-enhanced-lora.safetensors",
-              "on": false,
+              "name": "InCaseStyleZ-MixedByErri-PONYXL-v1.safetensors",
+              "on": true,
               "sm": 1,
               "sc": 1,
               "triggers": [],
@@ -792,10 +788,10 @@
       "order": 7,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "94e3f5f8521dce9818835c4b78afb6ef79b658c0",
         "Node name for S&R": "PixaromaLabel",
-        "cnr_id": "ComfyUI-Pixaroma"
+        "aux_id": "pixaroma/ComfyUI-Pixaroma"
       },
       "inputs": [],
       "outputs": [],
@@ -820,7 +816,7 @@
         26
       ],
       "flags": {},
-      "order": 13,
+      "order": 11,
       "mode": 0,
       "properties": {
         "showOutputText": false,
@@ -839,8 +835,7 @@
           "type": "MODEL",
           "links": [
             231,
-            235,
-            249
+            235
           ]
         }
       ],
@@ -859,7 +854,7 @@
         26
       ],
       "flags": {},
-      "order": 14,
+      "order": 12,
       "mode": 0,
       "properties": {
         "showOutputText": false,
@@ -878,8 +873,7 @@
           "type": "CLIP",
           "links": [
             233,
-            234,
-            250
+            234
           ]
         }
       ],
@@ -898,7 +892,7 @@
         26
       ],
       "flags": {},
-      "order": 11,
+      "order": 9,
       "mode": 0,
       "properties": {
         "showOutputText": false,
@@ -917,282 +911,12 @@
           "type": "VAE",
           "links": [
             228,
-            229,
-            251
+            229
           ]
         }
       ],
       "color": "#d57b7b",
       "bgcolor": "#3f3131"
-    },
-    {
-      "id": 128,
-      "type": "FaceDetailer",
-      "pos": [
-        -268.92020414305705,
-        -653.7578936372303
-      ],
-      "size": [
-        403.4876102141402,
-        960
-      ],
-      "flags": {},
-      "order": 17,
-      "mode": 0,
-      "properties": {
-        "aux_id": "ltdrdata/ComfyUI-Impact-Pack",
-        "ver": "97a17a2362bac65fe701b60cd9c05b6fbc02d482",
-        "Node name for S&R": "FaceDetailer",
-        "cnr_id": "comfyui-impact-pack"
-      },
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 248
-        },
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 249
-        },
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 250
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 251
-        },
-        {
-          "name": "positive",
-          "type": "CONDITIONING",
-          "link": 255
-        },
-        {
-          "name": "negative",
-          "type": "CONDITIONING",
-          "link": 256
-        },
-        {
-          "name": "bbox_detector",
-          "type": "BBOX_DETECTOR",
-          "link": 246
-        },
-        {
-          "name": "sam_model_opt",
-          "shape": 7,
-          "type": "SAM_MODEL",
-          "link": 247
-        },
-        {
-          "name": "segm_detector_opt",
-          "shape": 7,
-          "type": "SEGM_DETECTOR",
-          "link": null
-        },
-        {
-          "name": "detailer_hook",
-          "shape": 7,
-          "type": "DETAILER_HOOK",
-          "link": null
-        },
-        {
-          "name": "scheduler_func_opt",
-          "shape": 7,
-          "type": "SCHEDULER_FUNC",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "links": [
-            252,
-            259
-          ]
-        },
-        {
-          "name": "cropped_refined",
-          "shape": 6,
-          "type": "IMAGE",
-          "links": null
-        },
-        {
-          "name": "cropped_enhanced_alpha",
-          "shape": 6,
-          "type": "IMAGE",
-          "links": null
-        },
-        {
-          "name": "mask",
-          "type": "MASK",
-          "links": null
-        },
-        {
-          "name": "detailer_pipe",
-          "type": "DETAILER_PIPE",
-          "links": null
-        },
-        {
-          "name": "cnet_images",
-          "shape": 6,
-          "type": "IMAGE",
-          "links": null
-        }
-      ],
-      "widgets_values": [
-        768,
-        true,
-        1024,
-        867079375246312,
-        "randomize",
-        20,
-        6,
-        "euler_ancestral",
-        "karras",
-        0.34999999999999987,
-        5,
-        true,
-        true,
-        0.5,
-        10,
-        3,
-        "center-1",
-        0,
-        0.93,
-        0,
-        0.7,
-        "False",
-        10,
-        "",
-        1,
-        false,
-        20,
-        false,
-        false
-      ],
-      "widgets_values_named": {
-        "guide_size": 768,
-        "guide_size_for": true,
-        "max_size": 1024,
-        "seed": 867079375246312,
-        "control_after_generate": "randomize",
-        "steps": 20,
-        "cfg": 6,
-        "sampler_name": "euler_ancestral",
-        "scheduler": "karras",
-        "denoise": 0.34999999999999987,
-        "feather": 5,
-        "noise_mask": true,
-        "force_inpaint": true,
-        "bbox_threshold": 0.5,
-        "bbox_dilation": 10,
-        "bbox_crop_factor": 3,
-        "sam_detection_hint": "center-1",
-        "sam_dilation": 0,
-        "sam_threshold": 0.93,
-        "sam_bbox_expansion": 0,
-        "sam_mask_hint_threshold": 0.7,
-        "sam_mask_hint_use_negative": "False",
-        "drop_size": 10,
-        "wildcard": "",
-        "cycle": 1,
-        "inpaint_model": false,
-        "noise_mask_feather": 20,
-        "tiled_encode": false,
-        "tiled_decode": false
-      },
-      "color": "#9e3fc0",
-      "bgcolor": "#36283b"
-    },
-    {
-      "id": 129,
-      "type": "UltralyticsDetectorProvider",
-      "pos": [
-        -552.2153273798322,
-        -195.82804386276973
-      ],
-      "size": [
-        253.69369695614648,
-        82
-      ],
-      "flags": {},
-      "order": 8,
-      "mode": 0,
-      "properties": {
-        "aux_id": "ltdrdata/ComfyUI-Impact-Subpack",
-        "ver": "b4bf952cde06df01eb3deff27d6dc6a9fc9d464a",
-        "Node name for S&R": "UltralyticsDetectorProvider",
-        "cnr_id": "comfyui-impact-subpack"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "BBOX_DETECTOR",
-          "type": "BBOX_DETECTOR",
-          "links": [
-            246
-          ]
-        },
-        {
-          "name": "SEGM_DETECTOR",
-          "type": "SEGM_DETECTOR",
-          "links": null
-        }
-      ],
-      "widgets_values": [
-        "bbox/face_yolov8m.pt"
-      ],
-      "widgets_values_named": {
-        "model_name": "bbox/face_yolov8m.pt"
-      },
-      "color": "#9e3fc0",
-      "bgcolor": "#36283b"
-    },
-    {
-      "id": 130,
-      "type": "SAMLoader",
-      "pos": [
-        -546.6966276644657,
-        -54.863118975539464
-      ],
-      "size": [
-        247.7642152146102,
-        82
-      ],
-      "flags": {},
-      "order": 9,
-      "mode": 0,
-      "properties": {
-        "aux_id": "ltdrdata/ComfyUI-Impact-Pack",
-        "ver": "97a17a2362bac65fe701b60cd9c05b6fbc02d482",
-        "Node name for S&R": "SAMLoader",
-        "cnr_id": "comfyui-impact-pack"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "SAM_MODEL",
-          "type": "SAM_MODEL",
-          "links": [
-            247
-          ]
-        }
-      ],
-      "widgets_values": [
-        "sam_vit_b_01ec64.pth",
-        "AUTO"
-      ],
-      "widgets_values_named": {
-        "model_name": "sam_vit_b_01ec64.pth",
-        "device_mode": "AUTO"
-      },
-      "color": "#9e3fc0",
-      "bgcolor": "#36283b"
     },
     {
       "id": 133,
@@ -1206,25 +930,25 @@
         467.97351672795537
       ],
       "flags": {},
-      "order": 19,
+      "order": 16,
       "mode": 0,
       "properties": {
-        "aux_id": "pixaroma/ComfyUI-Pixaroma",
+        "cnr_id": "ComfyUI-Pixaroma",
         "ver": "e0345fe5b401262404da8a0d436a6f80a9fd8883",
         "Node name for S&R": "PixaromaCompare",
-        "cnr_id": "ComfyUI-Pixaroma",
+        "aux_id": "pixaroma/ComfyUI-Pixaroma",
         "compareState": {
           "mode": 1,
           "showWhich": 0,
           "opacity": 0.5,
           "images": [
             {
-              "filename": "pixaroma_compare_pixcmp_alsdh_00005_.png",
+              "filename": "pixaroma_compare_pixcmp_vesmi_00001_.png",
               "subfolder": "",
               "type": "temp"
             },
             {
-              "filename": "pixaroma_compare_pixcmp_alsdh_00006_.png",
+              "filename": "pixaroma_compare_pixcmp_vesmi_00002_.png",
               "subfolder": "",
               "type": "temp"
             }
@@ -1242,7 +966,7 @@
           "name": "image2",
           "shape": 7,
           "type": "IMAGE",
-          "link": 259
+          "link": 288
         }
       ],
       "outputs": [],
@@ -1356,59 +1080,11 @@
       "VAE"
     ],
     [
-      248,
-      108,
-      0,
-      128,
-      0,
-      "IMAGE"
-    ],
-    [
-      249,
-      121,
-      0,
-      128,
-      1,
-      "MODEL"
-    ],
-    [
-      250,
-      122,
-      0,
-      128,
-      2,
-      "CLIP"
-    ],
-    [
-      251,
-      123,
-      0,
-      128,
-      3,
-      "VAE"
-    ],
-    [
-      252,
-      128,
-      0,
-      109,
-      0,
-      "IMAGE"
-    ],
-    [
       258,
       108,
       0,
       133,
       0,
-      "IMAGE"
-    ],
-    [
-      259,
-      128,
-      0,
-      133,
-      1,
       "IMAGE"
     ],
     [
@@ -1436,36 +1112,20 @@
       "CLIP"
     ],
     [
-      255,
+      287,
       108,
+      0,
+      109,
+      0,
+      "IMAGE"
+    ],
+    [
+      288,
+      108,
+      0,
+      133,
       1,
-      128,
-      4,
-      "CONDITIONING"
-    ],
-    [
-      256,
-      108,
-      2,
-      128,
-      5,
-      "CONDITIONING"
-    ],
-    [
-      246,
-      129,
-      0,
-      128,
-      6,
-      "BBOX_DETECTOR"
-    ],
-    [
-      247,
-      130,
-      0,
-      128,
-      7,
-      "SAM_MODEL"
+      "IMAGE"
     ]
   ],
   "groups": [],
@@ -1477,7 +1137,7 @@
         "state": {
           "lastGroupId": 5,
           "lastNodeId": 141,
-          "lastLinkId": 286,
+          "lastLinkId": 288,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2119,13 +1779,13 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.8390191837194945,
+      "scale": 1.0152132123005886,
       "offset": [
-        2621.7308178066046,
-        882.4918337625439
+        2738.1756269937246,
+        1027.7047386704833
       ]
     },
-    "frontendVersion": "1.61.21",
+    "frontendVersion": "1.62.3",
     "workflowRendererVersion": "LG",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
@@ -2165,11 +1825,5 @@
       "128": 3
     }
   },
-  "version": 0.4,
-  "seed_widgets": {
-    "108": 2,
-    "110": 1,
-    "114": 1,
-    "128": 3
-  }
+  "version": 0.4
 }
