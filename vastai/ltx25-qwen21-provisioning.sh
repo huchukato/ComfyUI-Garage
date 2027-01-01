@@ -93,6 +93,7 @@ QWEN21_MODELS=(
     "vae|qwen_image_2.1_vae_bf16.safetensors|https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/vae/qwen_image_2.1_vae_bf16.safetensors|670000000"
     # ── Elusarca detail-enhancer LoRA (Qwen 2.1, ~80MB) ──
     "loras|elusarcas-qwen2-1-detailer-v1.safetensors|https://huggingface.co/huchukato/garage/resolve/main/loras/qwen/elusarcas-qwen2-1-detailer-v1.safetensors|79000000"
+    "loras|bfs_head_v1.1_qwen_2.1.safetensors|https://huggingface.co/Alissonerdx/BFS-Best-Face-Swap/resolve/main/bfs_head_v1.1_qwen_2.1.safetensors|260096144"
     # ── QwenVL-Mod enhancer LLM: Heretic Forge Q6_K + mmproj (our finetune) ──
     "LLM/GGUF|qwen35-9b-heretic-forge-Q6_K.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/qwen35-9b-heretic-forge-Q6_K.gguf|8300000000"
     "LLM/GGUF|mmproj-BF16.gguf|https://huggingface.co/huchukato/qwen35-9b-heretic-forge-GGUF/resolve/main/mmproj-BF16.gguf|900000000"
